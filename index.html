@@ -6,6 +6,13 @@
 <meta property="og:description" content="A personal coach in your helmet at every corner. Free for iPhone.">
 <meta property="og:image" content="img/icon.jpg">
 <link rel="icon" href="img/icon.jpg">
+<script>
+// Owner's own visits are not counted: open the site once with ?notrack on each browser (?track turns counting back on).
+try { const q = new URLSearchParams(location.search);
+  if (q.has("notrack")) localStorage.setItem("umami.disabled", "1");
+  if (q.has("track")) localStorage.removeItem("umami.disabled"); } catch (e) {}
+</script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="f6e3da22-f4b6-42c2-b751-bf8875ed9d1b" data-domains="muilton.github.io"></script>
 <meta charset="utf-8">
 <title>MotoLean: Corner Coach</title>
 <meta name="description" content="MotoLean: Corner Coach — a personal coach in your helmet at every corner. Lean, score and one tip after each corner, from a mathematical model of your riding.">
@@ -885,5 +892,49 @@ footer .credit a { color: var(--stone-2); }
 })();
 </script>
 
+<script>
+// Site analytics (Umami, no cookies): page views and referrers come from the Umami script;
+// this adds clicks and how far people read. Nothing is sent when Umami is not loaded.
+(() => {
+  const send = (name, data) => { try { if (window.umami) window.umami.track(name, data); } catch (e) {} };
+  const place = el => {
+    const s = el.closest("section, header, footer");
+    if (!s) return "page";
+    return s.id || (s.className || "").split(" ")[0] || s.tagName.toLowerCase();
+  };
+  const label = el => (el.getAttribute("data-don") || el.textContent || "").replace(/\s+/g, " ").trim().slice(0, 60);
+  const lang = () => document.documentElement.lang || "en";
+  document.addEventListener("click", e => {
+    const el = e.target.closest("a, button");
+    if (!el) return;
+    const where = place(el);
+    if (el.matches("button[data-lang]")) return send("Language", { lang: el.dataset.lang, place: where });
+    const href = el.getAttribute("href") || "";
+    if (href.includes("apps.apple.com")) return send("App Store", { place: where, lang: lang() });
+    if (el.matches(".don")) return send("Support card", { card: el.dataset.don, live: el.classList.contains("live"), lang: lang() });
+    if (href.startsWith("mailto:")) return send("Email", { place: where });
+    if (href.startsWith("#")) return send("Section link", { to: href.slice(1) || "top", place: where, label: label(el) });
+    if (/^https?:/.test(href)) {
+      let u; try { u = new URL(href); } catch (_) { u = null; }
+      return send("Outbound link", { url: u ? u.host + u.pathname : href, place: where, label: label(el) });
+    }
+    send("Click", { place: where, label: label(el) });
+  }, true);
+  // How far people read: each section once per visit, when half of it, or half the screen, is on view.
+  if ("IntersectionObserver" in window) {
+    const seen = new Set();
+    const io = new IntersectionObserver(entries => entries.forEach(en => {
+      if (!en.isIntersecting || !window.umami) return;
+      if (en.intersectionRatio < 0.5 && en.intersectionRect.height < innerHeight * 0.5) return;
+      const name = place(en.target);
+      io.unobserve(en.target);
+      if (seen.has(name)) return;
+      seen.add(name);
+      send("Section view", { section: name, lang: lang() });
+    }), { threshold: [0, 0.1, 0.25, 0.5, 0.75, 1] });
+    addEventListener("load", () => setTimeout(() => document.querySelectorAll("main section, footer").forEach(s => io.observe(s)), 800));
+  }
+})();
+</script>
 </body>
 </html>
