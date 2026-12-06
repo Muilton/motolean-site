@@ -14,6 +14,54 @@ try { const q = new URLSearchParams(location.search);
 </script>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="f6e3da22-f4b6-42c2-b751-bf8875ed9d1b" data-domains="muilton.github.io"></script>
 <meta charset="utf-8">
+<script>
+// Languages: the same 13 as the app. The page is written in English; every other language is a dictionary
+// in i18n/<code>.js, picked by ?lang=, then the visitor's earlier choice, then the browser's languages.
+// It starts loading here, and the page stays hidden until it is applied (at most 2.5 s).
+(() => {
+  const L = window.ML_LANGS = ["en", "de", "es", "fr", "it", "ja", "ko", "pl", "pt-BR", "ru", "tr", "uk", "zh-Hans"];
+  const pick = window.ML_PICK = v => {
+    const lo = String(v || "").toLowerCase();
+    if (!lo) return null;
+    const hit = L.find(c => c.toLowerCase() === lo);
+    if (hit) return hit;
+    if (/^zh-(hant|tw|hk|mo)/.test(lo)) return null; // Traditional Chinese is not Simplified
+    return L.find(c => c.toLowerCase().split("-")[0] === lo.split("-")[0]) || null;
+  };
+  const loading = {};
+  window.ML_LOAD = code => loading[code] || (loading[code] = new Promise((ok, fail) => {
+    const s = document.createElement("script");
+    s.src = `i18n/${code}.js`; s.onload = ok; s.onerror = () => { delete loading[code]; fail(); };
+    document.head.appendChild(s);
+  }));
+  let lang = null;
+  try { lang = pick(new URLSearchParams(location.search).get("lang")) || pick(localStorage.getItem("ml-lang")); } catch (e) {}
+  if (!lang) for (const n of navigator.languages || [navigator.language]) if ((lang = pick(n))) break;
+  lang = window.ML_LANG = lang || "en";
+  const root = document.documentElement;
+  root.lang = lang;
+  if (lang !== "en") {
+    root.classList.add("i18n-wait");
+    window.ML_LOAD(lang).catch(() => {});
+    setTimeout(() => root.classList.remove("i18n-wait"), 2500);
+  }
+})();
+</script>
+<style>.i18n-wait body { opacity: 0; }</style>
+<link rel="alternate" hreflang="x-default" href="https://muilton.github.io/motolean-site/">
+<link rel="alternate" hreflang="en" href="https://muilton.github.io/motolean-site/?lang=en">
+<link rel="alternate" hreflang="de" href="https://muilton.github.io/motolean-site/?lang=de">
+<link rel="alternate" hreflang="es" href="https://muilton.github.io/motolean-site/?lang=es">
+<link rel="alternate" hreflang="fr" href="https://muilton.github.io/motolean-site/?lang=fr">
+<link rel="alternate" hreflang="it" href="https://muilton.github.io/motolean-site/?lang=it">
+<link rel="alternate" hreflang="ja" href="https://muilton.github.io/motolean-site/?lang=ja">
+<link rel="alternate" hreflang="ko" href="https://muilton.github.io/motolean-site/?lang=ko">
+<link rel="alternate" hreflang="pl" href="https://muilton.github.io/motolean-site/?lang=pl">
+<link rel="alternate" hreflang="pt-BR" href="https://muilton.github.io/motolean-site/?lang=pt-BR">
+<link rel="alternate" hreflang="ru" href="https://muilton.github.io/motolean-site/?lang=ru">
+<link rel="alternate" hreflang="tr" href="https://muilton.github.io/motolean-site/?lang=tr">
+<link rel="alternate" hreflang="uk" href="https://muilton.github.io/motolean-site/?lang=uk">
+<link rel="alternate" hreflang="zh-Hans" href="https://muilton.github.io/motolean-site/?lang=zh-Hans">
 <title>MotoLean: Corner Coach</title>
 <meta name="description" content="MotoLean: Corner Coach — a personal coach in your helmet at every corner. Lean, score and one tip after each corner, from a mathematical model of your riding.">
 <link rel="stylesheet" href="fonts/fonts.css">
@@ -52,6 +100,9 @@ try { const q = new URLSearchParams(location.search);
 :root:lang(ja) { --font: "Inter", "Noto Sans Math", "Noto Sans JP", "Hiragino Sans", system-ui, sans-serif; }
 :root:lang(ko) { --font: "Inter", "Noto Sans Math", "Noto Sans KR", "Apple SD Gothic Neo", system-ui, sans-serif; }
 :root:lang(zh) { --font: "Inter", "Noto Sans Math", "Noto Sans SC", "PingFang SC", system-ui, sans-serif; }
+/* Line breaking: no long-vowel mark or small kana at the start of a Japanese line; Korean breaks between words. */
+:root:lang(ja), :root:lang(zh) { line-break: strict; }
+:root:lang(ko) body { word-break: keep-all; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body { margin: 0; background: var(--ink); color: var(--bone); font: 400 16.5px/1.62 var(--sans); font-variant-numeric: tabular-nums; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
@@ -85,9 +136,17 @@ section { padding-block: clamp(100px, 13vw, 190px); }
 .nav { display: flex; gap: 30px; margin-left: auto; font: 400 12.5px/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; }
 .nav a { text-decoration: none; color: var(--stone); transition: color .2s; white-space: nowrap; }
 .nav a:hover { color: var(--bone); }
-.lang { display: flex; gap: 2px; font: 500 12px/1 var(--sans); letter-spacing: .14em; }
-.lang button { background: none; border: 0; color: var(--stone-2); font: inherit; letter-spacing: inherit; padding: 8px 6px; cursor: pointer; }
-.lang button[aria-pressed="true"] { color: var(--bone); }
+.lang { position: relative; font: 500 12px/1 var(--sans); letter-spacing: .14em; }
+.lang-btn { display: inline-flex; align-items: center; gap: 7px; background: none; border: 0; color: var(--bone); font: inherit; letter-spacing: inherit; padding: 8px 6px; cursor: pointer; }
+.lang-btn svg { width: 9px; height: 9px; color: var(--stone-2); transition: transform .2s; }
+.lang-btn[aria-expanded="true"] svg { transform: rotate(180deg); }
+.lang-menu { position: absolute; right: -8px; top: calc(100% + 10px); z-index: 30; margin: 0; padding: 6px; list-style: none; min-width: 210px; max-height: calc(100svh - 110px); overflow-y: auto; background: rgba(18, 18, 17, .97); border: 1px solid var(--hair-2); border-radius: 14px; box-shadow: 0 24px 60px rgba(0, 0, 0, .55); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); }
+.lang-menu[hidden] { display: none; }
+.lang-menu button { display: flex; width: 100%; justify-content: space-between; align-items: baseline; gap: 18px; padding: 10px 12px; border: 0; border-radius: 9px; background: none; color: var(--stone); font: 400 14.5px/1.2 var(--font); letter-spacing: 0; text-align: left; cursor: pointer; }
+.lang-menu button small { font: 500 10.5px/1 var(--sans); letter-spacing: .14em; color: var(--stone-2); }
+.lang-menu button:hover, .lang-menu button:focus-visible { background: rgba(236, 231, 222, .07); color: var(--bone); outline: none; }
+.lang-menu button[aria-pressed="true"] { color: var(--bone); }
+.lang-menu button[aria-pressed="true"] small { color: var(--gold-2); }
 .btn { display: inline-flex; align-items: center; gap: 12px; padding: 17px 28px; border-radius: 999px; text-decoration: none; font: 500 12.5px/1 var(--sans); letter-spacing: .18em; text-transform: uppercase; transition: background .25s, color .25s, border-color .25s; white-space: nowrap; }
 .btn svg { width: 16px; height: 16px; flex: none; }
 .btn.solid { background: var(--bone); color: var(--ink); }
@@ -98,6 +157,9 @@ section { padding-block: clamp(100px, 13vw, 190px); }
 .bar .btn { padding: 11px 16px; font-size: 11.5px; gap: 8px; }
 @media (max-width: 1080px) { .nav { gap: 22px; letter-spacing: .12em; } }
 @media (max-width: 960px) { .nav { display: none; } .lang { margin-left: auto; } .bar .wrap { gap: 14px; } }
+/* Section links are hidden whenever they do not fit beside the menu and the button (it depends on the language). */
+.bar.tight .nav { display: none; }
+.bar.tight .lang { margin-left: auto; }
 
 /* hero */
 .hero { position: relative; min-height: max(760px, 100svh); display: flex; flex-direction: column; justify-content: flex-end; padding: 150px 0 0; overflow: hidden; isolation: isolate; }
@@ -179,8 +241,16 @@ section { padding-block: clamp(100px, 13vw, 190px); }
 .tips li { padding: 9px 0; font-size: 15px; font-style: italic; color: var(--bone); border-bottom: 1px solid var(--hair); }
 .tips li::before { content: "“"; color: var(--c-right); margin-right: 2px; font-style: normal; }
 .tips li::after { content: "”"; color: var(--c-right); margin-left: 1px; font-style: normal; }
-:root:lang(ru) .tips li::before { content: "«"; }
-:root:lang(ru) .tips li::after { content: "»"; }
+/* Quotation marks as each language writes them. */
+:root:is(:lang(ru), :lang(uk), :lang(es), :lang(it)) .tips li::before { content: "«"; }
+:root:is(:lang(ru), :lang(uk), :lang(es), :lang(it)) .tips li::after { content: "»"; }
+:root:lang(fr) .tips li::before { content: "«\202F"; }
+:root:lang(fr) .tips li::after { content: "\202F»"; }
+:root:is(:lang(de), :lang(pl)) .tips li::before { content: "„"; }
+:root:lang(de) .tips li::after { content: "“"; }
+:root:lang(pl) .tips li::after { content: "”"; }
+:root:lang(ja) .tips li::before { content: "「"; }
+:root:lang(ja) .tips li::after { content: "」"; }
 .vfacts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin-top: clamp(50px, 6vw, 80px); border-top: 1px solid var(--hair); }
 .vfacts > div { padding: 22px 20px 0 0; }
 .vfacts > div + div { padding-left: 20px; border-left: 1px solid var(--hair); }
@@ -411,9 +481,23 @@ footer .credit a { color: var(--stone-2); }
       <a href="#proof" data-i18n="navProof">Validation</a>
       <a href="#donate" data-i18n="navDonate">Support us</a>
     </nav>
-    <div class="lang" role="group" aria-label="Language">
-      <button type="button" id="lang-en" data-lang="en" aria-pressed="true">EN</button>
-      <button type="button" id="lang-ru" data-lang="ru" aria-pressed="false">RU</button>
+    <div class="lang" id="lang">
+      <button type="button" class="lang-btn" id="lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="Language: English"><span id="lang-cur">EN</span><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5"/></svg></button>
+      <ul class="lang-menu" id="lang-menu" hidden>
+        <li><button type="button" data-lang="en" lang="en" aria-pressed="true">English<small>EN</small></button></li>
+        <li><button type="button" data-lang="de" lang="de" aria-pressed="false">Deutsch<small>DE</small></button></li>
+        <li><button type="button" data-lang="es" lang="es" aria-pressed="false">Español<small>ES</small></button></li>
+        <li><button type="button" data-lang="fr" lang="fr" aria-pressed="false">Français<small>FR</small></button></li>
+        <li><button type="button" data-lang="it" lang="it" aria-pressed="false">Italiano<small>IT</small></button></li>
+        <li><button type="button" data-lang="ja" lang="ja" aria-pressed="false">日本語<small>JA</small></button></li>
+        <li><button type="button" data-lang="ko" lang="ko" aria-pressed="false">한국어<small>KO</small></button></li>
+        <li><button type="button" data-lang="pl" lang="pl" aria-pressed="false">Polski<small>PL</small></button></li>
+        <li><button type="button" data-lang="pt-BR" lang="pt-BR" aria-pressed="false">Português (Brasil)<small>PT</small></button></li>
+        <li><button type="button" data-lang="ru" lang="ru" aria-pressed="false">Русский<small>RU</small></button></li>
+        <li><button type="button" data-lang="tr" lang="tr" aria-pressed="false">Türkçe<small>TR</small></button></li>
+        <li><button type="button" data-lang="uk" lang="uk" aria-pressed="false">Українська<small>UK</small></button></li>
+        <li><button type="button" data-lang="zh-Hans" lang="zh-Hans" aria-pressed="false">简体中文<small>ZH</small></button></li>
+      </ul>
     </div>
     <a class="btn line" href="https://apps.apple.com/app/id6834775947"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.6 1.3-.1 1.7-.8 3.3-.8 1.5 0 2 .8 3.3.8 1.4 0 2.2-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.5-1-2.5-4.1zM13.9 5c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg><span>App Store</span></a>
   </div>
@@ -711,113 +795,88 @@ footer .credit a { color: var(--stone-2); }
     if (url) { card.href = url; card.target = "_blank"; card.rel = "noopener"; card.classList.add("live"); }
     else if (card.dataset.don !== "app") { card.removeAttribute("href"); card.classList.remove("live"); card.setAttribute("aria-disabled", "true"); }
   });
-  const I18N = {
-    ru: {
-      navVoice: "Голосовой тренер", navModel: "Модель", navAnatomy: "Анатомия", navScreens: "Приложение", navProof: "Проверка", navDonate: "Поддержать",
-      ctaStore: "App Store", ctaTour: "Как устроена модель",
-      heroLabel: "Личный тренер в шлеме · на каждом повороте",
-      h1a: "Каждый поворот\u00a0—", h1b: "в цифрах.",
-      heroLead: "Личный тренер, который едет с вами в шлеме. После каждого поворота он говорит наклон, оценку и главное, что исправить, — а за ним стоит математическая модель поворота: датчики 100 Гц, геометрия руля и траектория с фильтром Калмана.",
-      soon: "Скачать бесплатно · iOS 17 и новее · уже в App Store",
-      s1n: "100 Гц", s1: "сырой лог датчиков в каждой поездке", s2: "критериев на поворот в четырёх фазах", s3: "от физики поворота в тестовых поездках по дороге", s4n: "4 с", s4: "от выхода из поворота до оценки и совета в шлеме",
-      vLabel: "Голосовой тренер в реальном времени", vTitle: "Тренер у вас в шлеме. <em>После каждого поворота.</em>",
-      vLead: "Без экрана и без нажатий. Как только вы вышли из поворота, MotoLean называет пиковый наклон. Через четыре секунды, когда модель увидела, как вернулся газ, — оценку и главное, что исправить. Попробовать можно уже в следующем повороте.",
-      vChip: "Поворот за поворотом, пока он свеж в голове", vFeed: "В шлеме",
-      f1t: "ВЫХОД · 0 С", f1h: "Угол — сразу", f1: "«41, влево». Пиковый наклон поворота, который вы только что проехали, как только мотоцикл поднялся.",
-      f2t: "+4 С", f2h: "Оценка и один совет", f2: "«72 балла. Открывайся раньше». Модель сравнивает четыре фазы и говорит только о самой слабой.",
-      f3t: "СЛЕДУЮЩИЙ ПОВОРОТ", f3h: "Пробуйте сразу", f3: "Одно изменение за раз, пока поворот ещё в голове. Следующая подсказка скажет, получилось ли.",
-      tipsH: "Двенадцать советов тренера", tipsP: "По одному на каждый критерий оценки. Вы слышите совет по самой слабой фазе; ниже 70 баллов тренер добавит «Слабо», ниже 50 — «Плохо».",
-      t11: "Заканчивай тормозить до наклона", t12: "Отпускай тормоз плавнее", t13: "Тормози один раз, до поворота",
-      t21: "Наклоняйся одним движением", t22: "Наклоняйся раньше", t23: "Сбрось газ до входа",
-      t31: "Держи одну траекторию", t32: "Сбрасывай скорость до апекса", t33: "Не тормози в апексе",
-      t41: "Открывайся раньше", t42: "Держи газ ровно на выходе", t43: "Поднимай мотоцикл одним движением",
-      vf1h: "Любая Bluetooth-гарнитура", vf1: "Cardo, Sena или наушники. Подсказки звучат поверх музыки или приглушают её на секунду.",
-      vf2h: "Только важные повороты", vf2: "Задайте угол, с которого озвучивать, — по умолчанию 30°, — и прямые с плавными дугами останутся тихими.",
-      vf3h: "Сигнал наклона", vf3: "По желанию — сигнал в момент, когда вы превысили заданный себе угол.",
-      vf4h: "Экран выключен, руки на руле", vf4: "Пишет и говорит в фоне, на языке приложения.",
-      manLabel: "Не игрушка", manTitle: "Прибор показывает число. <em>Модель объясняет почему.</em>",
-      manLead: "Обычные приложения читают из телефона один угол — и на этом всё. MotoLean восстанавливает поворот целиком: где вы тормозили, как заложили мотоцикл, где на самом деле был апекс и когда вернулся газ. А перед оценкой сверяет себя с физикой поворота.",
-      bandCap: "Наклон, которого требует установившийся поворот",
-      modelLabel: "Модель", modelTitle: "Пять этапов — и всё на iPhone.",
-      modelLead: "Без облака и без догадок. Каждая поездка проходит один и тот же путь: вживую во время езды и ещё раз, точнее, сразу после остановки.",
-      m1t: "Сырой сигнал", m1: "Ориентация, вращение, гравитация и ускорение 100 раз в секунду плюс все поля каждой отметки GPS. После поездки каждый шаг 0,1 с собирается из всех показаний своего окна, и вибрация руля не попадает в наклон.",
-      m2t: "Геометрия мотоцикла", m2: "Калибровка руля находит рулевую ось и упоры. Наклон считается в осях самого мотоцикла и поправляется на угол руля, поэтому тугие повороты влево и вправо читаются одинаково.",
-      m3t: "Синхронизация", m3: "Скорость и курс GPS отстают от датчиков примерно на секунду. MotoLean измеряет это запаздывание в каждой поездке и возвращает каждую отметку к моменту, который она описывает.",
-      m4t: "Фильтр Калмана", m4: "Скорость и смещение акселерометра оцениваются фильтром Калмана с обратным сглаживанием RTS; гироскоп, скорость и GPS сводятся в траекторию 10 Гц. Акселерометру доверяют, только если он проходит регрессионную проверку по GPS.",
-      m5t: "Модель поворота", m5: "Кривизна по гироскопу находит апекс; торможение, закладка и газ размещаются на оси расстояния вокруг него. Двенадцать критериев дают оценки четырёх фаз, у каждой — уровень достоверности.",
-      anLabel: "Анатомия поворота", anTitle: "Четыре фазы, двенадцать критериев, одна фраза.",
-      anLead: "Каждый поворот раскладывается по расстоянию до апекса и оценивается из 100. Скорость и наклон сами по себе баллов не дают — только своевременность и плавность.",
-      ph1: "Торможение", ph2: "Закладка", ph3: "Апекс", ph4: "Выход",
-      lgLean: "Наклон", lgSpeed: "Скорость", lgNote: "Иллюстративный поворот · расстояние от апекса", apexLbl: "апекс",
-      c11: "Нет сильного торможения в глубоком наклоне", c12: "Плавное отпускание тормоза", c13: "Нет повторного замедления в повороте",
-      c21: "Одним движением, без пауз от 0,5 с", c22: "Пик наклона не позже начала выхода", c23: "Нет разгона во время закладки",
-      c31: "Нет коррекций траектории", c32: "Минимум скорости не позже апекса", c33: "В апексе скорость уже не падает",
-      c41: "Газ вскоре после апекса", c42: "Разгон без провалов", c43: "На выходе наклон не добавляется",
-      scrLabel: "Приложение", scrTitle: "После поездки — разбор.",
-      scrLead: "Настоящие экраны MotoLean 1.0. Каждый поворот сохраняется, оценивается и встаёт рядом со всеми проездами того же поворота.",
-      co1: "Оценка: 12 критериев, 100 баллов", co2: "Закладку, апекс и газ расставляет модель", co3: "Скорость, фильтр Калмана, 10 Гц", co4: "Наклон на той же оси",
-      sc1: "Разбор поворота", sc1s: "Скорость и наклон по ходу поворота, оценка каждой фазы",
-      sc2: "Повтор поездки", sc2s: "Трек со сглаживанием Калмана в цвете наклона",
-      sc3: "Прогресс", sc3s: "Все проезды одного поворота рядом",
-      swipe: "Листайте · 3 экрана",
-      proofLabel: "Проверка", proofTitle: "Сверено <em>с физикой поворота.</em>",
-      v1k: "Дорога · четыре тестовые поездки", v1t: "Измеренный наклон совпадает с расчётным",
-      v1: "Измеренный наклон, делённый на наклон, которого требуют скорость и угловая скорость, в установившихся поворотах. Без подгоночных коэффициентов: эмпирические поправки убраны, когда модель совпала.",
-      v2k: "Джимхана · восьмёрки на скорости 14–15 км/ч", v2t: "Модель руля убирает 8–9° фантомного наклона",
-      b1: "Сырые, влево", b2: "Сырые, вправо", b3: "Модель, влево", b4: "Модель, вправо",
-      bandLbl: "физика 34–36°", lg1: "Без поправки на руль", lg3: "С моделью руля (влево · вправо)", lg2: "Физика поворота, 34–36°",
-      v2: "Телефон на руле наклоняется вместе с поворотом руля и завышает наклон. Модель руля это убирает, и стороны сходятся в пределах десятой доли градуса.",
-      method: "<b>Методика.</b> Дорога: установившиеся повороты из четырёх поездок; наклон по физике считается из скорости GPS и угловой скорости гироскопа. Джимхана: одна сессия восьмёрок с телефоном на руле, пиковый наклон в каждую сторону, одна и та же поездка до и после поправки. Точность датчиков ±2–5°; приложение измеряет мотоцикл, а не центр масс райдера.",
-      specLabel: "Характеристики", specTitle: "Для каждого мотоцикла в гараже.",
-      specLead: "Спорт, нейкед или трек-день: у каждого мотоцикла своя калибровка руля, поэтому при смене мотоцикла точность не теряется.",
-      k1: "Частота", d1: "сырой лог <span class=\"n\">100 Гц</span> · модель <span class=\"n\">10 Гц</span> · вживую до <span class=\"n\">25 Гц</span>",
-      k2: "Оценивание", d2: "Фильтр Калмана со сглаживанием RTS; задержка GPS измеряется в каждой поездке",
-      k3: "Геометрия", d3: "Рулевая ось, упоры и поправка на угол руля — для каждого мотоцикла",
-      k4: "Оценка", d4: "<span class=\"n\">12</span> критериев · <span class=\"n\">4</span> фазы · <span class=\"n\">100</span> баллов · уровень достоверности",
-      k5: "Честность", d5: "Только техника. Большая скорость или наклон баллов не добавляют",
-      k6: "Экспорт", d6: "GPX (точки GPS или сглаженная траектория) и CSV",
-      k7: "Приватность", d7: "Всё считается на iPhone. Без аккаунта, рекламы и слежки",
-      k8: "Языки", d8: "13, включая голос",
-      k9: "Цена", d9: "Бесплатно: запись, наклон, маршрут и голос. Тренер — MotoLean Pro, две поездки бесплатно",
-      finLabel: "MotoLean 1.0 · iPhone", finTitle: "Езда <em>в цифрах.</em>",
-      finLead: "Полная модель поворота для iPhone. Первые две поездки с тренером целиком — бесплатно.",
-      donLabel: "Поддержать проект", donTitle: "Сделано одним райдером. <em>Держится на тех, кто может помочь.</em>",
-      donLead: "Без рекламы и аккаунта. Запись и наклон бесплатны, тренер по поворотам входит в MotoLean Pro. Если MotoLean помогает вам ездить лучше и хочется помочь сверх этого, поддержите проект: каждый донат идёт на новые функции и тестовые выезды.",
-      donAppT: "Чаевые в приложении", donAppD: "Настройки → Чаевые. Разовый донат через ваш аккаунт App Store — регистрироваться нигде не нужно.",
-      donT1: "Кофе $0.99", donT2: "Полный бак $4.99", donT3: "Трек-день $19.99", donT4: "Полное ТО $50", donAppGo: "Скачать MotoLean →",
-      donPatD: "Ежемесячная поддержка. Ранние сборки, заметки с выездов и голос в выборе следующих функций.",
-      donBooD: "Разово или ежемесячно, с картами, которые работают в России и СНГ.",
-      donGo: "Поддержать →", donSoon: "Скоро", donNote: "Донаты добровольные и ничего не открывают. Оценки и советы после каждого поворота входят в MotoLean Pro.",
-      finSupport: "Поддержка и вопросы",
-      safety: "Надёжно закрепите телефон и смотрите на дорогу. MotoLean — не устройство безопасности. Ездите в пределах своих возможностей и правил; пределы ищите только на закрытой трассе.",
-      privacy: "Политика конфиденциальности", support: "Поддержка", contact: "Связаться", credit: "Фото с Unsplash:", credit3: "фото трассы",
-    },
+  // English is read from the page itself; the other languages come from i18n/<code>.js (see the head).
+  const I18N = window.ML_I18N = window.ML_I18N || {};
+  const EN = {
+    docTitle: document.title, docDesc: document.querySelector('meta[name="description"]').content,
+    kmh: "km/h", apexUp: "APEX", left: "left", right: "right", weak: "Weak corner", poor: "Poor corner",
+    feedAngle: "{deg}, {side}.", pts: { one: "{n} point.", other: "{n} points." },
   };
-  const EN = {};
   document.querySelectorAll("[data-i18n]").forEach(el => EN[el.dataset.i18n] = el.textContent);
   document.querySelectorAll("[data-i18n-html]").forEach(el => EN[el.dataset.i18nHtml] = el.innerHTML);
   I18N.en = EN;
 
-  let lang = "en";
-  try { lang = localStorage.getItem("ml-lang") || ((navigator.language || "").startsWith("ru") ? "ru" : "en"); } catch (e) {}
-  const q = new URLSearchParams(location.search).get("lang");
-  if (q) lang = q;
-  const kmh = () => lang === "ru" ? "км/ч" : "km/h";
+  let lang = window.ML_LANG || "en", d = EN;
+  const kmh = () => d.kmh || EN.kmh;
+  const fill = (t, o) => t.replace(/\{(\w+)\}/g, (_, k) => o[k]);
 
-  function setLang(l) {
-    lang = I18N[l] ? l : "en";
-    const d = I18N[lang];
+  // Typography: keep dashes and one-letter words off the start of a line (Russian, Ukrainian),
+  // and put the thin no-break space French sets before : ; ! ? and inside « ».
+  const SHORT = {
+    ru: /(^|[\s(«])(в|с|и|к|о|у|а|на|по|до|не|за|из|от)\s/gi,
+    uk: /(^|[\s(«])(в|у|з|і|й|к|о|а|та|на|по|до|не|за|із|від)\s/gi,
+  };
+  const nb = v => {
+    if (SHORT[lang]) return v.replace(/ —/g, " —").replace(/ iPhone/g, " iPhone").replace(SHORT[lang], "$1$2 ");
+    if (lang === "fr") return v.replace(/ ([:;!?»])/g, " $1").replace(/« /g, "« ");
+    return v;
+  };
+
+  const langBtn = document.getElementById("lang-btn"), langMenu = document.getElementById("lang-menu");
+  function setLang(l, chosen) {
+    l = window.ML_PICK(l) || "en";
+    if (!I18N[l]) {
+      window.ML_LOAD(l).then(() => setLang(I18N[l] ? l : "en", chosen), () => setLang("en", chosen));
+      return;
+    }
+    lang = l; d = I18N[l];
+    const t = k => { const v = d[k] != null ? d[k] : EN[k]; return v == null ? null : nb(v); };
     document.documentElement.lang = lang;
-    // Russian: keep dashes and one-letter prepositions off the start of a line.
-    const nb = v => lang === "ru" ? v.replace(/ —/g, "\u00a0—").replace(/ iPhone/g, "\u00a0iPhone").replace(/(^|[\s(«])(в|с|и|к|о|у|а|на|по|до|не|за|из|от)\s/gi, "$1$2\u00a0") : v;
-    document.querySelectorAll("[data-i18n]").forEach(el => { const v = d[el.dataset.i18n]; if (v != null) el.textContent = nb(v); });
-    document.querySelectorAll("[data-i18n-html]").forEach(el => { const v = d[el.dataset.i18nHtml]; if (v != null) el.innerHTML = nb(v); });
-    document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
+    document.title = d.docTitle || EN.docTitle;
+    document.querySelector('meta[name="description"]').content = d.docDesc || EN.docDesc;
+    document.querySelectorAll("[data-i18n]").forEach(el => { const v = t(el.dataset.i18n); if (v != null) el.textContent = v; });
+    document.querySelectorAll("[data-i18n-html]").forEach(el => { const v = t(el.dataset.i18nHtml); if (v != null) el.innerHTML = v; });
+    document.querySelectorAll(".lang-menu button").forEach(b => {
+      const on = b.dataset.lang === lang;
+      b.setAttribute("aria-pressed", String(on));
+      if (on) { document.getElementById("lang-cur").textContent = b.querySelector("small").textContent; langBtn.setAttribute("aria-label", "Language: " + b.firstChild.textContent); }
+    });
+    // Screenshots exist in English and Russian; every other language shows the English ones.
     document.querySelectorAll("img[data-shot]").forEach(img => img.src = `img/${lang === "ru" ? "ru_" : ""}${img.dataset.shot}.jpg`);
-    document.getElementById("cspd").textContent = `62 ${kmh()}`; if (typeof renderFeed === "function") try { renderFeed(); } catch (e) {} document.getElementById("cunit").textContent = kmh();
-    try { localStorage.setItem("ml-lang", lang); } catch (e) {}
+    document.getElementById("cspd").textContent = `62 ${kmh()}`; document.getElementById("cunit").textContent = kmh();
+    if (typeof renderFeed === "function") try { renderFeed(); } catch (e) {}
+    document.documentElement.classList.remove("i18n-wait");
+    fitNav();
+    if (chosen) {
+      try { localStorage.setItem("ml-lang", lang); } catch (e) {}
+      // The address names the language, so a shared link opens in it.
+      try { const u = new URL(location.href); u.searchParams.set("lang", lang); history.replaceState(null, "", u); } catch (e) {}
+    }
   }
-  document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
+
+  function fitNav() {
+    const bar = document.getElementById("bar"), w = bar.querySelector(".wrap");
+    bar.classList.remove("tight");
+    const edge = w.getBoundingClientRect().right - parseFloat(getComputedStyle(w).paddingRight);
+    bar.classList.toggle("tight", w.lastElementChild.getBoundingClientRect().right > edge + 1);
+  }
+  addEventListener("resize", fitNav);
+  if (document.fonts) document.fonts.ready.then(fitNav);
+
+  /* language menu */
+  const openMenu = open => {
+    langMenu.hidden = !open; langBtn.setAttribute("aria-expanded", String(open));
+    if (open) (langMenu.querySelector('[aria-pressed="true"]') || langMenu.querySelector("button")).focus();
+  };
+  langBtn.addEventListener("click", () => openMenu(langMenu.hidden));
+  langMenu.querySelectorAll("button").forEach(b => b.addEventListener("click", () => { openMenu(false); langBtn.focus(); setLang(b.dataset.lang, true); }));
+  document.addEventListener("click", e => { if (!langMenu.hidden && !e.target.closest("#lang")) openMenu(false); });
+  document.getElementById("lang").addEventListener("keydown", e => {
+    if (langMenu.hidden) return;
+    const items = [...langMenu.querySelectorAll("button")], i = items.indexOf(document.activeElement);
+    if (e.key === "Escape") { openMenu(false); langBtn.focus(); }
+    else if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); items[(i + (e.key === "ArrowDown" ? 1 : items.length - 1)) % items.length].focus(); }
+  });
 
   /* nav turns solid once the hero scrolls away */
   const bar = document.getElementById("bar");
@@ -836,7 +895,7 @@ footer .credit a { color: var(--stone-2); }
     const j = Math.sin(now / 700) * .25 + Math.sin(now / 263) * .08;
     tphi.textContent = `${(47.2 + j).toFixed(1)}°`;
     tv.textContent = `${Math.round(98 + Math.sin(now / 1900) * 1.2)} ${kmh()}`;
-    tph.textContent = lang === "ru" ? "АПЕКС" : "APEX";
+    tph.textContent = d.apexUp || EN.apexUp;
     mphi.textContent = tphi.textContent; mv.textContent = tv.textContent; mph.textContent = tph.textContent;
     const c = 47 * 60 + 12.4 + now / 1000;
     tclock.textContent = `00:${String(Math.floor(c / 60) % 60).padStart(2, "0")}:${(c % 60).toFixed(1).padStart(4, "0")}`;
@@ -846,30 +905,29 @@ footer .credit a { color: var(--stone-2); }
 
 
   /* voice coach feed: prompts arrive one by one, the newest one "speaks" */
-  const FEED = {
-    en: [["T3", "00:12:04", 38, "right", 88, "", ""], ["T4", "00:12:19", 41, "left", 72, "", "Open the throttle earlier"], ["T5", "00:12:33", 36, "left", 64, "Weak corner", "Lean in with one motion"], ["T6", "00:12:51", 44, "right", 95, "", ""], ["T7", "00:13:08", 33, "right", 81, "", "Release the brakes more gently"]],
-    ru: [["T3", "00:12:04", 38, "вправо", 88, "", ""], ["T4", "00:12:19", 41, "влево", 72, "", "Открывайся раньше"], ["T5", "00:12:33", 36, "влево", 64, "Слабо", "Наклоняйся одним движением"], ["T6", "00:12:51", 44, "вправо", 95, "", ""], ["T7", "00:13:08", 33, "вправо", 81, "", "Отпускай тормоз плавнее"]],
-  };
+  // turn, time, angle, side, score, verdict, tip (a key of the twelve tips above)
+  const FEED = [["T3", "00:12:04", 38, "right", 88, "", ""], ["T4", "00:12:19", 41, "left", 72, "", "t41"], ["T5", "00:12:33", 36, "left", 64, "weak", "t21"], ["T6", "00:12:51", 44, "right", 95, "", ""], ["T7", "00:13:08", 33, "right", 81, "", "t12"]];
   const scoreColor = v => { const S = [[50, [255, 77, 77]], [70, [255, 159, 67]], [85, [243, 211, 74]], [100, [79, 216, 140]]]; v = Math.max(50, Math.min(100, v)); for (let k = 1; k < S.length; k++) if (v <= S[k][0]) { const t = (v - S[k - 1][0]) / (S[k][0] - S[k - 1][0]); return "rgb(" + S[k - 1][1].map((a, j) => Math.round(a + (S[k][1][j] - a) * t)).join(",") + ")"; } };
   const vlines = document.getElementById("vlines"), vwave = document.getElementById("vwave"), vclock = document.getElementById("vclock");
   for (let k = 0; k < 48; k++) vwave.insertAdjacentHTML("beforeend", "<i></i>");
   const bars = [...vwave.children];
   let vi = 0, speakingUntil = 0;
-  function feedLine(f, ru) {
+  function feedLine(f) {
     const [turn, time, deg, side, score, verdict, tip] = f;
-    const left = side === "left" || side === "влево";
-    const pts = ru ? (score % 10 >= 2 && score % 10 <= 4 && (score % 100 < 12 || score % 100 > 14) ? "балла" : "баллов") : "points";
+    const w = k => (d[k] != null ? d[k] : EN[k]);
+    const stop = w("stop") || ".";
+    const sp = stop === "." ? " " : ""; // Japanese and Chinese put no space after 。
+    const pts = w("pts"), form = pts[new Intl.PluralRules(lang).select(score)] || pts.other;
     const c = scoreColor(score);
-    let q = `<span class="${left ? "ang-l" : "ang-r"}">${deg}, ${side}.</span> <span style="color:${c};text-shadow:0 0 12px ${c.replace("rgb", "rgba").replace(")", ",.45)")}">${score} ${pts}.</span>`;
-    if (verdict) q += ` <span class="verdict">${verdict}.</span>`;
-    if (tip) q += ` <span class="tip">${tip}.</span>`;
+    let q = `<span class="${side === "left" ? "ang-l" : "ang-r"}">${fill(w("feedAngle"), { deg, side: w(side) })}</span>${sp}<span style="color:${c};text-shadow:0 0 12px ${c.replace("rgb", "rgba").replace(")", ",.45)")}">${fill(form, { n: score })}</span>`;
+    if (verdict) q += `${sp}<span class="verdict">${w(verdict)}${stop}</span>`;
+    if (tip) q += `${sp}<span class="tip">${w(tip)}${stop}</span>`;
     return `<li><span class="ts"><b>${turn}</b>${time}</span><q>${q}</q></li>`;
   }
   function renderFeed() {
-    const L = FEED[lang === "ru" ? "ru" : "en"];
     const shown = [];
-    for (let k = 3; k >= 0; k--) shown.push(L[(vi - k + L.length * 10) % L.length]);
-    vlines.innerHTML = shown.map(f => feedLine(f, lang === "ru")).join("");
+    for (let k = 3; k >= 0; k--) shown.push(FEED[(vi - k + FEED.length * 10) % FEED.length]);
+    vlines.innerHTML = shown.map(feedLine).join("");
     vlines.lastElementChild.classList.add("now");
     vclock.textContent = shown[3][1];
   }
@@ -909,6 +967,7 @@ footer .credit a { color: var(--stone-2); }
     if (!el) return;
     const where = place(el);
     if (el.matches("button[data-lang]")) return send("Language", { lang: el.dataset.lang, place: where });
+    if (el.matches("#lang-btn")) return;
     const href = el.getAttribute("href") || "";
     if (href.includes("apps.apple.com")) return send("App Store", { place: where, lang: lang() });
     if (el.matches(".don")) return send("Support card", { card: el.dataset.don, live: el.classList.contains("live"), lang: lang() });
