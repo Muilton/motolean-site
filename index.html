@@ -6,6 +6,7 @@
 <meta property="og:description" content="A personal coach in your helmet at every corner. Free to download for iPhone.">
 <meta property="og:image" content="img/icon.jpg">
 <link rel="icon" href="img/icon.jpg">
+<link rel="alternate" type="text/markdown" title="llms.txt" href="https://muilton.github.io/motolean-site/llms.txt">
 <script>
 // Owner's own visits are not counted: open the site once with ?notrack on each browser (?track turns counting back on).
 try { const q = new URLSearchParams(location.search);
@@ -484,6 +485,87 @@ footer .credit a { color: var(--stone-2); }
 @media (max-width: 900px) { .js .screen.mid.rv.in { transform: none; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } .js .rv { opacity: 1; transform: none; } .js .bars:not(.in) .fill { transform: none; } .js .chart .lean { stroke-dashoffset: 0; } .js .chart .speed-wrap { clip-path: none; } .track-ui g.ui { opacity: 1; } }
 </style>
+<!-- agents:jsonld:start -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "MobileApplication",
+ "@id": "https://muilton.github.io/motolean-site/#app",
+ "name": "MotoLean: Corner Coach",
+ "alternateName": "MotoLean",
+ "description": "iPhone app for motorcyclists that measures lean angle and coaches cornering technique by voice: the peak lean after every corner and, with MotoLean Pro, a score out of 100 and one tip for the next corner.",
+ "operatingSystem": "iOS 17.0 or later",
+ "applicationCategory": "SportsApplication",
+ "applicationSubCategory": "Motorcycle riding, lean angle and cornering coach",
+ "softwareVersion": "1.2",
+ "contentRating": "4+",
+ "isAccessibleForFree": true,
+ "downloadUrl": "https://apps.apple.com/app/id6834775947",
+ "installUrl": "https://apps.apple.com/app/id6834775947",
+ "url": "https://muilton.github.io/motolean-site/",
+ "sameAs": [
+  "https://apps.apple.com/app/id6834775947"
+ ],
+ "image": "https://muilton.github.io/motolean-site/img/icon.jpg",
+ "inLanguage": [
+  "en",
+  "de",
+  "es",
+  "fr",
+  "it",
+  "ja",
+  "ko",
+  "pl",
+  "pt-BR",
+  "ru",
+  "tr",
+  "uk",
+  "zh-Hans"
+ ],
+ "featureList": [
+  "Live lean angle with maximum left and right",
+  "Peak lean angle and side spoken after each corner in a Bluetooth headset",
+  "Over-lean alert",
+  "Background recording with the screen locked and auto-pause",
+  "Ride history with smoothed route map, lean and speed charts",
+  "Handlebar calibration and a garage of bikes",
+  "GPX and CSV export, iCloud Drive backup",
+  "Siri, Action button and Shortcuts",
+  "MotoLean Pro: corner score from 0 to 100",
+  "MotoLean Pro: spoken verdict and one tip after each corner",
+  "MotoLean Pro: four-phase corner breakdown (braking, tip-in, apex, exit)",
+  "MotoLean Pro: repeated corners compared pass by pass, Analytics, rider profile",
+  "MotoLean Pro: CSV for video telemetry overlays"
+ ],
+ "offers": [
+  {
+   "@type": "Offer",
+   "name": "Free download",
+   "price": "0",
+   "priceCurrency": "USD",
+   "url": "https://apps.apple.com/app/id6834775947"
+  },
+  {
+   "@type": "Offer",
+   "name": "MotoLean Pro (monthly, yearly or lifetime in-app purchase; price set in the App Store)",
+   "url": "https://apps.apple.com/app/id6834775947"
+  }
+ ],
+ "author": {
+  "@type": "Person",
+  "name": "Ihar Pus"
+ },
+ "publisher": {
+  "@type": "Person",
+  "name": "Ihar Pus"
+ },
+ "audience": {
+  "@type": "Audience",
+  "audienceType": "Motorcycle riders learning to lean and improve cornering technique"
+ }
+}
+</script>
+<!-- agents:jsonld:end -->
 </head>
 <body>
 
@@ -829,6 +911,7 @@ footer .credit a { color: var(--stone-2); }
       <a href="https://muilton.github.io/motolean-legal/privacy.html" data-i18n="privacy">Privacy Policy</a>
       <a href="https://muilton.github.io/motolean-legal/" data-i18n="support">Support</a>
       <a href="mailto:muilton.apps@gmail.com" data-i18n="contact">Contact</a>
+      <a href="agents/" data-i18n="agents">For AI assistants</a>
     </div>
     <div class="credit"><span data-i18n="credit">Photography via Unsplash:</span> <a href="https://unsplash.com/photos/fjVnFfC1-BY">Harlie Raethel</a> · <a href="https://unsplash.com/photos/4ldc6lB9oBw">Nick van der Wiel</a> · <a href="https://unsplash.com/photos/A-15Xn_QSwc" data-i18n="credit3">track photo</a></div>
   </div>
