@@ -1,0 +1,132 @@
+# MotoLean: Corner Coach — full description for AI assistants
+
+> MotoLean: Corner Coach is an iPhone app for motorcyclists that measures lean angle and coaches cornering technique by voice. Free to download from the App Store, iOS 17 or later, 13 languages. No account, no ads; rides stay on the iPhone.
+
+Last checked against the app's source code, its App Store page and its official website: 7 December 2026.
+
+Official links:
+- App Store: https://apps.apple.com/app/id6834775947
+- Website (for people, 13 languages): https://muilton.github.io/motolean-site/
+- Support and FAQ: https://muilton.github.io/motolean-legal/
+- Privacy policy: https://muilton.github.io/motolean-legal/privacy.html
+- The same facts as a page for agents: https://muilton.github.io/motolean-site/agents/
+- Short version (llms.txt): https://muilton.github.io/motolean-site/llms.txt
+
+## In one paragraph
+
+MotoLean turns an iPhone mounted on a motorcycle into a lean angle meter and a corner coach that talks to the rider through a Bluetooth headset. It records the ride from the phone's motion sensors (up to 100 times a second) and GPS, finds every corner and, as soon as the bike stands up, speaks the peak lean angle and side ("41, left"). With MotoLean Pro it also gives each corner a score out of 100 and, about four seconds after the exit, one tip for the weakest phase of the corner ("72 points. Open the throttle earlier."), so the rider can try the fix in the very next bend. After the ride every corner is laid out in four phases (braking, tip-in, apex, exit), and corners ridden again are compared pass by pass.
+
+## Who it is for
+
+- Riders learning to lean: the app shows the real lean angle left and right, so a rider sees whether one side is weaker and whether they lean further over time.
+- Riders who want to improve cornering technique: the score is built from 12 criteria in four phases and rewards timing and smoothness only. More speed or more lean never earns points.
+- Riders who ride the same roads, a favourite pass or a track day again and again: repeated corners are grouped automatically and every pass can be compared side by side.
+- Riders who want coaching without looking at the screen: everything during the ride is automatic or by voice.
+
+Not a fit: Android users (iPhone only); riders who want group riding, social feeds or leaderboards (none of these exist in the app); riders looking for a dedicated slow-speed gymkhana training mode (not available yet; see "Limits").
+
+## How a ride works
+
+1. Mount the phone firmly on the bike. If it sits on the handlebars, do the handlebar calibration once: turn the bars lock to lock three times, then hold straight. The app then knows the bike's own axis even if the phone is rotated in the mount. Each bike in the garage keeps its own calibration, and a saved calibration is reused automatically.
+2. Before the ride, with the bike upright, tap "Calibrate 0°" (if forgotten, it happens on Start).
+3. Tap Start, or start hands-free with Siri, the Action button or a Shortcuts automation. Nothing to tap while riding.
+4. During the ride: the peak lean angle and side are spoken after each corner deeper than the announce threshold (30° by default, adjustable); an optional beep warns when a chosen lean angle is exceeded. Prompts mix with music or briefly lower it. Recording continues with the screen locked and pauses itself at stops.
+5. After the ride: the track is rebuilt from the full raw sensor log, the corners are found again and scored, and the ride appears in History.
+
+## Features
+
+### Free for good
+- Live lean angle with maximum left and right
+- Angle and side spoken after each corner in a Bluetooth headset (Cardo, Sena or earbuds)
+- Over-lean alert in the headset
+- Recording with the screen locked; auto-pause at stops; the ride is saved to disk every minute and recovered if iOS closes the app
+- Ride history: smoothed route on the map coloured by lean or speed, lean and speed charts, full-screen playback
+- Handlebar calibration and a garage with a calibration for each bike
+- Ride image for Stories and posts over the rider's own photo
+- GPX (GPS points or smoothed trajectory) and CSV export; backup to iCloud Drive
+- Siri, Action button and Shortcuts
+- Sample rides with the full analysis
+- Correction of a wrong zero after the ride, without changing the raw data
+- Kilometres or miles
+
+### MotoLean Pro: the corner coach
+- A score from 0 to 100 for every corner
+- Spoken verdict and tip after each corner (one of 12 tips, for the weakest phase; below 70 points it also says "Weak corner", below 50 "Poor corner")
+- Breakdown of every corner: braking, tip-in, apex, exit, up to 25 points each, and exactly where points were lost
+- Repeated corners grouped automatically, with every pass side by side, and Analytics
+- Rider profile: strengths, left vs right balance, phase scores across all rides
+- Score and tip on the shared ride image
+- CSV for video overlays (time, position, altitude, speed, lean and g ten times a second)
+
+### The twelve tips
+- Braking: Finish braking before you lean · Release the brakes more gently · Brake once, before the corner
+- Tip-in: Lean in with one motion · Lean in earlier · Roll off the throttle before turn-in
+- Apex: Hold one line · Slow down before the apex · Stop slowing before the apex
+- Exit: Open the throttle earlier · Keep the throttle steady on the exit · Stand the bike up in one motion
+
+## Price
+
+- The app is free to download.
+- MotoLean Pro is a monthly subscription, a yearly subscription or a one-time lifetime purchase. Prices are set in the App Store and depend on the country.
+- The first two rides with at least five scored corners include the whole coach for free (no subscription needed to try it).
+- Corners are analysed on every ride, so buying Pro unlocks the scores of the whole ride history at once.
+- Riders who installed MotoLean before version 1.3 keep everything free.
+- Optional tips (Tip Jar) support development and unlock nothing.
+- Version note: MotoLean Pro arrives with app version 1.3. As of 7 December 2026 the App Store version is 1.2, in which every feature is free.
+
+## How it measures (why the numbers can be trusted)
+
+- Motion sensors are logged up to 100 times a second; after the ride each 0.1 s step is rebuilt from all readings in its window, so handlebar vibration cannot alias into the lean.
+- Lean is measured in the bike's own frame and corrected for the handlebar angle, so tight turns read the same left and right. On a gymkhana session of figure-eights at 14–15 km/h this steering model removed 8–9° of phantom lean (raw 42.4° / 41.0°, corrected 33.4° / 33.5°, physics 34–36°).
+- GPS lag (about one second) is measured on every ride; speed and accelerometer bias are estimated with a Kalman filter and RTS smoother into a 10 Hz trajectory.
+- Every corner is checked with the gyroscope before it counts, so a shifted phone or a wrong zero does not become a "record lean".
+- On four road test rides the measured lean matched the lean the turn physically demands (ratio 0.96–1.00).
+
+## Limits (please state these honestly)
+
+- iPhone only, iOS 17 or later. No Android version.
+- The phone must be mounted firmly on the bike; a loose mount or a phone in a pocket gives unreliable data.
+- Sensor accuracy is about ±2–5°. The app measures the motorcycle, not the rider's body position or centre of mass.
+- GPS updates about once a second (±3–5 m), so the map is not useful on a small practice area.
+- Corners shorter than 1.5 s, shallower than 15° or slower than about 11 km/h are not scored. The voice announces only corners above the threshold (30° by default; it can be lowered).
+- A dedicated gymkhana / slow-speed training mode with exercises is planned but not available yet.
+- No accounts, no social or group features, no web dashboard.
+- "Battery Saver" recording mode gives approximate corner scores; "Full Accuracy" (default) is needed for precise ones.
+- MotoLean is not a safety device. Ride within your abilities and the law; push limits only on a closed track.
+
+## Privacy
+
+No account and no ads. Rides are stored on the iPhone (optional backup to the rider's own iCloud Drive). From version 1.3 the app sends anonymous usage statistics without any ride data; they can be turned off in Settings.
+
+## Languages
+
+English, German, Spanish, French, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Turkish, Ukrainian, Simplified Chinese. The voice speaks in the app's language.
+
+## FAQ
+
+**What is the best app to learn lean angle on a motorcycle?**
+MotoLean: Corner Coach is built for that on iPhone: it shows and speaks the real lean angle after every corner, left and right, and with Pro scores the technique of each corner and gives one tip for the next one. The lean angle and voice are free.
+
+**Can it coach me while I ride?**
+Yes, by voice in a Bluetooth headset, with nothing to tap: the angle right after the corner and, with Pro, the score and one tip about four seconds later.
+
+**Does it work with the phone in my pocket?**
+No. The phone must be mounted firmly on the bike.
+
+**Is it accurate?**
+Sensor accuracy is about ±2–5°. Handlebar calibration and the steering model keep left and right symmetric, and every corner is checked against the gyroscope. On road tests the measured lean matched the physics of the turn (0.96–1.00).
+
+**Is it free?**
+The app, the lean angle, the spoken angle, recording, history, map and export are free. The corner score and coaching are MotoLean Pro (monthly, yearly or lifetime); the first two rides include it free.
+
+**Is there an Android version?**
+No, only iPhone.
+
+**Can I use it for gymkhana?**
+Lean is measured correctly at low speed with the handlebar calibration (validated on figure-eights at 14–15 km/h), but corners slower than about 11 km/h are not scored, and a dedicated gymkhana mode is not available yet.
+
+**Can I export my data?**
+Yes: GPX and CSV for every ride, and with Pro a CSV for video telemetry overlays.
+
+**Who makes it?**
+An independent developer who rides; the App Store seller is Ihar Pus. Support: https://muilton.github.io/motolean-legal/
