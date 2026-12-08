@@ -46,6 +46,8 @@
   c41: "Gas poco después del ápice", c42: "Aceleración sin baches", c43: "Sin añadir inclinación a la salida",
   scrLabel: "La app", scrTitle: "Tras la ruta, el análisis.",
   scrLead: "Pantallas reales de MotoLean 1.0. Cada curva se guarda, se puntúa y se coloca junto a cada otra pasada por la misma curva.",
+  shLabel: "Compartir", shTitle: "Publica la salida <em>y lo que te enseñó.</em>",
+  shLead: "La imagen de la salida para Stories y publicaciones muestra la ruta, la inclinación a izquierda y derecha, la distancia y las curvas, sobre fondo oscuro o tu propia foto. Con Pro añade la puntuación media de las curvas, la fase que mejor te salió y lo único que trabajar la próxima vez.",
   co1: "Puntuación: 12 criterios, 100 puntos", co2: "Entrada, ápice, gas: los sitúa el modelo", co3: "Velocidad suavizada con Kalman a 10 Hz", co4: "Inclinación en el mismo eje",
   sc1: "Desglose de la curva", sc1s: "Velocidad e inclinación a lo largo de la curva, cada fase puntuada",
   sc2: "Repetición de la ruta", sc2s: "Recorrido suavizado con Kalman, coloreado por inclinación",

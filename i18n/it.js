@@ -46,6 +46,8 @@
   c41: "Gas poco dopo la corda", c42: "Accelerazione senza cali", c43: "Nessuna piega aggiunta in uscita",
   scrLabel: "L’app", scrTitle: "Dopo il giro, l’analisi.",
   scrLead: "Schermate reali di MotoLean 1.0. Ogni curva viene salvata, valutata e messa accanto a tutti gli altri passaggi nella stessa curva.",
+  shLabel: "Condividi", shTitle: "Pubblica il giro <em>e quello che ti ha insegnato.</em>",
+  shLead: "L’immagine del giro per Storie e post mostra percorso, piega a sinistra e a destra, distanza e curve, su sfondo scuro o sulla tua foto. Con Pro aggiunge il punteggio medio delle curve, la fase riuscita meglio e l’unica cosa su cui lavorare la prossima volta.",
   co1: "Punteggio: 12 criteri, 100 punti", co2: "Inserimento, corda, gas: posizionati dal modello", co3: "Velocità livellata con Kalman a 10 Hz", co4: "Piega sullo stesso asse",
   sc1: "Dettaglio della curva", sc1s: "Velocità e piega lungo la curva, ogni fase valutata",
   sc2: "Replay del giro", sc2s: "Percorso livellato con Kalman, colorato per piega",

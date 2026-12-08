@@ -46,6 +46,8 @@
   c41: "Gaz wkrótce po apeksie", c42: "Przyspieszanie bez spadków", c43: "Bez dokładania przechyłu na wyjściu",
   scrLabel: "Aplikacja", scrTitle: "Po przejeździe: analiza.",
   scrLead: "Prawdziwe ekrany MotoLean 1.0. Każdy zakręt jest zapisywany, oceniany i stawiany obok każdego innego przejazdu przez ten sam zakręt.",
+  shLabel: "Udostępnij", shTitle: "Wrzuć przejazd <em>i to, czego cię nauczył.</em>",
+  shLead: "Obraz przejazdu do relacji i postów pokazuje trasę, złożenie w lewo i w prawo, dystans i zakręty, na ciemnym tle lub na twoim zdjęciu. Z Pro dochodzi średnia ocena zakrętów, faza, która wyszła najlepiej, i jedna rzecz do poprawy następnym razem.",
   co1: "Ocena: 12 kryteriów, 100 punktów", co2: "Złożenie, apex, gaz: wyznacza je model", co3: "Prędkość wygładzona Kalmanem, 10 Hz", co4: "Przechył na tej samej osi",
   sc1: "Rozbiór zakrętu", sc1s: "Prędkość i przechył przez cały zakręt, każda faza oceniona",
   sc2: "Powtórka przejazdu", sc2s: "Trasa wygładzona Kalmanem, w kolorach przechyłu",

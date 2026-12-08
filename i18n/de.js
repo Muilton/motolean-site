@@ -46,6 +46,8 @@
   c41: "Gas bald nach dem Scheitelpunkt", c42: "Beschleunigen ohne Einbrüche", c43: "Am Ausgang keine zusätzliche Schräglage",
   scrLabel: "Die App", scrTitle: "Nach der Fahrt: die Analyse.",
   scrLead: "Echte Screens aus MotoLean 1.0. Jede Kurve wird gespeichert, bewertet und neben jede andere Durchfahrt derselben Kurve gestellt.",
+  shLabel: "Teilen", shTitle: "Teile die Fahrt <em>und was sie dich gelehrt hat.</em>",
+  shLead: "Das Fahrtbild für Stories und Posts zeigt Route, Schräglage links und rechts, Strecke und Kurven, auf dunklem Hintergrund oder deinem eigenen Foto. Mit Pro kommen die durchschnittliche Kurvenwertung, die Phase, die dir am besten gelang, und das eine, woran du als Nächstes arbeiten solltest, dazu.",
   co1: "Note: 12 Kriterien, 100 Punkte", co2: "Einlenken, Scheitel, Gas: vom Modell gesetzt", co3: "Tempo, Kalman-geglättet mit 10 Hz", co4: "Schräglage auf derselben Achse",
   sc1: "Kurvenanalyse im Detail", sc1s: "Tempo und Schräglage durch die Kurve, jede Phase bewertet",
   sc2: "Fahrt-Wiedergabe", sc2s: "Kalman-geglättete Route, eingefärbt nach Schräglage",
