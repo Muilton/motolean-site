@@ -94,7 +94,7 @@ nav ul{{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1rem}} s
 <h1>MotoLean: Corner Coach</h1>
 <p class="lead">An iPhone app for motorcyclists that measures lean angle and coaches cornering technique by voice. After every corner it speaks your peak lean angle in your helmet and, with MotoLean Pro, a score out of 100 and one tip for the next corner.</p>
 <p><a class="cta" href="{STORE}">Download on the App Store</a></p>
-<p><small>Free to download · iPhone, iOS 17 or later · 13 languages · no account, no ads · last checked 7 December 2026</small></p>
+<p><small>Free to download · iPhone, iOS 17 or later · 13 languages · no account, no ads · last checked 8 December 2026</small></p>
 <nav aria-label="Contents"><ul>
 <li><a href="#who-it-is-for">Who it is for</a></li><li><a href="#features">Features</a></li><li><a href="#price">Price</a></li><li><a href="#limits">Limits</a></li><li><a href="#faq">FAQ</a></li><li><a href="#links">Official links</a></li></ul></nav>
 </header>

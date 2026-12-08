@@ -46,6 +46,8 @@
   c41: "Apeksten hemen sonra gaz", c42: "Düşüşsüz hızlanma", c43: "Çıkışta yatış eklenmiyor",
   scrLabel: "Uygulama", scrTitle: "Sürüşten sonra, analiz.",
   scrLead: "MotoLean 1.0’dan gerçek ekranlar. Her viraj kaydedilir, puanlanır ve aynı virajdan her geçişinizin yanına konur.",
+  shLabel: "Paylaş", shTitle: "Sürüşü paylaş, <em>sana öğrettiklerini de.</em>",
+  shLead: "Hikâyeler ve gönderiler için sürüş görseli rotayı, sola ve sağa yatışı, mesafeyi ve virajları koyu bir arka planda ya da kendi fotoğrafında gösterir. Pro ile ortalama viraj puanı, en iyi yaptığın evre ve bir dahaki sefere üzerinde çalışman gereken tek şey de eklenir.",
   co1: "Puan: 12 kriter, 100 puan", co2: "Yatırma, apeks, gaz: modelin yerleştirdiği", co3: "Hız, Kalman ile yumuşatılmış, 10 Hz", co4: "Aynı eksende yatış",
   sc1: "Viraj Dökümü", sc1s: "Viraj boyunca hız ve yatış, her evre puanlı",
   sc2: "Sürüş tekrarı", sc2s: "Kalman ile yumuşatılmış, yatışa göre renklenmiş rota",

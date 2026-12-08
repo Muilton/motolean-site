@@ -46,6 +46,8 @@
   c41: "Acelerador logo após o ápice", c42: "Aceleração sem quedas", c43: "Sem aumentar a inclinação na saída",
   scrLabel: "O app", scrTitle: "Depois do passeio, a análise.",
   scrLead: "Telas reais do MotoLean 1.0. Cada curva é guardada, avaliada e colocada ao lado de todas as outras passagens pela mesma curva.",
+  shLabel: "Compartilhar", shTitle: "Poste o rolê <em>e o que ele te ensinou.</em>",
+  shLead: "A imagem do rolê para Stories e posts mostra a rota, a inclinação para a esquerda e para a direita, a distância e as curvas, em fundo escuro ou na sua própria foto. Com o Pro, ela traz a nota média das curvas, a fase em que você foi melhor e a única coisa para treinar na próxima vez.",
   co1: "Nota: 12 critérios, 100 pontos", co2: "Deitada, ápice, acelerador: posicionados pelo modelo", co3: "Velocidade suavizada com Kalman a 10 Hz", co4: "Inclinação no mesmo eixo",
   sc1: "Detalhe da curva", sc1s: "Velocidade e inclinação ao longo da curva, cada fase com nota",
   sc2: "Replay do passeio", sc2s: "Trajeto suavizado com Kalman, colorido pela inclinação",

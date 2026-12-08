@@ -47,6 +47,8 @@
   c41: "Gaz peu après la corde", c42: "Accélération sans à-coups", c43: "Pas d’angle ajouté en sortie",
   scrLabel: "L’app", scrTitle: "Après la sortie, l’analyse.",
   scrLead: "De vrais écrans de MotoLean 1.0. Chaque virage est conservé, noté et placé à côté de tous vos autres passages dans la même courbe.",
+  shLabel: "Partager", shTitle: "Publiez la sortie <em>et ce qu’elle vous a appris.</em>",
+  shLead: "L’image de la sortie pour les Stories et les posts montre le tracé, l’angle à gauche et à droite, la distance et les virages, sur fond sombre ou sur votre photo. Avec Pro, elle ajoute la note moyenne des virages, la phase la mieux réussie et le seul point à travailler la prochaine fois.",
   co1: "Note : 12 critères, 100 points", co2: "Mise sur l’angle, corde, gaz : placés par le modèle", co3: "Vitesse lissée par Kalman à 10 Hz", co4: "Angle sur le même axe",
   sc1: "Détail du virage", sc1s: "Vitesse et angle dans le virage, chaque phase notée",
   sc2: "Revoir la sortie", sc2s: "Tracé lissé par Kalman, coloré selon l’angle",

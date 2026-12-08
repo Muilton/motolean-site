@@ -448,6 +448,12 @@ section { padding-block: clamp(100px, 13vw, 190px); }
 .screen figcaption b { display: block; font: 500 19px/1.15 var(--serif); }
 .screen figcaption span { display: block; margin-top: 6px; color: var(--stone); font-size: 14.5px; }
 .swipe { display: none; }
+.share { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 520px); justify-content: center; align-items: center; gap: clamp(36px, 6vw, 96px); margin-top: clamp(80px, 9vw, 130px); }
+.share-card img { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 26px; box-shadow: 0 0 0 1px rgba(255, 255, 255, .08), 0 50px 100px rgba(0, 0, 0, .6); }
+.share-text h3 { font: 400 clamp(28px, 3vw, 40px)/1.12 var(--serif); margin: 22px 0 0; }
+.share-text h3 em { font-style: normal; color: rgba(236, 231, 222, .55); }
+.share-text .lead { margin-top: 20px; }
+@media (max-width: 900px) { .share { grid-template-columns: minmax(0, 1fr); } .share-card { max-width: 280px; margin-inline: auto; } }
 @media (max-width: 900px) {
   .screens { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 18px; padding: 10px var(--pad); margin: 64px calc(-1 * var(--pad)) 0; justify-content: flex-start; scrollbar-width: none; }
   .screens::-webkit-scrollbar { display: none; }
@@ -766,6 +772,14 @@ footer .credit a { color: var(--stone-2); }
         <figure class="screen rv"><div class="frame"><img data-shot="analytics" src="img/analytics.jpg" alt="Progress screen" loading="lazy" width="598" height="1300"></div><figcaption><b data-i18n="sc3">Progress</b><span data-i18n="sc3s">Every pass of the same corner, side by side</span></figcaption></figure>
       </div>
       <p class="swipe" data-i18n="swipe">Swipe · 3 screens</p>
+      <div class="share rv">
+        <div class="share-card"><img data-shot="share" src="img/share.jpg" alt="Ride image for Stories with the average corner score, the best phase and a tip" loading="lazy" width="540" height="960"></div>
+        <div class="share-text">
+          <span class="label" data-i18n="shLabel">Share</span>
+          <h3 data-i18n-html="shTitle">Post the ride, <em>and what it taught you.</em></h3>
+          <p class="lead" data-i18n="shLead">The ride image for Stories and posts shows the route, your lean left and right, distance and corners, over a dark background or your own photo. With Pro it adds the average corner score, the phase you rode best and the one thing to work on next time.</p>
+        </div>
+      </div>
     </div>
   </section>
 
