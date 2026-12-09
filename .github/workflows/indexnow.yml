@@ -1,0 +1,27 @@
+# After GitHub Pages publishes main, send the sitemap's URLs to IndexNow (Bing and others).
+name: IndexNow
+
+on:
+  workflow_run:
+    workflows: ["pages-build-deployment"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait until the key file is live
+        run: |
+          KEY=$(ls | grep -E '^[0-9a-f]{32}\.txt$')
+          for i in $(seq 1 20); do
+            curl -sf "https://muilton.github.io/motolean-site/$KEY" >/dev/null && exit 0
+            sleep 15
+          done
+          echo "key file is not live"; exit 1
+      - run: python3 tools/indexnow.py

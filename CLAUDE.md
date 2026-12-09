@@ -29,4 +29,6 @@
 ## Прочее
 
 - Статистика посещений: Umami Cloud (скрипт в `<head>` `index.html`). На подсайте для агентов статистики нет, страница без скриптов.
+- Переходы из ответов ИИ-ассистентов (ChatGPT, Perplexity, Claude, Gemini, Copilot и др.) Umami считает отдельным событием `ai-referral` (свойство `source`); список ассистентов — в скрипте перед Umami в `index.html`. Самих краулеров (GPTBot, ClaudeBot…) Umami не видит: они не выполняют JS, а логов запросов GitHub Pages не даёт. Для этого нужен свой домен за Cloudflare (AI Crawl Control).
+- IndexNow: файл-ключ `<32 hex>.txt` в корне репозитория (не удалять и не переименовывать), `tools/indexnow.py` отправляет все URL из `sitemap.xml`; запускается workflow `.github/workflows/indexnow.yml` после каждой публикации Pages.
 - `robots.txt` и `llms.txt` по стандарту ищут в корне домена (`muilton.github.io/robots.txt`), а не в папке проекта. Пока своего домена нет, агенты находят их по ссылкам: `<link rel="alternate">` в `index.html`, ссылка «For AI assistants» в подвале сайта, `sitemap.xml`.
