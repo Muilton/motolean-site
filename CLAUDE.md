@@ -30,6 +30,5 @@
 ## Прочее
 
 - Статистика посещений: Umami Cloud (скрипт в `<head>` `index.html`). На подсайте для агентов статистики нет, страница без скриптов.
-- Переходы из ответов ИИ-ассистентов (ChatGPT, Perplexity, Claude, Gemini, Copilot и др.) Umami считает отдельным событием `ai-referral` (свойство `source`); список ассистентов — в скрипте перед Umami в `index.html`. Переходы из Google AI Mode так не отличить: referrer у них google.com. Самих краулеров (GPTBot, ClaudeBot…) Umami не видит: они не выполняют JS. Увидеть их можно только в логах перед сайтом: Cloudflare в режиме прокси (AI Crawl Control), сейчас DNS only.
 - IndexNow: файл-ключ `2a6a9f891bc95a9edbe7001ca7a05c8e.txt` в корне (не удалять и не переименовывать). `tools/indexnow.py` отправляет все адреса motolean.app из `sitemap.xml`; его сам запускает workflow `.github/workflows/indexnow.yml` после каждой публикации Pages, руками — `python3 tools/indexnow.py`.
 - `robots.txt`, `llms.txt` и `sitemap.xml` лежат в корне домена (`motolean.app/robots.txt`), где их ищут боты. Сайт поддержки и политика конфиденциальности остаются на `muilton.github.io/motolean-legal/`.
