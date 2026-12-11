@@ -1,6 +1,6 @@
 # MotoLean site
 
-Сайт приложения MotoLean: Corner Coach: https://muilton.github.io/motolean-site/ (GitHub Pages из `main`, корень репозитория; своего домена пока нет). Владелец пишет по-русски: отвечать и писать документы по-русски, сообщения коммитов по-английски.
+Сайт приложения MotoLean: Corner Coach: https://motolean.app/ (GitHub Pages из `main`, корень репозитория; домен куплен в Cloudflare, файл `CNAME`, DNS-записи в режиме «DNS only»). Старый адрес muilton.github.io/motolean-site/ GitHub перенаправляет на домен. Владелец пишет по-русски: отвечать и писать документы по-русски, сообщения коммитов по-английски.
 
 Один проект, две части с одной и той же информацией:
 
@@ -30,4 +30,4 @@
 ## Прочее
 
 - Статистика посещений: Umami Cloud (скрипт в `<head>` `index.html`). На подсайте для агентов статистики нет, страница без скриптов.
-- `robots.txt` и `llms.txt` по стандарту ищут в корне домена (`muilton.github.io/robots.txt`), а не в папке проекта. Пока своего домена нет, агенты находят их по ссылкам: `<link rel="alternate">` в `index.html`, ссылка «For AI assistants» в подвале сайта, `sitemap.xml`.
+- `robots.txt`, `llms.txt` и `sitemap.xml` лежат в корне домена (`motolean.app/robots.txt`), где их ищут боты. Сайт поддержки и политика конфиденциальности остаются на `muilton.github.io/motolean-legal/`.
