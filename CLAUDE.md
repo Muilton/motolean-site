@@ -15,8 +15,9 @@
 
 - Поменялся сайт для людей (`index.html` и все 12 словарей в `i18n/`) → поправить `llms-full.txt`, при смене ключевых фактов `llms.txt`, затем `python3 tools/build_agents.py`.
 - Поменялся `llms-full.txt` или `llms.txt` → поправить `index.html` и все 12 словарей в `i18n/`.
-- `agents/index.html` и блок JSON-LD в `index.html` (между `<!-- agents-jsonld -->`) руками не править: их пишет `tools/build_agents.py` из `llms-full.txt`. Версия (`softwareVersion`), список функций и тарифы в JSON-LD — в самом скрипте.
-- После изменений обновить «Last checked» в `llms-full.txt`, «last checked» в скрипте и `lastmod` в `sitemap.xml`.
+- `agents/index.html` и в `index.html` блоки между маркерами `agents-jsonld` (MobileApplication и FAQPage), `compare` (таблица сравнения), `faq` (видимый FAQ) и `updated` (строка «Updated» в подвале) руками не править: их пишет `tools/build_agents.py` из `llms-full.txt` (разделы «FAQ», «Compared with other lean angle apps», строка «Last checked»). Версия (`VERSION`), список функций и тарифы с ценами в JSON-LD — в самом скрипте. Переводы этих блоков — ключи `faqQ*`/`faqA*`/`cmp*` в `i18n/`; скрипт печатает, каких ключей не хватает в словарях. Меняется порядок или число вопросов в FAQ — переписать ключи во всех 12 словарях.
+- В `sitemap.xml` только канонические адреса: главная без `?lang=`, `agents/`, llms-файлы. `<link rel="canonical">` главной указывает на корень; переводы подставляет скрипт, поэтому `?lang=` в sitemap и `hreflang` не возвращать, пока нет статических страниц `/ru/` и т. д.
+- После изменений обновить «Last checked» в `llms-full.txt` (из неё скрипт берёт дату для `/agents/` и строки «Updated» на сайте) и `lastmod` в `sitemap.xml`, затем отправить адреса через IndexNow (`tools/indexnow.sh`).
 - Таблица Free и Pro (`#free-pro`, ключи `fp*`) повторяет `ProComparison.rows` из приложения (`MotoLean/ProComparisonView.swift`); список в `llms-full.txt` («Features») — те же строки. Меняется Pro → меняются все три.
 - Писать только проверенное по коду приложения (`Muilton/MotoLean`, `docs/app-guide.md`), странице App Store и этому сайту. Планы не выдавать за готовые функции.
 
