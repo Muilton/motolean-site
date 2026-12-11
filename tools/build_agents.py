@@ -15,7 +15,7 @@ cmp_md = re.search(r'## Compared with other lean angle apps\n.*?\n(\|.*?)\n\n', 
 cmp_rows = [[c.strip() for c in l.strip('|').split('|')] for l in cmp_md if not l.startswith('|---')]
 faq = re.findall(r'\*\*(.+?)\*\*\n(.+?)(?:\n\n|\Z)', full.split('## FAQ',1)[1], flags=re.S)
 faq = [(q.strip(), a.strip()) for q,a in faq]
-SITE = "https://muilton.github.io/motolean-site/"
+SITE = "https://motolean.app/"
 BASE = SITE + "agents/"
 STORE = "https://apps.apple.com/app/id6834775947"
 features = ["Live lean angle with maximum left and right","Peak lean angle and side spoken after each corner in a Bluetooth headset","Over-lean alert","Background recording with the screen locked and auto-pause","Ride history with smoothed route map, lean and speed charts","Handlebar calibration and a garage of bikes","GPX and CSV export, iCloud Drive backup","Siri, Action button and Shortcuts","MotoLean Pro: corner score from 0 to 100","MotoLean Pro: spoken verdict and one tip after each corner","MotoLean Pro: four-phase corner breakdown (braking, tip-in, apex, exit)","MotoLean Pro: repeated corners compared pass by pass, Analytics, rider profile","MotoLean Pro: CSV for video telemetry overlays"]

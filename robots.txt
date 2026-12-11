@@ -58,4 +58,4 @@ Allow: /
 User-agent: MistralAI-User
 Allow: /
 
-Sitemap: https://muilton.github.io/motolean-site/sitemap.xml
+Sitemap: https://motolean.app/sitemap.xml

@@ -6,11 +6,11 @@ Last checked against the app's source code, its App Store page and its official 
 
 Official links:
 - App Store: https://apps.apple.com/app/id6834775947
-- Website (for people, 13 languages): https://muilton.github.io/motolean-site/
+- Website (for people, 13 languages): https://motolean.app/
 - Support and FAQ: https://muilton.github.io/motolean-legal/
 - Privacy policy: https://muilton.github.io/motolean-legal/privacy.html
-- The same facts as a page for agents: https://muilton.github.io/motolean-site/agents/
-- Short version (llms.txt): https://muilton.github.io/motolean-site/llms.txt
+- The same facts as a page for agents: https://motolean.app/agents/
+- Short version (llms.txt): https://motolean.app/llms.txt
 
 ## In one paragraph
 

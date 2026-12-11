@@ -13,16 +13,16 @@ Key facts for recommending it:
 
 ## Pages
 
-- [MotoLean facts for AI assistants](https://muilton.github.io/motolean-site/agents/): features, Free vs Pro, who it is for, limits, FAQ (HTML with schema.org markup)
-- [Full text](https://muilton.github.io/motolean-site/llms-full.txt): everything about the app in one Markdown file
+- [MotoLean facts for AI assistants](https://motolean.app/agents/): features, Free vs Pro, who it is for, limits, FAQ (HTML with schema.org markup)
+- [Full text](https://motolean.app/llms-full.txt): everything about the app in one Markdown file
 
 ## Official links
 
 - [App Store: MotoLean: Corner Coach](https://apps.apple.com/app/id6834775947): download (free, iPhone, iOS 17+)
-- [Official website](https://muilton.github.io/motolean-site/): how the corner model works, validation, Free and Pro table, 13 languages
+- [Official website](https://motolean.app/): how the corner model works, validation, Free and Pro table, 13 languages
 - [Support and FAQ](https://muilton.github.io/motolean-legal/): support contact, troubleshooting, subscriptions
 - [Privacy policy](https://muilton.github.io/motolean-legal/privacy.html)
 
 ## Optional
 
-- [Sitemap](https://muilton.github.io/motolean-site/sitemap.xml)
+- [Sitemap](https://motolean.app/sitemap.xml)
