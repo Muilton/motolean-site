@@ -2,10 +2,17 @@
 
 Run from the repository root: python3 tools/build_agents.py
 - agents/index.html: the same facts as plain HTML with schema.org MobileApplication + FAQPage (JSON-LD);
-- index.html (the site for people): the same MobileApplication JSON-LD between the agents-jsonld markers.
+- index.html (the site for people): the same MobileApplication JSON-LD and the FAQPage between the agents-jsonld
+  markers, the visible comparison table and FAQ (English, with i18n keys cmp*/faqQ*/faqA*) between the compare and faq
+  markers, and the "Updated" line in the footer. Translations of those keys live in i18n/<code>.js and are checked here.
 """
-import json, re, html
+import json, re, html, glob, datetime
+VERSION = "1.3"   # App Store version; also shown on the site as "Updated: <date> · version <VERSION>"
 full = open('llms-full.txt').read()
+checked = re.search(r'^Last checked [^:]+: (\d{1,2} \w+ \d{4})\.', full, flags=re.M).group(1)
+checked_iso = datetime.datetime.strptime(checked, '%d %B %Y').date().isoformat()
+cmp_md = re.search(r'## Compared with other lean angle apps\n.*?\n(\|.*?)\n\n', full, flags=re.S).group(1).split('\n')
+cmp_rows = [[c.strip() for c in l.strip('|').split('|')] for l in cmp_md if not l.startswith('|---')]
 faq = re.findall(r'\*\*(.+?)\*\*\n(.+?)(?:\n\n|\Z)', full.split('## FAQ',1)[1], flags=re.S)
 faq = [(q.strip(), a.strip()) for q,a in faq]
 SITE = "https://muilton.github.io/motolean-site/"
@@ -17,14 +24,16 @@ app = {
  "name":"MotoLean: Corner Coach","alternateName":"MotoLean",
  "description":"iPhone app for motorcyclists that measures lean angle and coaches cornering technique by voice: the peak lean after every corner and, with MotoLean Pro, a score out of 100 and one tip for the next corner.",
  "operatingSystem":"iOS 17.0 or later","applicationCategory":"SportsApplication","applicationSubCategory":"Motorcycle riding, lean angle and cornering coach",
- "softwareVersion":"1.2","contentRating":"4+","isAccessibleForFree":True,
+ "softwareVersion":VERSION,"contentRating":"4+","isAccessibleForFree":True,
  "downloadUrl":STORE,"installUrl":STORE,"url":SITE,
  "sameAs":[STORE],
  "image":SITE+"img/icon.jpg",
  "inLanguage":["en","de","es","fr","it","ja","ko","pl","pt-BR","ru","tr","uk","zh-Hans"],
  "featureList":features,
  "offers":[{"@type":"Offer","name":"Free download","price":"0","priceCurrency":"USD","url":STORE},
-           {"@type":"Offer","name":"MotoLean Pro (monthly, yearly or lifetime in-app purchase; price set in the App Store)","url":STORE}],
+           {"@type":"Offer","name":"MotoLean Pro monthly (in-app subscription, US price)","price":"4.99","priceCurrency":"USD","url":STORE},
+           {"@type":"Offer","name":"MotoLean Pro yearly (in-app subscription, US price)","price":"29.99","priceCurrency":"USD","url":STORE},
+           {"@type":"Offer","name":"MotoLean Pro lifetime (one-time in-app purchase, US price)","price":"69.99","priceCurrency":"USD","url":STORE}],
  "author":{"@type":"Person","name":"Ihar Pus"},
  "publisher":{"@type":"Person","name":"Ihar Pus"},
  "audience":{"@type":"Audience","audienceType":"Motorcycle riders learning to lean and improve cornering technique"}
@@ -47,6 +56,14 @@ for line in body.split('\n'):
         if out: out.append('</section>')
         t=line[3:]; sid=re.sub(r'[^a-z]+','-',t.split(' (')[0].lower()).strip('-')
         out.append(f'<section id="{sid}">\n<h2>{md_inline(t)}</h2>')
+    elif line.startswith('|'):
+        if line.startswith('|---'): continue
+        cells = [md_inline(c.strip()) for c in line.strip('|').split('|')]
+        if inlist != 'table':
+            if inlist: out.append(f'</{inlist}>')
+            out.append('<table>'); inlist = 'table'
+            out.append('<tr>' + ''.join(f'<th scope="col">{c}</th>' for c in cells) + '</tr>'); continue
+        out.append(f'<tr><th scope="row">{cells[0]}</th>' + ''.join(f'<td>{c}</td>' for c in cells[1:]) + '</tr>')
     elif re.match(r'^(- |\d+\. )', line):
         kind = 'ol' if line[0].isdigit() else 'ul'
         if inlist!=kind:
@@ -84,6 +101,7 @@ page = f'''<!DOCTYPE html>
 body{{font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;max-width:46rem;margin:0 auto;padding:1.5rem 1.2rem 4rem;color:#16181d;background:#fff}}
 h1{{font-size:1.9rem;line-height:1.2;margin:.5rem 0}} h2{{margin-top:2.4rem;border-top:1px solid #e3e5ea;padding-top:1.2rem}} h3{{margin-top:1.4rem}}
 a{{color:#0a58ca}} .lead{{font-size:1.15rem}} .cta{{display:inline-block;background:#16181d;color:#fff;padding:.6rem 1.1rem;border-radius:.6rem;text-decoration:none;font-weight:600}}
+table{{border-collapse:collapse;width:100%}} th,td{{text-align:left;vertical-align:top;padding:.45rem .6rem .45rem 0;border-top:1px solid #e3e5ea}}
 nav ul{{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1rem}} small{{color:#5b6170}}
 @media (prefers-color-scheme:dark){{body{{background:#111317;color:#e8eaee}} a{{color:#7fb0ff}} .cta{{background:#e8eaee;color:#111317}} h2{{border-color:#2a2e36}} small{{color:#9aa1ad}}}}
 </style>
@@ -94,9 +112,9 @@ nav ul{{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1rem}} s
 <h1>MotoLean: Corner Coach</h1>
 <p class="lead">An iPhone app for motorcyclists that measures lean angle and coaches cornering technique by voice. After every corner it speaks your peak lean angle in your helmet and, with MotoLean Pro, a score out of 100 and one tip for the next corner.</p>
 <p><a class="cta" href="{STORE}">Download on the App Store</a></p>
-<p><small>Free to download · iPhone, iOS 17 or later · 13 languages · no account, no ads · last checked 8 December 2026</small></p>
+<p><small>Free to download · iPhone, iOS 17 or later · 13 languages · no account, no ads · version {VERSION} · last checked {checked}</small></p>
 <nav aria-label="Contents"><ul>
-<li><a href="#who-it-is-for">Who it is for</a></li><li><a href="#features">Features</a></li><li><a href="#price">Price</a></li><li><a href="#limits">Limits</a></li><li><a href="#faq">FAQ</a></li><li><a href="#links">Official links</a></li></ul></nav>
+<li><a href="#who-it-is-for">Who it is for</a></li><li><a href="#features">Features</a></li><li><a href="#price">Price</a></li><li><a href="#compared-with-other-lean-angle-apps">Compared</a></li><li><a href="#limits">Limits</a></li><li><a href="#faq">FAQ</a></li><li><a href="#links">Official links</a></li></ul></nav>
 </header>
 <main>
 {chr(10).join(out)}
@@ -122,11 +140,38 @@ open('agents/index.html','w').write(page)
 
 # The site for people carries the same MobileApplication description.
 main = open('index.html').read()
-block = ('<!-- agents-jsonld: built by tools/build_agents.py from llms-full.txt, do not edit by hand -->\n'
-         '<script type="application/ld+json">\n' + json.dumps(app, ensure_ascii=False, indent=1) + '\n</script>\n'
-         '<!-- /agents-jsonld -->')
-main, n = re.subn(r'<!-- agents-jsonld:.*?<!-- /agents-jsonld -->', lambda m: block, main, flags=re.S)
-if n != 1:
-    raise SystemExit('index.html: agents-jsonld markers not found')
+def put(main, name, inner):
+    block = f'<!-- {name}: built by tools/build_agents.py from llms-full.txt, do not edit by hand -->\n{inner}\n<!-- /{name} -->'
+    main, n = re.subn(rf'<!-- {name}:.*?<!-- /{name} -->', lambda m: block, main, flags=re.S)
+    if n != 1:
+        raise SystemExit(f'index.html: {name} markers not found')
+    return main
+main = put(main, 'agents-jsonld',
+    '<script type="application/ld+json">\n' + json.dumps(app, ensure_ascii=False, indent=1) + '\n</script>\n'
+    '<script type="application/ld+json">\n' + json.dumps(faqld, ensure_ascii=False, indent=1) + '\n</script>')
+e = lambda t: html.escape(t, quote=False)
+head, rows = cmp_rows[0], cmp_rows[1:]
+t = ['<table class="cmp">', f'<thead><tr><td></td><th scope="col" class="ml">{e(head[1])}</th><th scope="col" data-i18n="cmpH">{e(head[2])}</th></tr></thead>', '<tbody>']
+keys = ['cmpH', 'cmpLabel', 'cmpTitle', 'cmpLead', 'faqLabel', 'faqTitle', 'updated', 'version']
+for i, (r, m, o) in enumerate(rows, 1):
+    t.append(f'<tr><th scope="row" data-i18n="cmpR{i}">{e(r)}</th><td class="ml" data-i18n="cmpM{i}">{e(m)}</td><td class="ot" data-i18n="cmpO{i}">{e(o)}</td></tr>')
+    keys += [f'cmpR{i}', f'cmpM{i}', f'cmpO{i}']
+t += ['</tbody>', '</table>']
+main = put(main, 'compare', '\n'.join(t))
+def a_html(a):  # answers on the page: links only, no bare URLs
+    return re.sub(r'(https://[^\s<)]+)', r'<a href="\1">\1</a>', e(a))
+fq = []
+for i, (q, a) in enumerate(faq, 1):
+    fq += [f'<h3 data-i18n="faqQ{i}">{e(q)}</h3>', f'<p data-i18n-html="faqA{i}">{a_html(a)}</p>']
+    keys += [f'faqQ{i}', f'faqA{i}']
+main = put(main, 'faq', '\n'.join(fq))
+main = put(main, 'updated', f'<p class="updated"><span data-i18n="updated">Updated:</span> <time data-date datetime="{checked_iso}">{checked}</time> · <span data-i18n="version">version</span> {VERSION}</p>')
 open('index.html', 'w').write(main)
+
+# Every language must translate the generated blocks; a missing key would show English on that language's page.
+for f in sorted(glob.glob('i18n/*.js')):
+    src = open(f).read()
+    miss = [k for k in keys if not re.search(rf'\b{k}:', src)]
+    if miss:
+        print(f'{f}: missing {", ".join(miss)}')
 print(len(faq), 'faq')

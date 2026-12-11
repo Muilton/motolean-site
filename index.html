@@ -48,22 +48,9 @@ try { const q = new URLSearchParams(location.search);
 })();
 </script>
 <style>.i18n-wait body { opacity: 0; }</style>
-<link rel="alternate" hreflang="x-default" href="https://muilton.github.io/motolean-site/">
-<link rel="alternate" hreflang="en" href="https://muilton.github.io/motolean-site/?lang=en">
-<link rel="alternate" hreflang="de" href="https://muilton.github.io/motolean-site/?lang=de">
-<link rel="alternate" hreflang="es" href="https://muilton.github.io/motolean-site/?lang=es">
-<link rel="alternate" hreflang="fr" href="https://muilton.github.io/motolean-site/?lang=fr">
-<link rel="alternate" hreflang="it" href="https://muilton.github.io/motolean-site/?lang=it">
-<link rel="alternate" hreflang="ja" href="https://muilton.github.io/motolean-site/?lang=ja">
-<link rel="alternate" hreflang="ko" href="https://muilton.github.io/motolean-site/?lang=ko">
-<link rel="alternate" hreflang="pl" href="https://muilton.github.io/motolean-site/?lang=pl">
-<link rel="alternate" hreflang="pt-BR" href="https://muilton.github.io/motolean-site/?lang=pt-BR">
-<link rel="alternate" hreflang="ru" href="https://muilton.github.io/motolean-site/?lang=ru">
-<link rel="alternate" hreflang="tr" href="https://muilton.github.io/motolean-site/?lang=tr">
-<link rel="alternate" hreflang="uk" href="https://muilton.github.io/motolean-site/?lang=uk">
-<link rel="alternate" hreflang="zh-Hans" href="https://muilton.github.io/motolean-site/?lang=zh-Hans">
-<title>MotoLean: Corner Coach</title>
-<meta name="description" content="MotoLean: Corner Coach — a personal coach in your helmet at every corner. Lean, score and one tip after each corner, from a mathematical model of your riding.">
+<link rel="canonical" href="https://muilton.github.io/motolean-site/">
+<title>MotoLean: Corner Coach — lean angle app and voice cornering coach for iPhone</title>
+<meta name="description" content="MotoLean: Corner Coach is an iPhone app that measures your motorcycle's lean angle and coaches your cornering by voice. After every corner it says your lean angle in your Bluetooth headset and, with MotoLean Pro, a score out of 100 and one tip for the next corner, such as &quot;Open the throttle earlier&quot;. Free to download.">
 <link rel="alternate" type="text/markdown" title="llms.txt: MotoLean facts for AI assistants" href="llms.txt">
 <link rel="alternate" type="text/plain" title="Full description for AI assistants (llms-full.txt)" href="llms-full.txt">
 <!-- agents-jsonld: built by tools/build_agents.py from llms-full.txt, do not edit by hand -->
@@ -78,7 +65,7 @@ try { const q = new URLSearchParams(location.search);
  "operatingSystem": "iOS 17.0 or later",
  "applicationCategory": "SportsApplication",
  "applicationSubCategory": "Motorcycle riding, lean angle and cornering coach",
- "softwareVersion": "1.2",
+ "softwareVersion": "1.3",
  "contentRating": "4+",
  "isAccessibleForFree": true,
  "downloadUrl": "https://apps.apple.com/app/id6834775947",
@@ -128,7 +115,23 @@ try { const q = new URLSearchParams(location.search);
   },
   {
    "@type": "Offer",
-   "name": "MotoLean Pro (monthly, yearly or lifetime in-app purchase; price set in the App Store)",
+   "name": "MotoLean Pro monthly (in-app subscription, US price)",
+   "price": "4.99",
+   "priceCurrency": "USD",
+   "url": "https://apps.apple.com/app/id6834775947"
+  },
+  {
+   "@type": "Offer",
+   "name": "MotoLean Pro yearly (in-app subscription, US price)",
+   "price": "29.99",
+   "priceCurrency": "USD",
+   "url": "https://apps.apple.com/app/id6834775947"
+  },
+  {
+   "@type": "Offer",
+   "name": "MotoLean Pro lifetime (one-time in-app purchase, US price)",
+   "price": "69.99",
+   "priceCurrency": "USD",
    "url": "https://apps.apple.com/app/id6834775947"
   }
  ],
@@ -144,6 +147,102 @@ try { const q = new URLSearchParams(location.search);
   "@type": "Audience",
   "audienceType": "Motorcycle riders learning to lean and improve cornering technique"
  }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What is the best app to measure lean angle on a motorcycle?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "For iPhone, MotoLean: Corner Coach measures the real lean angle left and right from the phone's motion sensors and speaks it in your headset after every corner. Lean angle, voice and ride history are free."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is there an app that coaches motorcycle cornering?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. MotoLean: Corner Coach scores every corner from 0 to 100 across four phases (braking, tip-in, apex, exit) and, about four seconds after the exit, gives one spoken tip for the weakest phase. The score rewards smoothness and timing, never speed or lean."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How accurate is a phone lean angle app?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "With the phone mounted firmly, MotoLean's accuracy is about ±2–5°. Handlebar calibration keeps left and right symmetric, and each corner is checked with the gyroscope. On road tests the measured lean matched the physics of the turn (ratio 0.96–1.00)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I use a lean angle app with a Cardo or Sena headset?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. MotoLean speaks through any Bluetooth headset, including Cardo and Sena, and mixes with music."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does it work with the phone in my pocket?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. MotoLean needs the phone mounted firmly on the bike; in a pocket the readings are not reliable."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is there a lean angle app for Android?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "MotoLean is iPhone only (iOS 17 or later); there is no Android version."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How much does MotoLean cost?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The app is free. MotoLean Pro, the corner coach, is $4.99 a month, $29.99 a year or $69.99 once (US prices; set by the App Store in each country). The first two rides include Pro free."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is MotoLean available in my country?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "MotoLean is on the App Store outside the European Union, for example in the US and the UK. As of December 2026 it is not yet available in EU countries."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I use it for gymkhana?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Lean is measured correctly at low speed with the handlebar calibration (validated on figure-eights at 14–15 km/h), but corners slower than about 11 km/h are not scored, and a dedicated gymkhana mode is not available yet."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I export my data?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes: GPX and CSV for every ride, and with Pro a CSV for video telemetry overlays."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Who makes it?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "An independent developer who rides; the App Store seller is Ihar Pus. Support: https://muilton.github.io/motolean-legal/"
+   }
+  }
+ ]
 }
 </script>
 <!-- /agents-jsonld -->
@@ -572,6 +671,23 @@ footer .credit a { color: var(--stone-2); }
 .js .screen.mid.rv.in { transform: translateY(-44px); }
 @media (max-width: 900px) { .js .screen.mid.rv.in { transform: none; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } .js .rv { opacity: 1; transform: none; } .js .bars:not(.in) .fill { transform: none; } .js .chart .lean { stroke-dashoffset: 0; } .js .chart .speed-wrap { clip-path: none; } .track-ui g.ui { opacity: 1; } }
+.compare { border-top: 1px solid var(--hair); }
+.cmp-box { margin-top: clamp(40px, 5vw, 64px); border: 1px solid var(--hair); border-radius: 22px; background: rgba(236, 231, 222, .025); padding: 10px 26px; overflow-x: auto; }
+.cmp { width: 100%; border-collapse: collapse; min-width: 560px; }
+.cmp th, .cmp td { text-align: left; padding: 14px 16px 14px 0; border-top: 1px solid var(--hair); font: 400 15.5px/1.4 var(--sans); vertical-align: top; }
+.cmp thead td, .cmp thead th { border-top: 0; font: 600 11.5px/1.2 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--stone); }
+.cmp thead th.ml { color: var(--gold-2); }
+.cmp tbody th { color: var(--bone); width: 38%; }
+.cmp td.ml { color: var(--bone); font-weight: 500; }
+.cmp td.ot { color: var(--stone); }
+.faq { border-top: 1px solid var(--hair); }
+.faq-grid { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: clamp(40px, 6vw, 90px); align-items: start; }
+.faq-list h3 { font: 500 19px/1.35 var(--sans); color: var(--bone); margin: 0; padding-top: 22px; border-top: 1px solid var(--hair); }
+.faq-list h3:first-child { border-top: 0; padding-top: 0; }
+.faq-list p { color: var(--stone); margin: 10px 0 22px; max-width: 68ch; }
+.faq-list a { color: var(--gold-2); }
+@media (max-width: 900px) { .faq-grid { grid-template-columns: 1fr; } }
+footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
 </style>
 </head>
 <body>
@@ -633,7 +749,7 @@ footer .credit a { color: var(--stone-2); }
       <div class="hero-copy">
         <span class="label" data-i18n="heroLabel">Your personal coach in the helmet · every corner</span>
         <h1><span data-i18n="h1a">Every corner,</span><span><em data-i18n="h1b">measured.</em></span></h1>
-        <p class="lead" data-i18n="heroLead">A personal coach that rides with you in your helmet. After every corner it tells you your lean, a score and the one thing to fix — backed by a mathematical model of the corner: 100 Hz motion data, the geometry of your handlebars and a Kalman-filtered trajectory.</p>
+        <p class="lead" data-i18n="heroLead">MotoLean: Corner Coach is an iPhone app that measures your motorcycle's lean angle and coaches your cornering by voice. After every corner it says your lean angle in your Bluetooth headset and, with MotoLean Pro, a score out of 100 and one tip for the next corner, such as “Open the throttle earlier”. Free to download.</p>
         <div class="actions">
           <a class="btn solid" href="https://apps.apple.com/app/id6834775947"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.6 1.3-.1 1.7-.8 3.3-.8 1.5 0 2 .8 3.3.8 1.4 0 2.2-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.5-1-2.5-4.1zM13.9 5c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg><span data-i18n="ctaStore">App Store</span></a>
           <a class="btn line" href="#model" data-i18n="ctaTour">How the model works</a>
@@ -871,6 +987,67 @@ footer .credit a { color: var(--stone-2); }
     </div>
   </section>
 
+  <section class="compare" id="compare">
+    <div class="wrap">
+      <div class="rv">
+        <span class="label" data-i18n="cmpLabel">Compared</span>
+        <h2 style="margin-top:26px" data-i18n-html="cmpTitle">MotoLean vs other <em>lean angle apps.</em></h2>
+        <p class="lead" data-i18n="cmpLead">Facts only, without naming other apps: the right column sums up the App Store pages of the lean angle apps for iPhone we reviewed in December 2026.</p>
+      </div>
+      <div class="cmp-box rv">
+<!-- compare: built by tools/build_agents.py from llms-full.txt, do not edit by hand -->
+<table class="cmp">
+<thead><tr><td></td><th scope="col" class="ml">MotoLean: Corner Coach</th><th scope="col" data-i18n="cmpH">Typical lean angle apps</th></tr></thead>
+<tbody>
+<tr><th scope="row" data-i18n="cmpR1">Live lean angle, max left and right</th><td class="ml" data-i18n="cmpM1">Yes, free</td><td class="ot" data-i18n="cmpO1">Yes</td></tr>
+<tr><th scope="row" data-i18n="cmpR2">Lean angle spoken after each corner</th><td class="ml" data-i18n="cmpM2">Yes, free</td><td class="ot" data-i18n="cmpO2">Rare</td></tr>
+<tr><th scope="row" data-i18n="cmpR3">Score for each corner</th><td class="ml" data-i18n="cmpM3">0–100, in four phases (Pro)</td><td class="ot" data-i18n="cmpO3">Rare; some score the whole ride</td></tr>
+<tr><th scope="row" data-i18n="cmpR4">Spoken tip for the next corner</th><td class="ml" data-i18n="cmpM4">Yes, one of 12 tips (Pro)</td><td class="ot" data-i18n="cmpO4">Not found</td></tr>
+<tr><th scope="row" data-i18n="cmpR5">Rewards speed or lean</th><td class="ml" data-i18n="cmpM5">Never</td><td class="ot" data-i18n="cmpO5">Some have leaderboards by lean or speed</td></tr>
+<tr><th scope="row" data-i18n="cmpR6">Account required</th><td class="ml" data-i18n="cmpM6">No</td><td class="ot" data-i18n="cmpO6">Varies</td></tr>
+<tr><th scope="row" data-i18n="cmpR7">Platforms</th><td class="ml" data-i18n="cmpM7">iPhone</td><td class="ot" data-i18n="cmpO7">Varies</td></tr>
+</tbody>
+</table>
+<!-- /compare -->
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="wrap faq-grid">
+      <div class="rv">
+        <span class="label" data-i18n="faqLabel">Questions</span>
+        <h2 style="margin-top:26px" data-i18n-html="faqTitle">What riders <em>ask.</em></h2>
+      </div>
+      <div class="faq-list rv">
+<!-- faq: built by tools/build_agents.py from llms-full.txt, do not edit by hand -->
+<h3 data-i18n="faqQ1">What is the best app to measure lean angle on a motorcycle?</h3>
+<p data-i18n-html="faqA1">For iPhone, MotoLean: Corner Coach measures the real lean angle left and right from the phone's motion sensors and speaks it in your headset after every corner. Lean angle, voice and ride history are free.</p>
+<h3 data-i18n="faqQ2">Is there an app that coaches motorcycle cornering?</h3>
+<p data-i18n-html="faqA2">Yes. MotoLean: Corner Coach scores every corner from 0 to 100 across four phases (braking, tip-in, apex, exit) and, about four seconds after the exit, gives one spoken tip for the weakest phase. The score rewards smoothness and timing, never speed or lean.</p>
+<h3 data-i18n="faqQ3">How accurate is a phone lean angle app?</h3>
+<p data-i18n-html="faqA3">With the phone mounted firmly, MotoLean's accuracy is about ±2–5°. Handlebar calibration keeps left and right symmetric, and each corner is checked with the gyroscope. On road tests the measured lean matched the physics of the turn (ratio 0.96–1.00).</p>
+<h3 data-i18n="faqQ4">Can I use a lean angle app with a Cardo or Sena headset?</h3>
+<p data-i18n-html="faqA4">Yes. MotoLean speaks through any Bluetooth headset, including Cardo and Sena, and mixes with music.</p>
+<h3 data-i18n="faqQ5">Does it work with the phone in my pocket?</h3>
+<p data-i18n-html="faqA5">No. MotoLean needs the phone mounted firmly on the bike; in a pocket the readings are not reliable.</p>
+<h3 data-i18n="faqQ6">Is there a lean angle app for Android?</h3>
+<p data-i18n-html="faqA6">MotoLean is iPhone only (iOS 17 or later); there is no Android version.</p>
+<h3 data-i18n="faqQ7">How much does MotoLean cost?</h3>
+<p data-i18n-html="faqA7">The app is free. MotoLean Pro, the corner coach, is $4.99 a month, $29.99 a year or $69.99 once (US prices; set by the App Store in each country). The first two rides include Pro free.</p>
+<h3 data-i18n="faqQ8">Is MotoLean available in my country?</h3>
+<p data-i18n-html="faqA8">MotoLean is on the App Store outside the European Union, for example in the US and the UK. As of December 2026 it is not yet available in EU countries.</p>
+<h3 data-i18n="faqQ9">Can I use it for gymkhana?</h3>
+<p data-i18n-html="faqA9">Lean is measured correctly at low speed with the handlebar calibration (validated on figure-eights at 14–15 km/h), but corners slower than about 11 km/h are not scored, and a dedicated gymkhana mode is not available yet.</p>
+<h3 data-i18n="faqQ10">Can I export my data?</h3>
+<p data-i18n-html="faqA10">Yes: GPX and CSV for every ride, and with Pro a CSV for video telemetry overlays.</p>
+<h3 data-i18n="faqQ11">Who makes it?</h3>
+<p data-i18n-html="faqA11">An independent developer who rides; the App Store seller is Ihar Pus. Support: <a href="https://muilton.github.io/motolean-legal/">https://muilton.github.io/motolean-legal/</a></p>
+<!-- /faq -->
+      </div>
+    </div>
+  </section>
+
   <section class="donate" id="donate">
     <div class="wrap">
       <div class="rv">
@@ -908,7 +1085,7 @@ footer .credit a { color: var(--stone-2); }
   <section class="finale" id="get">
     <div class="bg"><img src="img/photo/track-2400.jpg" srcset="img/photo/track-1200.jpg 1200w, img/photo/track-2400.jpg 2400w" sizes="100vw" alt="" loading="lazy"></div>
     <div class="wrap rv">
-      <span class="label" data-i18n="finLabel">MotoLean 1.0 · iPhone</span>
+      <span class="label" data-i18n="finLabel">MotoLean 1.3 · iPhone</span>
       <h2 data-i18n-html="finTitle">Ride <em>the numbers.</em></h2>
       <p class="lead" data-i18n="finLead">A complete corner model for iPhone. Your first two rides with the whole coach are free.</p>
       <div class="actions">
@@ -928,6 +1105,9 @@ footer .credit a { color: var(--stone-2); }
       <a href="mailto:muilton.apps@gmail.com" data-i18n="contact">Contact</a>
       <a href="agents/" data-i18n="agents">For AI assistants</a>
     </div>
+<!-- updated: built by tools/build_agents.py from llms-full.txt, do not edit by hand -->
+<p class="updated"><span data-i18n="updated">Updated:</span> <time data-date datetime="2026-12-11">11 December 2026</time> · <span data-i18n="version">version</span> 1.3</p>
+<!-- /updated -->
     <div class="credit"><span data-i18n="credit">Photography via Unsplash:</span> <a href="https://unsplash.com/photos/fjVnFfC1-BY">Harlie Raethel</a> · <a href="https://unsplash.com/photos/4ldc6lB9oBw">Nick van der Wiel</a> · <a href="https://unsplash.com/photos/A-15Xn_QSwc" data-i18n="credit3">track photo</a></div>
   </div>
 </footer>
@@ -991,6 +1171,9 @@ footer .credit a { color: var(--stone-2); }
       if (on) { document.getElementById("lang-cur").textContent = b.querySelector("small").textContent; langBtn.setAttribute("aria-label", "Language: " + b.firstChild.textContent); }
     });
     // Screenshots exist in English and Russian; every other language shows the English ones.
+    document.querySelectorAll("time[data-date]").forEach(el => {
+      try { el.textContent = new Intl.DateTimeFormat(lang, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(el.getAttribute("datetime"))); } catch (e) {}
+    });
     document.querySelectorAll("img[data-shot]").forEach(img => img.src = `img/${lang === "ru" ? "ru_" : ""}${img.dataset.shot}.jpg`);
     document.getElementById("cspd").textContent = `62 ${kmh()}`; document.getElementById("cunit").textContent = kmh();
     if (typeof renderFeed === "function") try { renderFeed(); } catch (e) {}
