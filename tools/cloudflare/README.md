@@ -9,7 +9,13 @@
 | ИИ-краулеры, ИИ-поиск, ассистенты, поисковики | Cloudflare Worker `motolean-ai-visits` (этот каталог) шлёт в Umami событие по User-Agent | Umami → Events: **AI assistant**, **AI search**, **AI training**, **Search engine**; свойства `bot`, `operator`, `path`, `status`, `country` |
 | То же, глазами Cloudflare | AI Crawl Control (бесплатно, по User-Agent; во вкладке Metrics на бесплатном тарифе только 24 часа) | Cloudflare → motolean.app → AI Crawl Control |
 
-Боты JavaScript не выполняют, поэтому без серверного слоя Umami их не видит. Скрипт Umami сам отбрасывает ботов, так что люди и боты не смешиваются.
+Боты JavaScript не выполняют, поэтому без серверного слоя Umami их не видит. Скрипт Umami сам отбрасывает ботов.
+
+На бесплатном Umami Cloud можно только один сайт, поэтому события ботов идут в тот же сайт, но с хостом **bots.motolean.app**. Как смотреть:
+- только люди: Umami → Filter → Hostname = `motolean.app` (удобно сохранить как сегмент «Люди»);
+- только боты: Events, или Filter → Hostname = `bots.motolean.app`; бот, путь и страна — во вкладке Properties у событий.
+
+Worker отправляет события с User-Agent обычного Chrome (Umami отбрасывает запросы с «ботовым» User-Agent), поэтому в столбцах «Браузер/Устройство/Город» у этих событий Chrome, Desktop и город дата-центра Cloudflare; настоящие данные — в свойствах `bot`, `operator`, `path`, `status`, `country`. Адрес приёма Umami Cloud — `https://gateway.umami.is/api/send` (тот же, что у скрипта на сайте).
 
 Что значат группы:
 - **AI assistant** — страницу открыли прямо сейчас, потому что человек спросил ассистента (ChatGPT-User, Claude-User, Perplexity-User…). Самый ценный сигнал: о MotoLean спрашивают.

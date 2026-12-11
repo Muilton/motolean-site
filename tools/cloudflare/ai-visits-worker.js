@@ -11,9 +11,9 @@
 // paste this file, Deploy; then Settings → Domains & Routes → Add route
 // "motolean.app/*" (zone motolean.app), failure mode "Fail open". See tools/cloudflare/README.md.
 
-const UMAMI_URL = "https://cloud.umami.is/api/send";
+const UMAMI_URL = "https://gateway.umami.is/api/send";
 const UMAMI_WEBSITE = "f6e3da22-f4b6-42c2-b751-bf8875ed9d1b";
-const HOST = "motolean.app";
+const HOST = "bots.motolean.app"; // a separate hostname keeps bots apart from people in Umami
 
 // [pattern in User-Agent, name, operator, kind]
 // kind: "AI assistant" — fetched live because a person asked an assistant;
@@ -80,7 +80,7 @@ async function report(request, response, bot) {
   };
   await fetch(UMAMI_URL, {
     method: "POST",
-    headers: { "Content-Type": "application/json", "User-Agent": "Mozilla/5.0 (Server)" },
+    headers: { "Content-Type": "application/json", "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" },
     body: JSON.stringify(body),
   });
 }
