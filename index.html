@@ -1294,6 +1294,19 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
   };
   const label = el => (el.getAttribute("data-don") || el.textContent || "").replace(/\s+/g, " ").trim().slice(0, 60);
   const lang = () => document.documentElement.lang || "en";
+  // People who came from an AI assistant's answer (by referrer or the utm_source the assistant adds).
+  addEventListener("load", () => setTimeout(() => {
+    const AI = { "chatgpt.com": "ChatGPT", "chat.openai.com": "ChatGPT", "openai.com": "ChatGPT",
+      "perplexity.ai": "Perplexity", "claude.ai": "Claude", "gemini.google.com": "Gemini",
+      "copilot.microsoft.com": "Copilot", "chat.mistral.ai": "Mistral", "chat.deepseek.com": "DeepSeek",
+      "grok.com": "Grok", "you.com": "You.com", "meta.ai": "Meta AI", "kagi.com": "Kagi" };
+    const find = h => { h = (h || "").toLowerCase().replace(/^www\./, "");
+      for (const d in AI) if (h === d || h.endsWith("." + d)) return AI[d]; return null; };
+    let src = null, how = "";
+    try { const u = new URLSearchParams(location.search).get("utm_source"); if (u) { src = find(u); how = "utm"; } } catch (e) {}
+    if (!src && document.referrer) { try { src = find(new URL(document.referrer).hostname); how = "referrer"; } catch (e) {} }
+    if (src) send("From AI assistant", { source: src, via: how, lang: lang() });
+  }, 1200));
   document.addEventListener("click", e => {
     const el = e.target.closest("a, button");
     if (!el) return;
