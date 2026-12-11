@@ -20,7 +20,7 @@ jobs:
         run: |
           KEY=$(ls | grep -E '^[0-9a-f]{32}\.txt$')
           for i in $(seq 1 20); do
-            curl -sf "https://muilton.github.io/motolean-site/$KEY" >/dev/null && exit 0
+            curl -sf "https://motolean.app/$KEY" >/dev/null && exit 0
             sleep 15
           done
           echo "key file is not live"; exit 1

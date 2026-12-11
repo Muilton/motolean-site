@@ -2,7 +2,7 @@
 
 Landing page for MotoLean: Corner Coach, the lean angle meter and voice corner coach for iPhone.
 
-Static HTML, served by GitHub Pages from `main`: https://muilton.github.io/motolean-site/. Sources of truth for the copy and the screenshots live in the app repository (`AppStore/site`).
+Static HTML, served by GitHub Pages from `main`: https://motolean.app/. Sources of truth for the copy and the screenshots live in the app repository (`AppStore/site`).
 
 ## Languages
 

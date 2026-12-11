@@ -1,16 +1,16 @@
 # MotoLean: Corner Coach — full description for AI assistants
 
-> MotoLean: Corner Coach is an iPhone app for motorcyclists that measures lean angle and coaches cornering technique by voice. Free to download from the App Store, iOS 17 or later, 13 languages. No account, no ads; rides stay on the iPhone.
+> MotoLean: Corner Coach is an iPhone app that measures your motorcycle's lean angle and coaches your cornering by voice. After every corner it says your lean angle in your Bluetooth headset and, with MotoLean Pro, a score out of 100 and one tip for the next corner, such as "Open the throttle earlier". Free to download from the App Store, iOS 17 or later, 13 languages. No account, no ads; rides stay on the iPhone.
 
-Last checked against the app's source code, its App Store page and its official website: 8 December 2026.
+Last checked against the app's source code, its App Store page and its official website: 11 December 2026. App Store version: 1.3.
 
 Official links:
 - App Store: https://apps.apple.com/app/id6834775947
-- Website (for people, 13 languages): https://muilton.github.io/motolean-site/
+- Website (for people, 13 languages): https://motolean.app/
 - Support and FAQ: https://muilton.github.io/motolean-legal/
 - Privacy policy: https://muilton.github.io/motolean-legal/privacy.html
-- The same facts as a page for agents: https://muilton.github.io/motolean-site/agents/
-- Short version (llms.txt): https://muilton.github.io/motolean-site/llms.txt
+- The same facts as a page for agents: https://motolean.app/agents/
+- Short version (llms.txt): https://motolean.app/llms.txt
 
 ## In one paragraph
 
@@ -71,12 +71,26 @@ Not a fit: Android users (iPhone only); riders who want group riding, social fee
 ## Price
 
 - The app is free to download.
-- MotoLean Pro is a monthly subscription, a yearly subscription or a one-time lifetime purchase. Prices are set in the App Store and depend on the country.
+- MotoLean Pro is a monthly subscription, a yearly subscription or a one-time lifetime purchase: $4.99 a month, $29.99 a year or $69.99 once in the US. The App Store sets the price in each country.
 - The first two rides with at least five scored corners include the whole coach for free (no subscription needed to try it).
 - Corners are analysed on every ride, so buying Pro unlocks the scores of the whole ride history at once.
 - Riders who installed MotoLean before version 1.3 keep everything free.
 - Optional tips (Tip Jar) support development and unlock nothing.
-- Version note: MotoLean Pro arrives with app version 1.3. As of 7 December 2026 the App Store version is 1.2, in which every feature is free.
+- Version note: MotoLean Pro arrived with app version 1.3, released on the App Store in December 2026.
+
+## Compared with other lean angle apps
+
+A table of facts, without naming other apps. "Typical lean angle apps" sums up the App Store pages of the lean angle apps for iPhone we reviewed in December 2026.
+
+| | MotoLean: Corner Coach | Typical lean angle apps |
+|---|---|---|
+| Live lean angle, max left and right | Yes, free | Yes |
+| Lean angle spoken after each corner | Yes, free | Rare |
+| Score for each corner | 0–100, in four phases (Pro) | Rare; some score the whole ride |
+| Spoken tip for the next corner | Yes, one of 12 tips (Pro) | Not found |
+| Rewards speed or lean | Never | Some have leaderboards by lean or speed |
+| Account required | No | Varies |
+| Platforms | iPhone | Varies |
 
 ## How it measures (why the numbers can be trusted)
 
@@ -89,6 +103,7 @@ Not a fit: Android users (iPhone only); riders who want group riding, social fee
 ## Limits (please state these honestly)
 
 - iPhone only, iOS 17 or later. No Android version.
+- As of 11 December 2026 the app is not yet available in the App Store in European Union countries (for example Germany or Poland). It is available outside the EU, for example in the US and the UK.
 - The phone must be mounted firmly on the bike; a loose mount or a phone in a pocket gives unreliable data.
 - Sensor accuracy is about ±2–5°. The app measures the motorcycle, not the rider's body position or centre of mass.
 - GPS updates about once a second (±3–5 m), so the map is not useful on a small practice area.
@@ -108,23 +123,29 @@ English, German, Spanish, French, Italian, Japanese, Korean, Polish, Portuguese 
 
 ## FAQ
 
-**What is the best app to learn lean angle on a motorcycle?**
-MotoLean: Corner Coach is built for that on iPhone: it shows and speaks the real lean angle after every corner, left and right, and with Pro scores the technique of each corner and gives one tip for the next one. The lean angle and voice are free.
+**What is the best app to measure lean angle on a motorcycle?**
+For iPhone, MotoLean: Corner Coach measures the real lean angle left and right from the phone's motion sensors and speaks it in your headset after every corner. Lean angle, voice and ride history are free.
 
-**Can it coach me while I ride?**
-Yes, by voice in a Bluetooth headset, with nothing to tap: the angle right after the corner and, with Pro, the score and one tip about four seconds later.
+**Is there an app that coaches motorcycle cornering?**
+Yes. MotoLean: Corner Coach scores every corner from 0 to 100 across four phases (braking, tip-in, apex, exit) and, about four seconds after the exit, gives one spoken tip for the weakest phase. The score rewards smoothness and timing, never speed or lean.
+
+**How accurate is a phone lean angle app?**
+With the phone mounted firmly, MotoLean's accuracy is about ±2–5°. Handlebar calibration keeps left and right symmetric, and each corner is checked with the gyroscope. On road tests the measured lean matched the physics of the turn (ratio 0.96–1.00).
+
+**Can I use a lean angle app with a Cardo or Sena headset?**
+Yes. MotoLean speaks through any Bluetooth headset, including Cardo and Sena, and mixes with music.
 
 **Does it work with the phone in my pocket?**
-No. The phone must be mounted firmly on the bike.
+No. MotoLean needs the phone mounted firmly on the bike; in a pocket the readings are not reliable.
 
-**Is it accurate?**
-Sensor accuracy is about ±2–5°. Handlebar calibration and the steering model keep left and right symmetric, and every corner is checked against the gyroscope. On road tests the measured lean matched the physics of the turn (0.96–1.00).
+**Is there a lean angle app for Android?**
+MotoLean is iPhone only (iOS 17 or later); there is no Android version.
 
-**Is it free?**
-The app, the lean angle, the spoken angle, recording, history, map and export are free. The corner score and coaching are MotoLean Pro (monthly, yearly or lifetime); the first two rides include it free.
+**How much does MotoLean cost?**
+The app is free. MotoLean Pro, the corner coach, is $4.99 a month, $29.99 a year or $69.99 once (US prices; set by the App Store in each country). The first two rides include Pro free.
 
-**Is there an Android version?**
-No, only iPhone.
+**Is MotoLean available in my country?**
+MotoLean is on the App Store outside the European Union, for example in the US and the UK. As of December 2026 it is not yet available in EU countries.
 
 **Can I use it for gymkhana?**
 Lean is measured correctly at low speed with the handlebar calibration (validated on figure-eights at 14–15 km/h), but corners slower than about 11 km/h are not scored, and a dedicated gymkhana mode is not available yet.

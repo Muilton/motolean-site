@@ -4,9 +4,8 @@
 Every URL in sitemap.xml is sent to https://api.indexnow.org/indexnow in one request. Bing's index also
 feeds Copilot and the web search of ChatGPT, so this is the quickest way to get new facts in front of them.
 
-The key is the name of the one <32 hex>.txt file in the repository root; the file holds the key itself.
-GitHub Pages serves the site under /motolean-site/, so the key file sits there too and is passed as
-keyLocation, which lets it cover every URL under /motolean-site/.
+The key is the name of the one <32 hex>.txt file in the repository root, which is the root of motolean.app,
+so it covers every address of the site; the file holds the key itself. Answer 200 or 202 means accepted.
 
 Run by .github/workflows/indexnow.yml after each Pages deployment; by hand: python3 tools/indexnow.py
 (--dry-run prints the request without sending it).
@@ -20,8 +19,8 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SITE = "https://muilton.github.io/motolean-site/"
-HOST = "muilton.github.io"
+SITE = "https://motolean.app/"
+HOST = "motolean.app"
 ENDPOINT = "https://api.indexnow.org/indexnow"
 
 
@@ -38,7 +37,7 @@ def key() -> str:
 def urls() -> list[str]:
     ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
     locs = [e.text.strip() for e in ET.parse(ROOT / "sitemap.xml").getroot().findall("s:url/s:loc", ns)]
-    # Only this site's pages: the key file covers /motolean-site/ and nothing else.
+    # Only motolean.app: the support site on github.io is another host.
     return [u for u in locs if u.startswith(SITE)]
 
 
