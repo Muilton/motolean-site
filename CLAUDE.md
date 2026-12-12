@@ -1,6 +1,6 @@
 # MotoLean site
 
-Сайт приложения MotoLean: Corner Coach: https://motolean.app/ (GitHub Pages из `main`, корень репозитория; домен куплен в Cloudflare, файл `CNAME`, DNS-записи в режиме «DNS only»). Старый адрес muilton.github.io/motolean-site/ GitHub перенаправляет на домен. Владелец пишет по-русски: отвечать и писать документы по-русски, сообщения коммитов по-английски.
+Сайт приложения MotoLean: Corner Coach: https://motolean.app/ (GitHub Pages из `main`, корень репозитория; домен куплен в Cloudflare, файл `CNAME`, DNS-записи в режиме Proxied: ответы идут через Cloudflare, `server: cloudflare`, проверено 12 декабря 2026; это указано в политике конфиденциальности). Старый адрес muilton.github.io/motolean-site/ GitHub перенаправляет на домен. Владелец пишет по-русски: отвечать и писать документы по-русски, сообщения коммитов по-английски.
 
 Один проект, две части с одной и той же информацией:
 
