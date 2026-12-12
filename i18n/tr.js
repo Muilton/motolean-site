@@ -135,5 +135,5 @@
   faqQ10: "Verilerimi dışa aktarabilir miyim?",
   faqA10: "Evet: her sürüş için GPX ve CSV, Pro ile ayrıca video telemetri katmanları için CSV.",
   faqQ11: "Uygulamayı kim geliştiriyor?",
-  faqA11: "Kendisi de motosiklet süren bağımsız bir geliştirici; App Store’daki satıcı Ihar Pus. Destek: <a href=\"https://muilton.github.io/motolean-legal/\">https://muilton.github.io/motolean-legal/</a>",
+  faqA11: "Kendisi de motosiklet süren bağımsız bir geliştirici; App Store’daki satıcı Ihar Pus. Destek: <a href=\"https://motolean.app/support/\">https://motolean.app/support/</a>",
 };

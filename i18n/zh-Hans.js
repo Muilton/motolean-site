@@ -135,5 +135,5 @@
   faqQ10: "能导出我的数据吗？",
   faqA10: "可以：每次骑行都可导出 GPX 和 CSV；开通 Pro 后还可导出用于视频遥测叠加的 CSV。",
   faqQ11: "谁开发的？",
-  faqA11: "一位自己也骑车的独立开发者；App Store 上的卖家为 Ihar Pus。支持：<a href=\"https://muilton.github.io/motolean-legal/\">https://muilton.github.io/motolean-legal/</a>",
+  faqA11: "一位自己也骑车的独立开发者；App Store 上的卖家为 Ihar Pus。支持：<a href=\"https://motolean.app/support/\">https://motolean.app/support/</a>",
 };

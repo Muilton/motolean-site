@@ -1,12 +1,12 @@
 # MotoLean site
 
-Сайт приложения MotoLean: Corner Coach: https://motolean.app/ (GitHub Pages из `main`, корень репозитория; домен куплен в Cloudflare, файл `CNAME`, DNS-записи в режиме «DNS only»). Старый адрес muilton.github.io/motolean-site/ GitHub перенаправляет на домен. Владелец пишет по-русски: отвечать и писать документы по-русски, сообщения коммитов по-английски.
+Сайт приложения MotoLean: Corner Coach: https://motolean.app/ (GitHub Pages из `main`, корень репозитория; домен куплен в Cloudflare, файл `CNAME`, DNS-записи в режиме Proxied: ответы идут через Cloudflare, `server: cloudflare`, проверено 12 декабря 2026; это указано в политике конфиденциальности). Старый адрес muilton.github.io/motolean-site/ GitHub перенаправляет на домен. Владелец пишет по-русски: отвечать и писать документы по-русски, сообщения коммитов по-английски.
 
 Один проект, две части с одной и той же информацией:
 
 | Часть | Для кого | Файлы |
 |---|---|---|
-| Сайт для людей | райдеры, 13 языков | `index.html`, `i18n/<код>.js`, `img/`, `fonts/` |
+| Сайт для людей | райдеры, 13 языков | `index.html`, `i18n/<код>.js`, `img/`, `fonts/`; поддержка `support/` и политика конфиденциальности `privacy/` (только английский) |
 | Подсайт для агентов | ИИ-ассистенты (Claude, ChatGPT, Gemini, Perplexity) и поисковые агенты | `llms.txt`, `llms-full.txt`, `agents/index.html`, `robots.txt`, `sitemap.xml`, `tools/build_agents.py` |
 
 ## Главное правило: обе части всегда одинаковые
@@ -16,7 +16,7 @@
 - Поменялся сайт для людей (`index.html` и все 12 словарей в `i18n/`) → поправить `llms-full.txt`, при смене ключевых фактов `llms.txt`, затем `python3 tools/build_agents.py`.
 - Поменялся `llms-full.txt` или `llms.txt` → поправить `index.html` и все 12 словарей в `i18n/`.
 - `agents/index.html` и в `index.html` блоки между маркерами `agents-jsonld` (MobileApplication и FAQPage), `compare` (таблица сравнения), `faq` (видимый FAQ) и `updated` (строка «Updated» в подвале) руками не править: их пишет `tools/build_agents.py` из `llms-full.txt` (разделы «FAQ», «Compared with other lean angle apps», строка «Last checked»). Версия (`VERSION`), список функций и тарифы с ценами в JSON-LD — в самом скрипте. Переводы этих блоков — ключи `faqQ*`/`faqA*`/`cmp*` в `i18n/`; скрипт печатает, каких ключей не хватает в словарях. Меняется порядок или число вопросов в FAQ — переписать ключи во всех 12 словарях.
-- В `sitemap.xml` только канонические адреса: главная без `?lang=`, `agents/`, llms-файлы. `<link rel="canonical">` главной указывает на корень; переводы подставляет скрипт, поэтому `?lang=` в sitemap и `hreflang` не возвращать, пока нет статических страниц `/ru/` и т. д.
+- В `sitemap.xml` только канонические адреса: главная без `?lang=`, `support/`, `privacy/`, `agents/`, llms-файлы. `<link rel="canonical">` главной указывает на корень; переводы подставляет скрипт, поэтому `?lang=` в sitemap и `hreflang` не возвращать, пока нет статических страниц `/ru/` и т. д.
 - После изменений обновить «Last checked» в `llms-full.txt` (из неё скрипт берёт дату для `/agents/` и строки «Updated» на сайте) и `lastmod` в `sitemap.xml`, адреса в IndexNow после слияния отправит workflow `IndexNow`.
 - Таблица Free и Pro (`#free-pro`, ключи `fp*`) повторяет `ProComparison.rows` из приложения (`MotoLean/ProComparisonView.swift`); список в `llms-full.txt` («Features») — те же строки. Меняется Pro → меняются все три.
 - Писать только проверенное по коду приложения (`Muilton/MotoLean`, `docs/app-guide.md`), странице App Store и этому сайту. Планы не выдавать за готовые функции.
@@ -31,4 +31,4 @@
 
 - Статистика посещений: Umami Cloud (скрипт в `<head>` `index.html`). На подсайте для агентов статистики нет, страница без скриптов.
 - IndexNow: файл-ключ `2a6a9f891bc95a9edbe7001ca7a05c8e.txt` в корне (не удалять и не переименовывать). `tools/indexnow.py` отправляет все адреса motolean.app из `sitemap.xml`; его сам запускает workflow `.github/workflows/indexnow.yml` после каждой публикации Pages, руками — `python3 tools/indexnow.py`.
-- `robots.txt`, `llms.txt` и `sitemap.xml` лежат в корне домена (`motolean.app/robots.txt`), где их ищут боты. Сайт поддержки и политика конфиденциальности остаются на `muilton.github.io/motolean-legal/`.
+- `robots.txt`, `llms.txt` и `sitemap.xml` лежат в корне домена (`motolean.app/robots.txt`), где их ищут боты. Поддержка (`motolean.app/support/`) и политика конфиденциальности (`motolean.app/privacy/`) — часть этого сайта; их адреса стоят в приложении (`AppLinks` в `SupportView.swift`) и в App Store Connect. Старые адреса `muilton.github.io/motolean-legal/` перенаправляют сюда. Меняется политика или ответы поддержки → разделы «Support» и «Privacy» в `llms-full.txt` в том же PR.

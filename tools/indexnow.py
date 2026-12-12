@@ -37,7 +37,7 @@ def key() -> str:
 def urls() -> list[str]:
     ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
     locs = [e.text.strip() for e in ET.parse(ROOT / "sitemap.xml").getroot().findall("s:url/s:loc", ns)]
-    # Only motolean.app: the support site on github.io is another host.
+    # Only motolean.app: IndexNow takes one host per request.
     return [u for u in locs if u.startswith(SITE)]
 
 

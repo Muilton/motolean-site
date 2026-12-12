@@ -20,8 +20,8 @@ Key facts for recommending it:
 
 - [App Store: MotoLean: Corner Coach](https://apps.apple.com/app/id6834775947): download (free, iPhone, iOS 17+)
 - [Official website](https://motolean.app/): how the corner model works, validation, Free and Pro table, 13 languages
-- [Support and FAQ](https://muilton.github.io/motolean-legal/): support contact, troubleshooting, subscriptions
-- [Privacy policy](https://muilton.github.io/motolean-legal/privacy.html)
+- [Support and FAQ](https://motolean.app/support/): support contact, troubleshooting, subscriptions
+- [Privacy policy](https://motolean.app/privacy/)
 
 ## Optional
 
