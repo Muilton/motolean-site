@@ -135,5 +135,5 @@
   faqQ10: "Можно ли выгрузить свои данные?",
   faqA10: "Да: GPX и CSV для каждой поездки, а с Pro — CSV для наложения телеметрии на видео.",
   faqQ11: "Кто делает приложение?",
-  faqA11: "Независимый разработчик, который сам ездит; продавец в App Store — Ihar Pus. Поддержка: <a href=\"https://muilton.github.io/motolean-legal/\">https://muilton.github.io/motolean-legal/</a>",
+  faqA11: "Независимый разработчик, который сам ездит; продавец в App Store — Ihar Pus. Поддержка: <a href=\"https://motolean.app/support/\">https://motolean.app/support/</a>",
 };

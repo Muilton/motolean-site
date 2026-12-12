@@ -135,5 +135,5 @@
   faqQ10: "¿Puedo exportar mis datos?",
   faqA10: "Sí: GPX y CSV de cada salida y, con Pro, un CSV para superponer telemetría en vídeo.",
   faqQ11: "¿Quién la desarrolla?",
-  faqA11: "Un desarrollador independiente que también conduce moto; el vendedor en el App Store es Ihar Pus. Soporte: <a href=\"https://muilton.github.io/motolean-legal/\">https://muilton.github.io/motolean-legal/</a>",
+  faqA11: "Un desarrollador independiente que también conduce moto; el vendedor en el App Store es Ihar Pus. Soporte: <a href=\"https://motolean.app/support/\">https://motolean.app/support/</a>",
 };

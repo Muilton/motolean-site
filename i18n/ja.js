@@ -135,5 +135,5 @@
   faqQ10: "データを書き出せる？",
   faqA10: "はい。走行ごとにGPXとCSV、Proなら動画のテレメトリー合成用CSVも書き出せます。",
   faqQ11: "誰が作っているの？",
-  faqA11: "自らもバイクに乗る個人開発者です。App Storeの販売元はIhar Pus。サポート：<a href=\"https://muilton.github.io/motolean-legal/\">https://muilton.github.io/motolean-legal/</a>",
+  faqA11: "自らもバイクに乗る個人開発者です。App Storeの販売元はIhar Pus。サポート：<a href=\"https://motolean.app/support/\">https://motolean.app/support/</a>",
 };

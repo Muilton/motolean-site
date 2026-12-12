@@ -34,6 +34,7 @@ app = {
            {"@type":"Offer","name":"MotoLean Pro monthly (in-app subscription, US price)","price":"4.99","priceCurrency":"USD","url":STORE},
            {"@type":"Offer","name":"MotoLean Pro yearly (in-app subscription, US price)","price":"29.99","priceCurrency":"USD","url":STORE},
            {"@type":"Offer","name":"MotoLean Pro lifetime (one-time in-app purchase, US price)","price":"69.99","priceCurrency":"USD","url":STORE}],
+ "softwareHelp":{"@type":"WebPage","name":"Support and FAQ","url":SITE+"support/"},
  "author":{"@type":"Person","name":"Ihar Pus"},
  "publisher":{"@type":"Person","name":"Ihar Pus"},
  "audience":{"@type":"Audience","audienceType":"Motorcycle riders learning to lean and improve cornering technique"}
@@ -114,7 +115,7 @@ nav ul{{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1rem}} s
 <p><a class="cta" href="{STORE}">Download on the App Store</a></p>
 <p><small>Free to download · iPhone, iOS 17 or later · 13 languages · no account, no ads · version {VERSION} · last checked {checked}</small></p>
 <nav aria-label="Contents"><ul>
-<li><a href="#who-it-is-for">Who it is for</a></li><li><a href="#features">Features</a></li><li><a href="#price">Price</a></li><li><a href="#compared-with-other-lean-angle-apps">Compared</a></li><li><a href="#limits">Limits</a></li><li><a href="#faq">FAQ</a></li><li><a href="#links">Official links</a></li></ul></nav>
+<li><a href="#who-it-is-for">Who it is for</a></li><li><a href="#features">Features</a></li><li><a href="#price">Price</a></li><li><a href="#compared-with-other-lean-angle-apps">Compared</a></li><li><a href="#limits">Limits</a></li><li><a href="#privacy">Privacy</a></li><li><a href="#faq">FAQ</a></li><li><a href="#links">Official links</a></li></ul></nav>
 </header>
 <main>
 {chr(10).join(out)}
@@ -127,8 +128,8 @@ nav ul{{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1rem}} s
 <ul>
 <li><a href="{STORE}">App Store: MotoLean: Corner Coach</a></li>
 <li><a href="../">Official website</a>: how the corner model works, validation, Free and Pro</li>
-<li><a href="https://muilton.github.io/motolean-legal/">Support and FAQ</a></li>
-<li><a href="https://muilton.github.io/motolean-legal/privacy.html">Privacy policy</a></li>
+<li><a href="https://motolean.app/support/">Support and FAQ</a></li>
+<li><a href="https://motolean.app/privacy/">Privacy policy</a></li>
 </ul>
 </section>
 </main>

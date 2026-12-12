@@ -14,7 +14,7 @@ The "Free and Pro" table (`#free-pro`, keys `fp*`) lists the same rows as the ap
 
 The same facts about the app, for AI assistants and search agents: `llms.txt` (short map), `llms-full.txt` (full description, the source for the agent page), `agents/index.html` (plain HTML with schema.org `MobileApplication` and `FAQPage`), `robots.txt`, `sitemap.xml`. `python3 tools/build_agents.py` rebuilds `agents/index.html` and the JSON-LD block in `index.html` from `llms-full.txt`. The site and these files must always say the same thing: see `CLAUDE.md`.
 
-Support and privacy policy: https://muilton.github.io/motolean-legal/
+Support: https://motolean.app/support/ (`support/`), privacy policy: https://motolean.app/privacy/ (`privacy/`).
 
 ## Third-party assets
 

@@ -135,5 +135,5 @@
   faqQ10: "데이터를 내보낼 수 있나요?",
   faqA10: "네. 주행마다 GPX와 CSV를, Pro에서는 영상 텔레메트리 오버레이용 CSV도 내보낼 수 있습니다.",
   faqQ11: "누가 만드나요?",
-  faqA11: "직접 오토바이를 타는 독립 개발자입니다. App Store 판매자는 Ihar Pus입니다. 지원: <a href=\"https://muilton.github.io/motolean-legal/\">https://muilton.github.io/motolean-legal/</a>",
+  faqA11: "직접 오토바이를 타는 독립 개발자입니다. App Store 판매자는 Ihar Pus입니다. 지원: <a href=\"https://motolean.app/support/\">https://motolean.app/support/</a>",
 };
