@@ -76,6 +76,31 @@ Not a fit: Android users (iPhone only); riders who want group riding, social fee
 - A picture of the ride for Stories (9:16) or posts (4:5), on a generated dark background or the rider's own photo: route, peak lean left and right, distance, time, corners and, if the rider wants, speeds and climb. Free.
 - With MotoLean Pro (or on the two free trial rides) it also shows the average corner score of the ride, the phase the rider rode best with its points (for example "Tip-in · 23/25") and the one tip to work on (for example "Open the throttle earlier"). The score needs at least 3 scored corners; the tip appears when the same tip came up in at least 2 corners. A switch hides this block.
 
+## Free vs Pro
+
+The same rows, in the same order, as the "Free and Pro" table on the website (https://motolean.app/#free-pro) and the "Free and Pro" screen in the app. Prices are US App Store prices; the App Store sets the price in each country. Pro is a monthly or yearly subscription or a one-time lifetime purchase.
+
+| Feature | Free | MotoLean Pro |
+|---|---|---|
+| Live lean angle, max left and right | Yes | Yes |
+| Angle and side spoken after each corner | Yes | Yes |
+| Over-lean alert in your headset | Yes | Yes |
+| Records with the screen locked, auto-pause | Yes | Yes |
+| Ride history, route map, lean and speed charts | Yes | Yes |
+| Handlebar calibration and a garage of bikes | Yes | Yes |
+| Ride image for Stories and posts | Yes | Yes |
+| GPX and CSV export, iCloud Drive backup | Yes | Yes |
+| Siri, Action button and Shortcuts | Yes | Yes |
+| A score from 0 to 100 for every corner | No | Yes |
+| Spoken verdict and tip after each corner | No | Yes |
+| Breakdown of every corner: braking, tip-in, apex, exit | No | Yes |
+| Repeated corners and Analytics | No | Yes |
+| Rider profile: strengths, left vs right | No | Yes |
+| Score and tip on the ride image | No | Yes |
+| CSV for video overlays | No | Yes |
+| Price (US) | $0 | $4.99 a month, $29.99 a year or $69.99 once |
+| Free trial | — | The first two rides include Pro free |
+
 ## Price
 
 - The app is free to download.

@@ -644,6 +644,8 @@ section { padding-block: clamp(100px, 13vw, 190px); }
 .fp .no { display: inline-block; width: 16px; height: 2px; border-radius: 1px; background: var(--stone-2); vertical-align: middle; }
 .fp .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 @media (max-width: 900px) { .freepro-grid { grid-template-columns: 1fr; } }
+.fp-price { margin: 4px 0 10px; padding-top: 16px; border-top: 1px solid var(--hair); font: 400 14.5px/1.5 var(--sans); color: var(--stone); }
+.fp-price b { color: var(--gold-2); font-weight: 600; }
 @media (max-width: 520px) { .fp-box { padding: 16px 14px 8px; } .fp thead th { width: 66px; letter-spacing: .06em; } .fp tbody th { font-size: 14.5px; } }
 .donate { border-top: 1px solid var(--hair); background: radial-gradient(60% 55% at 85% 15%, rgba(221, 202, 166, .08), transparent 70%), radial-gradient(45% 50% at 10% 90%, rgba(79, 216, 140, .05), transparent 70%), var(--ink); }
 .dons { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 56px; }
@@ -1042,6 +1044,7 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
           <tr class="pro"><th scope="row" data-i18n="fp16">CSV for video overlays</th><td class="m"><span class="no"></span><span class="vh" data-i18n="fpNo">Not included</span></td><td class="m"><span class="ck"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="vh" data-i18n="fpYes">Included</span></td></tr>
           </tbody>
         </table>
+        <p class="fp-price" data-i18n-html="fpPrice"><b>MotoLean Pro:</b> $4.99 a month, $29.99 a year or $69.99 once. US prices; the App Store sets the price in each country. Your first two rides get Pro free.</p>
       </div>
     </div>
   </section>
