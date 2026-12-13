@@ -28,6 +28,7 @@ app = {
  "downloadUrl":STORE,"installUrl":STORE,"url":SITE,
  "sameAs":[STORE],
  "image":SITE+"img/icon.jpg",
+ "screenshot":[SITE+"img/ride.jpg",SITE+"img/corner.jpg",SITE+"img/analytics.jpg",SITE+"img/share.jpg"],
  "inLanguage":["en","de","es","fr","it","ja","ko","pl","pt-BR","ru","tr","uk","zh-Hans"],
  "featureList":features,
  "offers":[{"@type":"Offer","name":"Free download","price":"0","priceCurrency":"USD","url":STORE},
@@ -128,6 +129,7 @@ nav ul{{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1rem}} s
 <ul>
 <li><a href="{STORE}">App Store: MotoLean: Corner Coach</a></li>
 <li><a href="../">Official website</a>: how the corner model works, validation, Free and Pro</li>
+<li><a href="https://motolean.app/accuracy/">Accuracy: how the lean angle is measured and checked</a></li>
 <li><a href="https://motolean.app/support/">Support and FAQ</a></li>
 <li><a href="https://motolean.app/privacy/">Privacy policy</a></li>
 </ul>

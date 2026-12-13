@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How accurate is MotoLean's lean angle? — MotoLean: Corner Coach</title>
+<meta name="description" content="How MotoLean measures your motorcycle's lean angle with an iPhone and how we checked it: about ±2–5° with a firm mount, measured lean within 0.96–1.00 of turn physics on road tests, 8–9° of phantom lean removed on the handlebars.">
+<link rel="canonical" href="https://motolean.app/accuracy/">
+<meta property="og:title" content="How accurate is MotoLean's lean angle?">
+<meta property="og:description" content="About ±2–5° with a firm mount, checked against the physics of the turn. Method, numbers and limits.">
+<meta property="og:url" content="https://motolean.app/accuracy/">
+<meta property="og:image" content="https://motolean.app/img/icon.jpg">
+<meta name="apple-itunes-app" content="app-id=6834775947">
+<link rel="icon" href="/img/icon.jpg">
+<script>
+// Owner's own visits are not counted: open the site once with ?notrack on each browser (?track turns counting back on).
+try { const q = new URLSearchParams(location.search);
+  if (q.has("notrack")) localStorage.setItem("umami.disabled", "1");
+  if (q.has("track")) localStorage.removeItem("umami.disabled"); } catch (e) {}
+</script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="f6e3da22-f4b6-42c2-b751-bf8875ed9d1b" data-domains="motolean.app"></script>
+<link rel="stylesheet" href="/fonts/fonts.css">
+<style>
+/* Same look as the home page: ink black, bone text, one champagne accent. Legal and support text stays in English. */
+:root { --ink: #0a0a0a; --hair: rgba(236, 231, 222, .13); --bone: #ece7de; --stone: #b3ada3; --stone-2: #8a857c; --gold-2: #ddcaa6;
+  --font: "Inter", "Noto Sans Math", system-ui, sans-serif; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ink); color: var(--bone); font: 400 16.5px/1.65 var(--font); -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 760px; margin: 0 auto; padding-inline: max(20px, env(safe-area-inset-left, 0px)) max(20px, env(safe-area-inset-right, 0px)); }
+header { border-bottom: 1px solid var(--hair); }
+header .wrap { display: flex; align-items: center; gap: 24px; height: 68px; max-width: 1280px; }
+.brand { font: 600 21px/1 var(--font); text-decoration: none; letter-spacing: -.02em; color: var(--bone); }
+.brand i { font-style: normal; color: var(--gold-2); }
+nav { margin-left: auto; display: flex; gap: 24px; font: 400 12.5px/1 var(--font); letter-spacing: .16em; text-transform: uppercase; }
+nav a { color: var(--stone); text-decoration: none; } nav a:hover, nav a[aria-current] { color: var(--bone); }
+main { padding-block: 56px 80px; }
+h1 { font-size: clamp(32px, 5vw, 48px); line-height: 1.1; font-weight: 500; letter-spacing: -.03em; margin: 0 0 20px; }
+h2 { font-size: 1.2rem; font-weight: 500; margin: 2.4rem 0 .6rem; color: var(--gold-2); }
+p, li { color: #d9d4ca; } strong { color: var(--bone); font-weight: 600; }
+a { color: var(--gold-2); }
+footer { border-top: 1px solid var(--hair); padding-block: 32px 48px; color: var(--stone-2); font-size: 14px; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 10px 26px; max-width: 1280px; }
+footer a { color: var(--stone); text-decoration: none; } footer a:hover { color: var(--bone); }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 15.5px; }
+th, td { text-align: left; vertical-align: top; padding: .55rem .8rem .55rem 0; border-top: 1px solid var(--hair); color: #d9d4ca; }
+th { font-weight: 500; color: var(--bone); }
+td.n { font-family: ui-monospace, "SF Mono", Menlo, monospace; white-space: nowrap; }
+.big { font-size: clamp(22px, 3vw, 28px); line-height: 1.35; color: var(--bone); }
+</style>
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org","@type":"WebPage","@id":"https://motolean.app/accuracy/",
+ "name":"How accurate is MotoLean's lean angle?",
+ "description":"How MotoLean: Corner Coach measures a motorcycle's lean angle with an iPhone, how it was checked against the physics of the turn, and its limits: about ±2–5° with a firm mount, ratio 0.96–1.00 to turn physics on road tests, 8–9° of phantom lean removed by the steering model.",
+ "url":"https://motolean.app/accuracy/","inLanguage":"en","dateModified":"2026-12-13",
+ "about":{"@id":"https://motolean.app/#app"},
+ "isPartOf":{"@type":"WebSite","url":"https://motolean.app/","name":"MotoLean: Corner Coach"}
+}
+</script>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="/" aria-label="MotoLean home">Moto<i>Lean</i></a>
+  <nav aria-label="Pages"><a href="/">Home</a><a href="/accuracy/" aria-current="page">Accuracy</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a></nav>
+</div></header>
+<main class="wrap">
+<h1>How accurate is MotoLean's lean angle?</h1>
+<p class="big">About ±2–5° with the phone mounted firmly. On road test rides the measured lean matched the lean the turn physically demands to within 0.96–1.00, and on the handlebars the steering model removes 8–9° of phantom lean.</p>
+<p>A lean app is only as good as its numbers. This page shows how MotoLean: Corner Coach measures the lean angle of your motorcycle with an iPhone, how we checked it, and where its limits are.</p>
+
+<h2>What we checked</h2>
+<table>
+<tr><th>Test</th><th>Result</th></tr>
+<tr><td>Road: steady corners from four test rides. Measured lean divided by the lean that GPS speed and gyro turn rate require, φ = arctan(v·ω/g).</td><td class="n">0.96–1.00</td></tr>
+<tr><td>Gymkhana: figure-eights at 14–15 km/h with the phone on the handlebars, peak lean per side, before the steering correction.</td><td class="n">42.4° / 41.0°</td></tr>
+<tr><td>The same ride with the steering model (left / right).</td><td class="n">33.4° / 33.5°</td></tr>
+<tr><td>What turn physics gives for those figure-eights.</td><td class="n">34–36°</td></tr>
+</table>
+<p>No fudge factors: the old empirical corrections were removed once the model matched the physics. With the phone on the bars, turning the handlebars tilts the phone and inflates the lean; the steering model takes that out, and the two sides land within a tenth of a degree of each other.</p>
+
+<h2>How it measures</h2>
+<ol>
+<li><strong>Raw signal.</strong> Attitude, rotation, gravity and acceleration are logged up to 100 times a second, with every field of every GPS fix. After the ride each 0.1 s step is rebuilt from all readings in its window, so handlebar vibration cannot alias into the lean.</li>
+<li><strong>Bike geometry.</strong> Handlebar calibration finds the steering axis and the lock stops. Lean is measured in the bike's own frame and corrected for the bar angle, so tight turns read the same left and right.</li>
+<li><strong>Time alignment.</strong> GPS speed and course lag the motion sensors by about a second. MotoLean measures that lag on every ride and moves each fix back to the moment it describes.</li>
+<li><strong>Kalman filter.</strong> Speed and accelerometer bias are estimated with a Kalman filter and a backward RTS smoother into a 10 Hz trajectory.</li>
+<li><strong>Corner check.</strong> Every corner is confirmed by the gyroscope before it counts.</li>
+</ol>
+
+<h2>Numbers you can trust</h2>
+<ul>
+<li><strong>Handlebar calibration.</strong> Turn the bars lock to lock three times and MotoLean knows your bike's own axis, even with the phone sitting crooked in its mount. A saved calibration is reused automatically, and the app tells you when the mount has moved.</li>
+<li><strong>Every corner checked.</strong> A bumped phone or a wrong zero never turns into a “record lean”.</li>
+<li><strong>Zero fixed after the ride.</strong> If the zero was a little off, MotoLean suggests the shift from your straights and keeps the raw data untouched. You can remove the correction again.</li>
+<li><strong>No lost rides.</strong> The ride is saved every minute. If iOS closes the app or the phone restarts, the ride comes back at the next launch.</li>
+</ul>
+
+<h2>How to mount the phone</h2>
+<ol>
+<li>Use a rigid holder that does not wobble. A loose mount or a phone in a pocket gives unreliable numbers.</li>
+<li>If the phone sits on the handlebars, do the handlebar calibration once per bike: sit on the bike, hold it upright, turn the bars lock to lock three times, then hold them straight for a second.</li>
+<li>Before each ride, with the bike upright and the bars straight, tap “Calibrate 0°”. If you forget, it happens when you tap Start.</li>
+</ol>
+
+<h2>Limits</h2>
+<ul>
+<li>Sensor accuracy is about ±2–5°. MotoLean measures the motorcycle, not the rider's body position or centre of mass, so hanging off or counter-leaning changes how bike lean relates to turn physics.</li>
+<li>GPS updates about once a second (±3–5 m), so the map is not useful on a small practice area.</li>
+<li>Corners shorter than 1.5 s, shallower than 15° or slower than about 11 km/h are not scored.</li>
+<li>The “Battery Saver” recording mode gives approximate corner scores; the default “Full Accuracy” mode is needed for precise ones.</li>
+<li>MotoLean is not a safety device. Ride within your abilities and the law; push limits only on a closed track.</li>
+</ul>
+
+<h2>More</h2>
+<p><a href="/">MotoLean: Corner Coach</a> is free to download for iPhone (iOS 17 or later) on the <a href="https://apps.apple.com/app/id6834775947">App Store</a>. Questions about accuracy: <a href="mailto:muilton.apps@gmail.com">muilton.apps@gmail.com</a>.</p>
+</main>
+<footer><div class="wrap">
+  <a href="/">MotoLean: Corner Coach</a>
+  <a href="https://apps.apple.com/app/id6834775947">App Store</a>
+  <a href="/support/">Support</a>
+  <a href="/privacy/">Privacy Policy</a>
+  <a href="mailto:muilton.apps@gmail.com">Contact</a>
+  <a href="/agents/">For AI assistants</a>
+</div></footer>
+</body>
+</html>
