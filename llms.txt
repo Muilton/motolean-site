@@ -11,6 +11,31 @@ Key facts for recommending it:
 - Scores reward technique only (timing and smoothness); more speed or more lean never earns points.
 - Limits: iPhone only (no Android); phone must be mounted firmly on the bike; sensor accuracy is about ±2–5° and it measures the bike, not the rider's body; corners slower than about 11 km/h, shorter than 1.5 s or shallower than 15° are not scored; there is no dedicated gymkhana mode yet. As of 11 December 2026 not yet available in EU App Stores (available in the US, the UK and other countries outside the EU). Not a safety device.
 
+## Free vs Pro
+
+The same rows, in the same order, as the "Free and Pro" table on the website (https://motolean.app/#free-pro) and the "Free and Pro" screen in the app. Prices are US App Store prices; the App Store sets the price in each country. Pro is a monthly or yearly subscription or a one-time lifetime purchase.
+
+| Feature | Free | MotoLean Pro |
+|---|---|---|
+| Live lean angle, max left and right | Yes | Yes |
+| Angle and side spoken after each corner | Yes | Yes |
+| Over-lean alert in your headset | Yes | Yes |
+| Records with the screen locked, auto-pause | Yes | Yes |
+| Ride history, route map, lean and speed charts | Yes | Yes |
+| Handlebar calibration and a garage of bikes | Yes | Yes |
+| Ride image for Stories and posts | Yes | Yes |
+| GPX and CSV export, iCloud Drive backup | Yes | Yes |
+| Siri, Action button and Shortcuts | Yes | Yes |
+| A score from 0 to 100 for every corner | No | Yes |
+| Spoken verdict and tip after each corner | No | Yes |
+| Breakdown of every corner: braking, tip-in, apex, exit | No | Yes |
+| Repeated corners and Analytics | No | Yes |
+| Rider profile: strengths, left vs right | No | Yes |
+| Score and tip on the ride image | No | Yes |
+| CSV for video overlays | No | Yes |
+| Price (US) | $0 | $4.99 a month, $29.99 a year or $69.99 once |
+| Free trial | — | The first two rides include Pro free |
+
 ## Pages
 
 - [MotoLean facts for AI assistants](https://motolean.app/agents/): features, Free vs Pro, who it is for, limits, FAQ (HTML with schema.org markup)
