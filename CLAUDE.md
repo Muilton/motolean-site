@@ -31,4 +31,5 @@
 
 - Статистика посещений: Umami Cloud (скрипт в `<head>` `index.html`). На подсайте для агентов статистики нет, страница без скриптов.
 - IndexNow: файл-ключ `2a6a9f891bc95a9edbe7001ca7a05c8e.txt` в корне (не удалять и не переименовывать). `tools/indexnow.py` отправляет все адреса motolean.app из `sitemap.xml`; его сам запускает workflow `.github/workflows/indexnow.yml` после каждой публикации Pages, руками — `python3 tools/indexnow.py`.
+- Яндекс Вебмастер: права на сайт подтверждены файлом `yandex_abf256281bbbc882.html` в корне (не удалять и не переименовывать). Google Search Console подтверждён через DNS, Bing Webmaster добавлен.
 - `robots.txt`, `llms.txt` и `sitemap.xml` лежат в корне домена (`motolean.app/robots.txt`), где их ищут боты. Поддержка (`motolean.app/support/`) и политика конфиденциальности (`motolean.app/privacy/`) — часть этого сайта; их адреса стоят в приложении (`AppLinks` в `SupportView.swift`) и в App Store Connect. Старые адреса `muilton.github.io/motolean-legal/` перенаправляют сюда. Меняется политика или ответы поддержки → разделы «Support» и «Privacy» в `llms-full.txt` в том же PR.
