@@ -328,6 +328,9 @@ section { padding-block: clamp(100px, 13vw, 190px); }
 .bar .wrap { display: flex; align-items: center; gap: 28px; height: 72px; }
 .brand { font: 600 21px/1 var(--serif); text-decoration: none; letter-spacing: -.02em; }
 .brand i { font-style: normal; color: var(--gold-2); }
+/* Full App Store name: "MotoLean" with the rest of the name under it, small, so the section links still fit. */
+.brand { display: inline-flex; flex-direction: column; gap: 5px; white-space: nowrap; flex-shrink: 0; }
+.brand-sub { font: 500 10px/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--stone); }
 .nav { display: flex; gap: 30px; margin-left: auto; font: 400 12.5px/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; }
 .nav a { text-decoration: none; color: var(--stone); transition: color .2s; white-space: nowrap; }
 .nav a:hover { color: var(--bone); }
@@ -710,7 +713,7 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
 
 <header class="bar" id="bar">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="MotoLean">Moto<i>Lean</i></a>
+    <a class="brand" href="#top" aria-label="MotoLean: Corner Coach"><span>Moto<i>Lean</i></span><span class="brand-sub" data-i18n="brandSub">Corner Coach</span></a>
     <nav class="nav" aria-label="Sections">
       <a href="#voice" data-i18n="navVoice">Voice coach</a>
       <a href="#model" data-i18n="navModel">The model</a>

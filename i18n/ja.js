@@ -1,5 +1,6 @@
 // MotoLean site, Japanese. Keys match data-i18n in index.html; terms follow the app (Localizable.xcstrings) and the App Store page.
 (window.ML_I18N = window.ML_I18N || {}).ja = {
+  brandSub: "コーナリングコーチ",
   docTitle: "MotoLean: コーナリングコーチ",
   docDesc: "MotoLean: コーナリングコーチは、バイクのバンク角を測り、声でコーナリングをコーチするiPhoneアプリです。コーナーを抜けるたびにBluetoothインカムでバンク角を伝え、MotoLean Proなら100点満点のスコアと次のコーナーへのアドバイスを1つ（例：「もっと早くアクセルを開ける」）伝えます。ダウンロード無料。",
   kmh: "km/h", apexUp: "クリッピング", left: "左", right: "右", weak: "いまひとつ", poor: "悪い",

@@ -1,5 +1,6 @@
 // MotoLean site, Italian. Keys match data-i18n in index.html; terms follow the app (Localizable.xcstrings) and the App Store page.
 (window.ML_I18N = window.ML_I18N || {}).it = {
+  brandSub: "coach delle curve",
   docTitle: "MotoLean: coach delle curve",
   docDesc: "MotoLean: coach delle curve è un’app per iPhone che misura l’angolo di piega della tua moto e ti allena in curva con la voce. Dopo ogni curva ti dice l’angolo nell’interfono Bluetooth e, con MotoLean Pro, un punteggio su 100 e un consiglio per la curva successiva, ad esempio «Apri il gas prima». Download gratuito.",
   kmh: "km/h", apexUp: "CORDA", left: "sinistra", right: "destra", weak: "Debole", poor: "Male",

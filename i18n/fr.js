@@ -1,6 +1,7 @@
 // MotoLean site, French. Keys match data-i18n in index.html; terms follow the app (Localizable.xcstrings) and the App Store page.
 // Thin no-break spaces before : ; ! ? and inside « » are added by the page, so plain spaces are fine here.
 (window.ML_I18N = window.ML_I18N || {}).fr = {
+  brandSub: "coach de virages",
   docTitle: "MotoLean : coach de virages",
   docDesc: "MotoLean : coach de virages est une app iPhone qui mesure l’angle d’inclinaison de votre moto et vous coache dans les virages à la voix. Après chaque virage, elle annonce l’angle dans votre intercom Bluetooth et, avec MotoLean Pro, une note sur 100 et un conseil pour le virage suivant, par exemple « Remets les gaz plus tôt ». Téléchargement gratuit.",
   kmh: "km/h", apexUp: "CORDE", left: "gauche", right: "droite", weak: "Faible", poor: "Mauvais",

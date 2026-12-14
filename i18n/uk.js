@@ -1,5 +1,6 @@
 // MotoLean site, Ukrainian. Keys match data-i18n in index.html; terms follow the app (Localizable.xcstrings) and the App Store page.
 (window.ML_I18N = window.ML_I18N || {}).uk = {
+  brandSub: "тренер поворотів",
   docTitle: "MotoLean: тренер поворотів",
   docDesc: "MotoLean: тренер поворотів — застосунок для iPhone, який вимірює кут нахилу мотоцикла і голосом тренує проходження поворотів. Після кожного повороту він називає кут у Bluetooth-гарнітурі, а з MotoLean Pro — оцінку зі 100 і одну пораду на наступний поворот, наприклад «Відкривай газ раніше». Завантаження безкоштовне.",
   kmh: "км/год", apexUp: "АПЕКС", left: "ліворуч", right: "праворуч", weak: "Слабко", poor: "Погано",

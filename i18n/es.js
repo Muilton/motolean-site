@@ -1,5 +1,6 @@
 // MotoLean site, Spanish. Keys match data-i18n in index.html; terms follow the app (Localizable.xcstrings) and the App Store page.
 (window.ML_I18N = window.ML_I18N || {}).es = {
+  brandSub: "Entrenador de curvas",
   docTitle: "MotoLean: Entrenador de curvas",
   docDesc: "MotoLean: Entrenador de curvas es una app para iPhone que mide el ángulo de inclinación de tu moto y te entrena en las curvas con la voz. Tras cada curva te dice el ángulo en tu intercomunicador Bluetooth y, con MotoLean Pro, una puntuación sobre 100 y un consejo para la siguiente curva, como «Abre gas antes». Descarga gratuita.",
   kmh: "km/h", apexUp: "ÁPICE", left: "izquierda", right: "derecha", weak: "Flojo", poor: "Mal",

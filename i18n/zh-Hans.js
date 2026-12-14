@@ -1,5 +1,6 @@
 // MotoLean site, Simplified Chinese. Keys match data-i18n in index.html; terms follow the app (Localizable.xcstrings) and the App Store page.
 (window.ML_I18N = window.ML_I18N || {})["zh-Hans"] = {
+  brandSub: "过弯教练",
   docTitle: "MotoLean: 过弯教练",
   docDesc: "MotoLean: 过弯教练是一款 iPhone 应用，测量摩托车的倾角，并用语音指导你过弯。每次出弯后，它会通过蓝牙耳机报出倾角；开通 MotoLean Pro 后还会给出百分制评分和一条下一个弯的建议，例如“更早给油”。免费下载。",
   kmh: "km/h", apexUp: "弯心", left: "左", right: "右", weak: "一般", poor: "差",
