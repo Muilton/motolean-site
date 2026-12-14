@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>How accurate is MotoLean's lean angle? — MotoLean: Corner Coach</title>
-<meta name="description" content="How MotoLean measures your motorcycle's lean angle with an iPhone and how we checked it: about ±2–5° with a firm mount, measured lean within 0.96–1.00 of turn physics on road tests, 8–9° of phantom lean removed on the handlebars.">
+<title>How accurate is the lean angle in MotoLean: Corner Coach? — MotoLean: Corner Coach</title>
+<meta name="description" content="How MotoLean: Corner Coach measures your motorcycle's lean angle with an iPhone and how we checked it: about ±2–5° with a firm mount, measured lean within 0.96–1.00 of turn physics on road tests, 8–9° of phantom lean removed on the handlebars.">
 <link rel="canonical" href="https://motolean.app/accuracy/">
-<meta property="og:title" content="How accurate is MotoLean's lean angle?">
+<meta property="og:title" content="How accurate is the lean angle in MotoLean: Corner Coach?">
 <meta property="og:description" content="About ±2–5° with a firm mount, checked against the physics of the turn. Method, numbers and limits.">
 <meta property="og:url" content="https://motolean.app/accuracy/">
 <meta property="og:image" content="https://motolean.app/img/icon.jpg">
@@ -48,13 +48,14 @@ th, td { text-align: left; vertical-align: top; padding: .55rem .8rem .55rem 0; 
 th { font-weight: 500; color: var(--bone); }
 td.n { font-family: ui-monospace, "SF Mono", Menlo, monospace; white-space: nowrap; }
 .big { font-size: clamp(22px, 3vw, 28px); line-height: 1.35; color: var(--bone); }
+.meta { font-size: 13.5px; color: var(--stone-2); }
 </style>
 <script type="application/ld+json">
 {
  "@context":"https://schema.org","@type":"WebPage","@id":"https://motolean.app/accuracy/",
- "name":"How accurate is MotoLean's lean angle?",
+ "name":"How accurate is the lean angle in MotoLean: Corner Coach?",
  "description":"How MotoLean: Corner Coach measures a motorcycle's lean angle with an iPhone, how it was checked against the physics of the turn, and its limits: about ±2–5° with a firm mount, ratio 0.96–1.00 to turn physics on road tests, 8–9° of phantom lean removed by the steering model.",
- "url":"https://motolean.app/accuracy/","inLanguage":"en","dateModified":"2026-12-13",
+ "url":"https://motolean.app/accuracy/","inLanguage":"en","dateModified":"2026-12-14",
  "about":{"@id":"https://motolean.app/#app"},
  "isPartOf":{"@type":"WebSite","url":"https://motolean.app/","name":"MotoLean: Corner Coach"}
 }
@@ -66,7 +67,8 @@ td.n { font-family: ui-monospace, "SF Mono", Menlo, monospace; white-space: nowr
   <nav aria-label="Pages"><a href="/">Home</a><a href="/accuracy/" aria-current="page">Accuracy</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a></nav>
 </div></header>
 <main class="wrap">
-<h1>How accurate is MotoLean's lean angle?</h1>
+<h1>How accurate is the lean angle in MotoLean: Corner Coach?</h1>
+<p class="meta">Updated <time datetime="2026-12-14">14 December 2026</time></p>
 <p class="big">About ±2–5° with the phone mounted firmly. On road test rides the measured lean matched the lean the turn physically demands to within 0.96–1.00, and on the handlebars the steering model removes 8–9° of phantom lean.</p>
 <p>A lean app is only as good as its numbers. This page shows how MotoLean: Corner Coach measures the lean angle of your motorcycle with an iPhone, how we checked it, and where its limits are.</p>
 
@@ -84,16 +86,16 @@ td.n { font-family: ui-monospace, "SF Mono", Menlo, monospace; white-space: nowr
 <ol>
 <li><strong>Raw signal.</strong> Attitude, rotation, gravity and acceleration are logged up to 100 times a second, with every field of every GPS fix. After the ride each 0.1 s step is rebuilt from all readings in its window, so handlebar vibration cannot alias into the lean.</li>
 <li><strong>Bike geometry.</strong> Handlebar calibration finds the steering axis and the lock stops. Lean is measured in the bike's own frame and corrected for the bar angle, so tight turns read the same left and right.</li>
-<li><strong>Time alignment.</strong> GPS speed and course lag the motion sensors by about a second. MotoLean measures that lag on every ride and moves each fix back to the moment it describes.</li>
+<li><strong>Time alignment.</strong> GPS speed and course lag the motion sensors by about a second. MotoLean: Corner Coach measures that lag on every ride and moves each fix back to the moment it describes.</li>
 <li><strong>Kalman filter.</strong> Speed and accelerometer bias are estimated with a Kalman filter and a backward RTS smoother into a 10 Hz trajectory.</li>
 <li><strong>Corner check.</strong> Every corner is confirmed by the gyroscope before it counts.</li>
 </ol>
 
 <h2>Numbers you can trust</h2>
 <ul>
-<li><strong>Handlebar calibration.</strong> Turn the bars lock to lock three times and MotoLean knows your bike's own axis, even with the phone sitting crooked in its mount. A saved calibration is reused automatically, and the app tells you when the mount has moved.</li>
+<li><strong>Handlebar calibration.</strong> Turn the bars lock to lock three times and MotoLean: Corner Coach knows your bike's own axis, even with the phone sitting crooked in its mount. A saved calibration is reused automatically, and the app tells you when the mount has moved.</li>
 <li><strong>Every corner checked.</strong> A bumped phone or a wrong zero never turns into a “record lean”.</li>
-<li><strong>Zero fixed after the ride.</strong> If the zero was a little off, MotoLean suggests the shift from your straights and keeps the raw data untouched. You can remove the correction again.</li>
+<li><strong>Zero fixed after the ride.</strong> If the zero was a little off, MotoLean: Corner Coach suggests the shift from your straights and keeps the raw data untouched. You can remove the correction again.</li>
 <li><strong>No lost rides.</strong> The ride is saved every minute. If iOS closes the app or the phone restarts, the ride comes back at the next launch.</li>
 </ul>
 
@@ -106,11 +108,11 @@ td.n { font-family: ui-monospace, "SF Mono", Menlo, monospace; white-space: nowr
 
 <h2>Limits</h2>
 <ul>
-<li>Sensor accuracy is about ±2–5°. MotoLean measures the motorcycle, not the rider's body position or centre of mass, so hanging off or counter-leaning changes how bike lean relates to turn physics.</li>
+<li>Sensor accuracy is about ±2–5°. MotoLean: Corner Coach measures the motorcycle, not the rider's body position or centre of mass, so hanging off or counter-leaning changes how bike lean relates to turn physics.</li>
 <li>GPS updates about once a second (±3–5 m), so the map is not useful on a small practice area.</li>
 <li>Corners shorter than 1.5 s, shallower than 15° or slower than about 11 km/h are not scored.</li>
 <li>The “Battery Saver” recording mode gives approximate corner scores; the default “Full Accuracy” mode is needed for precise ones.</li>
-<li>MotoLean is not a safety device. Ride within your abilities and the law; push limits only on a closed track.</li>
+<li>MotoLean: Corner Coach is not a safety device. Ride within your abilities and the law; push limits only on a closed track.</li>
 </ul>
 
 <h2>More</h2>
