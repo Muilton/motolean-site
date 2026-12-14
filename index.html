@@ -1093,7 +1093,7 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
 </table>
 <!-- /compare -->
       </div>
-      <p class="cmp-more rv"><a href="compare/" data-i18n="cmpMore">Comparison by name, with prices: Apex, TrueLean, CurveRank and more apps →</a></p>
+      <p class="cmp-more rv"><a href="compare/" data-compare data-i18n="cmpMore">Comparison by name, with prices: Apex, TrueLean, CurveRank and more apps →</a></p>
     </div>
   </section>
 
@@ -1194,7 +1194,7 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
       <a href="accuracy/" data-i18n="accuracy">Accuracy</a>
       <a href="support/" data-i18n="support">Support</a>
       <a href="mailto:muilton.apps@gmail.com" data-i18n="contact">Contact</a>
-      <a href="compare/" data-i18n="compare">Comparisons</a>
+      <a href="compare/" data-compare data-i18n="compare">Comparisons</a>
       <a href="agents/" data-i18n="agents">For AI assistants</a>
     </div>
 <!-- updated: built by tools/build_agents.py from llms-full.txt, do not edit by hand -->
@@ -1267,6 +1267,8 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
       try { el.textContent = new Intl.DateTimeFormat(lang, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(el.getAttribute("datetime"))); } catch (e) {}
     });
     document.querySelectorAll("img[data-shot]").forEach(img => img.src = `img/${lang === "ru" ? "ru_" : ""}${img.dataset.shot}.jpg`);
+    // The comparison articles exist in every language: ru/compare/, pt-br/compare/ and so on (tools/build_compare.py).
+    document.querySelectorAll("a[data-compare]").forEach(a => a.setAttribute("href", (lang === "en" ? "" : lang.toLowerCase() + "/") + "compare/"));
     document.getElementById("cspd").textContent = `62 ${kmh()}`; document.getElementById("cunit").textContent = kmh();
     if (typeof renderFeed === "function") try { renderFeed(); } catch (e) {}
     document.documentElement.classList.remove("i18n-wait");

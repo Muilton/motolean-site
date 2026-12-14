@@ -52,6 +52,7 @@ The same rows, in the same order, as the "Free and Pro" table on the website (ht
 - [MotoLean: Corner Coach vs TrueLean](https://motolean.app/compare/motolean-vs-truelean/): corner coach or lean angle tracker; what is free
 - [What lean angle apps cost](https://motolean.app/compare/lean-angle-app-prices/): every US price found, and what a year costs
 - [Lean angle meter or corner coach?](https://motolean.app/compare/lean-angle-meter-vs-corner-coach/): kinds of apps and what each teaches
+- Every comparison article also exists in German (/de/compare/), Spanish (/es/), French (/fr/), Italian (/it/), Japanese (/ja/), Korean (/ko/), Polish (/pl/), Brazilian Portuguese (/pt-br/), Russian (/ru/), Turkish (/tr/), Ukrainian (/uk/) and Simplified Chinese (/zh-hans/): the same path with the language in front, for example https://motolean.app/de/compare/lean-angle-app-prices/
 
 ## Official links
 
