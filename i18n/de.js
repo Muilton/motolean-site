@@ -1,5 +1,6 @@
 // MotoLean site, German. Keys match data-i18n in index.html; terms follow the app (Localizable.xcstrings) and the App Store page.
 (window.ML_I18N = window.ML_I18N || {}).de = {
+  brandSub: "Kurventrainer",
   docTitle: "MotoLean: Kurventrainer",
   docDesc: "MotoLean: Kurventrainer ist eine iPhone-App, die die Schräglage deines Motorrads misst und dich per Stimme durch die Kurven coacht. Nach jeder Kurve sagt sie dir die Schräglage im Bluetooth-Headset an und mit MotoLean Pro eine Note von 100 und einen Tipp für die nächste Kurve, etwa „Früher ans Gas“. Kostenloser Download.",
   kmh: "km/h", apexUp: "SCHEITEL", left: "links", right: "rechts", weak: "Schwach", poor: "Schlecht",

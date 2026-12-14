@@ -1,5 +1,6 @@
 // MotoLean site, Korean. Keys match data-i18n in index.html; terms follow the app (Localizable.xcstrings) and the App Store page.
 (window.ML_I18N = window.ML_I18N || {}).ko = {
+  brandSub: "코너링 코치",
   docTitle: "MotoLean: 코너링 코치",
   docDesc: "MotoLean: 코너링 코치는 오토바이의 뱅크각을 측정하고 음성으로 코너링을 코칭하는 iPhone 앱입니다. 코너를 빠져나올 때마다 블루투스 헤드셋으로 뱅크각을 알려 주고, MotoLean Pro로는 100점 만점 점수와 다음 코너를 위한 팁 하나(예: “스로틀을 더 일찍 여세요”)를 알려 줍니다. 무료 다운로드.",
   kmh: "km/h", apexUp: "에이펙스", left: "왼쪽", right: "오른쪽", weak: "아쉬움", poor: "나쁨",

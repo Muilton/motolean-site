@@ -31,8 +31,10 @@ header { border-bottom: 1px solid var(--hair); }
 header .wrap { display: flex; align-items: center; gap: 24px; height: 68px; max-width: 1280px; }
 .brand { font: 600 21px/1 var(--font); text-decoration: none; letter-spacing: -.02em; color: var(--bone); }
 .brand i { font-style: normal; color: var(--gold-2); }
+.brand { display: inline-flex; flex-direction: column; gap: 5px; white-space: nowrap; } .brand-sub { font: 500 10px/1 var(--font); letter-spacing: .14em; text-transform: uppercase; color: var(--stone); }
 nav { margin-left: auto; display: flex; gap: 24px; font: 400 12.5px/1 var(--font); letter-spacing: .16em; text-transform: uppercase; }
 nav a { color: var(--stone); text-decoration: none; } nav a:hover, nav a[aria-current] { color: var(--bone); }
+@media (max-width: 560px) { header .wrap { gap: 14px; } nav { gap: 14px; font-size: 11.5px; letter-spacing: .08em; } nav a[href="/"] { display: none; } }
 main { padding-block: 56px 80px; }
 h1 { font-size: clamp(32px, 5vw, 48px); line-height: 1.1; font-weight: 500; letter-spacing: -.03em; margin: 0 0 20px; }
 h2 { font-size: 1.2rem; font-weight: 500; margin: 2.4rem 0 .6rem; color: var(--gold-2); }
@@ -60,7 +62,7 @@ td.n { font-family: ui-monospace, "SF Mono", Menlo, monospace; white-space: nowr
 </head>
 <body>
 <header><div class="wrap">
-  <a class="brand" href="/" aria-label="MotoLean home">Moto<i>Lean</i></a>
+  <a class="brand" href="/" aria-label="MotoLean: Corner Coach, home"><span>Moto<i>Lean</i></span><span class="brand-sub">Corner Coach</span></a>
   <nav aria-label="Pages"><a href="/">Home</a><a href="/accuracy/" aria-current="page">Accuracy</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a></nav>
 </div></header>
 <main class="wrap">

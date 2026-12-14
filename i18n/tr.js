@@ -1,5 +1,6 @@
 // MotoLean site, Turkish. Keys match data-i18n in index.html; terms follow the app (Localizable.xcstrings) and the App Store page.
 (window.ML_I18N = window.ML_I18N || {}).tr = {
+  brandSub: "Viraj Koçu",
   docTitle: "MotoLean: Viraj Koçu",
   docDesc: "MotoLean: Viraj Koçu, motosikletinizin yatış açısını ölçen ve viraj tekniğinizi sesle çalıştıran bir iPhone uygulamasıdır. Her virajdan sonra yatış açısını Bluetooth kulaklığınızda söyler; MotoLean Pro ile 100 üzerinden bir puan ve sonraki viraj için “Gazı daha erken aç” gibi bir ipucu da verir. Ücretsiz indirin.",
   kmh: "km/s", apexUp: "APEKS", left: "sol", right: "sağ", weak: "Zayıf", poor: "Kötü",

@@ -1,5 +1,6 @@
 // MotoLean site, Polish. Keys match data-i18n in index.html; terms follow the app (Localizable.xcstrings) and the App Store page.
 (window.ML_I18N = window.ML_I18N || {}).pl = {
+  brandSub: "trener zakrętów",
   docTitle: "MotoLean: trener zakrętów",
   docDesc: "MotoLean: trener zakrętów to aplikacja na iPhone’a, która mierzy kąt przechyłu motocykla i głosem trenuje pokonywanie zakrętów. Po każdym zakręcie podaje kąt w interkomie Bluetooth, a z MotoLean Pro także ocenę na 100 i jedną wskazówkę na następny zakręt, np. „Odkręcaj gaz wcześniej”. Pobieranie za darmo.",
   kmh: "km/h", apexUp: "APEX", left: "w lewo", right: "w prawo", weak: "Słabo", poor: "Źle",
