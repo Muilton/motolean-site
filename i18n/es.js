@@ -41,6 +41,7 @@
   anLead: "Cada curva se dispone en un eje de distancia alrededor de su ápice y se puntúa sobre 100. La velocidad y la inclinación por sí solas nunca suman puntos: solo el momento justo y la suavidad.",
   ph1: "Frenada", ph2: "Entrada", ph3: "Ápice", ph4: "Salida",
   lgLean: "Inclinación", lgSpeed: "Velocidad", lgNote: "Curva ilustrativa · distancia al ápice", apexLbl: "ápice",
+  lgBrake: "Freno", lgThrottle: "Gas", inBrake: "Frena con la moto recta", inTrail: "Suelta el freno a medida que inclinas", inThrottle: "Gas justo después del ápice",
   c11: "Sin frenada fuerte en plena inclinación", c12: "Freno soltado con suavidad", c13: "Sin una segunda frenada dentro de la curva",
   c21: "Un solo movimiento, sin pausas de 0,5 s o más", c22: "Inclinación máxima no más tarde del inicio de la salida", c23: "Sin acelerar mientras inclinas",
   c31: "Sin correcciones de trazada", c32: "Velocidad mínima no más tarde del ápice", c33: "En el ápice la velocidad ya no baja",

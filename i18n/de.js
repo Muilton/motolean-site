@@ -41,6 +41,7 @@
   anLead: "Jede Kurve wird auf einer Distanzachse um ihren Scheitelpunkt ausgelegt und mit bis zu 100 Punkten bewertet. Tempo und Schräglage allein bringen nie Punkte: nur Timing und Gleichmäßigkeit.",
   ph1: "Bremsen", ph2: "Einlenken", ph3: "Scheitelpunkt", ph4: "Ausgang",
   lgLean: "Schräglage", lgSpeed: "Tempo", lgNote: "Beispielkurve · Distanz zum Scheitelpunkt", apexLbl: "Scheitelpunkt",
+  lgBrake: "Bremse", lgThrottle: "Gas", inBrake: "Bremsen bei aufrechtem Motorrad", inTrail: "Bremse lösen, während die Schräglage wächst", inThrottle: "Gas direkt nach dem Scheitelpunkt",
   c11: "Kein starkes Bremsen in tiefer Schräglage", c12: "Bremse sanft gelöst", c13: "Kein zweites Verlangsamen in der Kurve",
   c21: "Eine Bewegung, keine Pausen von 0,5 s oder mehr", c22: "Maximale Schräglage spätestens zu Beginn des Ausgangs", c23: "Kein Beschleunigen beim Einlenken",
   c31: "Keine Linienkorrekturen", c32: "Tiefstes Tempo spätestens am Scheitelpunkt", c33: "Am Scheitelpunkt sinkt das Tempo nicht mehr",

@@ -42,6 +42,7 @@
   anLead: "Chaque virage est posé sur un axe de distance autour de son point de corde et noté sur 100. La vitesse et l’angle seuls ne rapportent jamais de points : seuls le timing et la fluidité comptent.",
   ph1: "Freinage", ph2: "Mise sur l’angle", ph3: "Point de corde", ph4: "Sortie",
   lgLean: "Inclinaison", lgSpeed: "Vitesse", lgNote: "Virage d’exemple · distance au point de corde", apexLbl: "corde",
+  lgBrake: "Frein", lgThrottle: "Gaz", inBrake: "Freine moto droite", inTrail: "Relâche le frein à mesure que l’angle augmente", inThrottle: "Gaz juste après le point de corde",
   c11: "Pas de gros freinage en pleine inclinaison", c12: "Frein relâché en douceur", c13: "Pas de second ralentissement dans le virage",
   c21: "Un seul mouvement, sans pause de 0,5 s ou plus", c22: "Angle maximal au plus tard en début de sortie", c23: "Pas d’accélération pendant la mise sur l’angle",
   c31: "Pas de correction de trajectoire", c32: "Vitesse minimale au plus tard à la corde", c33: "À la corde, la vitesse ne baisse plus",

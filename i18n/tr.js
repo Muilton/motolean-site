@@ -41,6 +41,7 @@
   anLead: "Her viraj apeksi çevresindeki bir mesafe ekseninde serilir ve 100 üzerinden puanlanır. Hız ve yatış tek başına asla puan getirmez: yalnızca zamanlama ve akıcılık.",
   ph1: "Frenleme", ph2: "Yatırma", ph3: "Apeks", ph4: "Çıkış",
   lgLean: "Yatış", lgSpeed: "Hız", lgNote: "Örnek viraj · apekse uzaklık", apexLbl: "apeks",
+  lgBrake: "Fren", lgThrottle: "Gaz", inBrake: "Motosiklet dikken frenle", inTrail: "Yatış arttıkça freni bırak", inThrottle: "Apeksten hemen sonra gaz",
   c11: "Derin yatışta sert fren yok", c12: "Fren yumuşak bırakılıyor", c13: "Viraj içinde ikinci yavaşlama yok",
   c21: "Tek hareket, 0,5 sn veya daha uzun duraksama yok", c22: "En yüksek yatış en geç çıkışın başında", c23: "Yatırırken hızlanma yok",
   c31: "Çizgi düzeltmesi yok", c32: "En düşük hız en geç apekste", c33: "Apekste hız artık düşmüyor",

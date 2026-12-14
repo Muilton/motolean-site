@@ -41,6 +41,7 @@
   anLead: "Ogni curva viene disposta su un asse di distanza attorno al punto di corda e valutata su 100. Velocità e piega da sole non danno mai punti: contano solo tempismo e fluidità.",
   ph1: "Frenata", ph2: "Inserimento", ph3: "Punto di corda", ph4: "Uscita",
   lgLean: "Piega", lgSpeed: "Velocità", lgNote: "Curva di esempio · distanza dal punto di corda", apexLbl: "corda",
+  lgBrake: "Freno", lgThrottle: "Gas", inBrake: "Frena con la moto dritta", inTrail: "Rilascia il freno mentre aumenta la piega", inThrottle: "Gas subito dopo la corda",
   c11: "Nessuna frenata forte in piena piega", c12: "Freno rilasciato dolcemente", c13: "Nessun secondo rallentamento in curva",
   c21: "Un solo movimento, senza pause di 0,5 s o più", c22: "Piega massima non oltre l’inizio dell’uscita", c23: "Nessuna accelerazione durante l’inserimento",
   c31: "Nessuna correzione di traiettoria", c32: "Velocità minima non oltre il punto di corda", c33: "In corda la velocità non cala più",

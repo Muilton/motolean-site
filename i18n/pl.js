@@ -41,6 +41,7 @@
   anLead: "Każdy zakręt jest rozkładany na osi odległości wokół apeksu i oceniany w skali do 100. Sama prędkość ani sam przechył nigdy nie dają punktów: tylko wyczucie czasu i płynność.",
   ph1: "Hamowanie", ph2: "Złożenie", ph3: "Apex", ph4: "Wyjście",
   lgLean: "Przechył", lgSpeed: "Prędkość", lgNote: "Przykładowy zakręt · odległość od apeksu", apexLbl: "apex",
+  lgBrake: "Hamulec", lgThrottle: "Gaz", inBrake: "Hamuj, gdy motocykl jest wyprostowany", inTrail: "Puszczaj hamulec, gdy rośnie przechył", inThrottle: "Gaz tuż za apeksem",
   c11: "Bez mocnego hamowania w głębokim przechyle", c12: "Płynne puszczenie hamulca", c13: "Bez drugiego zwalniania w zakręcie",
   c21: "Jeden ruch, bez przerw od 0,5 s", c22: "Maksymalny przechył nie później niż na początku wyjścia", c23: "Bez przyspieszania podczas składania",
   c31: "Bez korekt toru", c32: "Minimalna prędkość nie później niż w apeksie", c33: "W apeksie prędkość już nie spada",
