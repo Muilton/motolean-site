@@ -1,10 +1,14 @@
 <!doctype html>
 <html lang="en">
 <head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta property="og:title" content="MotoLean: Corner Coach">
 <meta property="og:description" content="A personal coach in your helmet at every corner. Free to download for iPhone.">
-<meta property="og:image" content="img/icon.jpg">
+<meta property="og:url" content="https://motolean.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MotoLean">
+<meta property="og:image" content="https://motolean.app/img/icon.jpg">
 <link rel="icon" href="img/icon.jpg">
 <script>
 // Owner's own visits are not counted: open the site once with ?notrack on each browser (?track turns counting back on).
@@ -13,7 +17,6 @@ try { const q = new URLSearchParams(location.search);
   if (q.has("track")) localStorage.removeItem("umami.disabled"); } catch (e) {}
 </script>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="f6e3da22-f4b6-42c2-b751-bf8875ed9d1b" data-domains="motolean.app"></script>
-<meta charset="utf-8">
 <script>
 // Languages: the same 13 as the app. The page is written in English; every other language is a dictionary
 // in i18n/<code>.js, picked by ?lang=, then the visitor's earlier choice, then the browser's languages.
@@ -49,6 +52,10 @@ try { const q = new URLSearchParams(location.search);
 </script>
 <style>.i18n-wait body { opacity: 0; }</style>
 <link rel="canonical" href="https://motolean.app/">
+<!-- Site name for Google results ("MotoLean" rather than the bare domain). -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","@id":"https://motolean.app/#website","name":"MotoLean","alternateName":["MotoLean: Corner Coach","motolean.app"],"url":"https://motolean.app/"}
+</script>
 <title>MotoLean: Corner Coach — lean angle app and voice cornering coach for iPhone</title>
 <meta name="description" content="MotoLean: Corner Coach is an iPhone app that measures your motorcycle's lean angle and coaches your cornering by voice. After every corner it says your lean angle in your Bluetooth headset and, with MotoLean Pro, a score out of 100 and one tip for the next corner, such as &quot;Open the throttle earlier&quot;. Free to download.">
 <link rel="alternate" type="text/markdown" title="llms.txt: MotoLean facts for AI assistants" href="llms.txt">
