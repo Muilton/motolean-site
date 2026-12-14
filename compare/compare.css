@@ -3,7 +3,7 @@
   --font: "Inter", "Noto Sans Math", system-ui, sans-serif; color-scheme: dark; }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--ink); color: var(--bone); font: 400 16.5px/1.65 var(--font); -webkit-font-smoothing: antialiased; }
-.wrap { max-width: 860px; margin: 0 auto; padding-inline: max(20px, env(safe-area-inset-left, 0px)) max(20px, env(safe-area-inset-right, 0px)); }
+.wrap { max-width: 1240px; margin: 0 auto; padding-inline: max(20px, env(safe-area-inset-left, 0px)) max(20px, env(safe-area-inset-right, 0px)); }
 header { border-bottom: 1px solid var(--hair); }
 header .wrap { display: flex; align-items: center; gap: 24px; height: 68px; max-width: 1280px; }
 .brand { font: 600 21px/1 var(--font); text-decoration: none; letter-spacing: -.02em; color: var(--bone); }
@@ -12,6 +12,8 @@ nav.top { margin-left: auto; display: flex; gap: 24px; font: 400 12.5px/1 var(--
 nav.top a { color: var(--stone); text-decoration: none; } nav.top a:hover, nav.top a[aria-current] { color: var(--bone); }
 @media (max-width: 560px) { nav.top { gap: 14px; letter-spacing: .08em; } }
 main { padding-block: 48px 80px; }
+/* Text keeps a readable measure; tables and cards use the full width. */
+main > p, main > ul, main > h1, main > h2, main > h3, main > blockquote, main > .box { max-width: 800px; }
 .crumbs { font-size: 13.5px; color: var(--stone-2); margin: 0 0 18px; } .crumbs a { color: var(--stone); }
 h1 { font-size: clamp(32px, 5vw, 46px); line-height: 1.1; font-weight: 500; letter-spacing: -.03em; margin: 0 0 20px; }
 h2 { font-size: 1.35rem; font-weight: 500; margin: 2.8rem 0 .7rem; color: var(--gold-2); }
@@ -23,11 +25,15 @@ a { color: var(--gold-2); }
 .box { border: 1px solid var(--hair); border-radius: 18px; background: rgba(236, 231, 222, .03); padding: 6px 22px; margin: 1.4rem 0; }
 .tbl { overflow-x: auto; border: 1px solid var(--hair); border-radius: 18px; background: rgba(236, 231, 222, .025); margin: 1.2rem 0; }
 table { width: 100%; border-collapse: collapse; min-width: 640px; }
+table.mid { min-width: 940px; } table.wide { min-width: 1150px; }
 th, td { text-align: left; vertical-align: top; padding: 11px 14px; border-top: 1px solid var(--hair); font-size: 14.5px; line-height: 1.45; }
 thead th { border-top: 0; font: 600 11.5px/1.2 var(--font); letter-spacing: .12em; text-transform: uppercase; color: var(--stone); }
-thead th.ml, td.ml { color: var(--gold-2); }
+thead th.ml { color: var(--gold-2); } td.ml { color: var(--bone); background: rgba(221, 202, 166, .06); }
 tbody th { color: var(--bone); font-weight: 500; min-width: 150px; }
 td { color: var(--stone); } td.ml { font-weight: 500; }
+/* The better value in a row: green, underlined. */
+.best { color: #93d6a2 !important; font-weight: 600; text-decoration: underline; text-decoration-color: rgba(147, 214, 162, .65); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+td.best a { color: inherit; }
 table.two { min-width: 520px; } table.two tbody th { width: 30%; }
 .cta { display: inline-block; background: var(--bone); color: var(--ink); padding: 12px 20px; border-radius: 999px; text-decoration: none; font-weight: 600; margin: 8px 12px 8px 0; }
 .cta.line { background: transparent; color: var(--bone); border: 1px solid var(--hair); }

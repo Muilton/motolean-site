@@ -129,19 +129,21 @@ MotoLean next to the iPhone apps that come closest to it, by name and with price
 
 ### Side by side
 
-| | MotoLean | Apex | TrueLean | CurveRank | Reva | MotoSpeed |
+In the tables of this section, bold marks the better value in a row, where one is clearly better.
+
+|  | MotoLean | Apex | TrueLean | CurveRank | Reva | MotoSpeed |
 |---|---|---|---|---|---|---|
 | What it is | Lean angle meter and voice corner coach | Lean tracker with ride score, segments and leaderboards | Lean angle tracker with charts and corner breakdown | Ride tracker with leaderboards | Ride tracker with heat map, routes and leaderboards | Ride telemetry and navigation |
-| Free part | Lean angle, voice after each corner, full history, map, charts, GPX/CSV | Ride recording; lean angle, score and details in Pro | Live gauges, background recording, the 3 latest rides | None: all features require a subscription | Not stated (reviewers say it is locked behind a subscription) | Free trial only |
-| Price (US) | $4.99 a month, $29.99 a year | $9.99 a month, $19.99 for 3 months, $59.99 a year, $4.99 a week; Elite $19.99 a month | $4.99 a month, $24.99 a year | $9.99 a week, $14.99 a month, $24.99–$49.99 a year | $9.99 a week, $8.99 a month, $49.99 a year | $6.99 a month, $17.99 a year; passes $4.99 for 7 days, $3.99 for 24 hours |
-| One-time purchase | $69.99 | $149.99 | $79.99 | No | No | No |
-| Score for each corner | 0–100 in four phases (Pro) | Score for the ride; corner phases in Elite | No (corner breakdown, time in lean zones) | No | No | No (corner telemetry, braking zones) |
-| Spoken after each corner | Lean angle free; score and tip with Pro | Not stated | Not stated | Not stated | Not stated | Not stated (voice navigation) |
-| Tip for the next corner | Spoken, one of 12, right after the corner | One thing to work on, after the ride | No | No | No | No |
+| Free part | **Lean angle, voice after each corner, full history, map, charts, GPX/CSV** | Ride recording; lean angle, score and details in Pro | Live gauges, background recording, the 3 latest rides | None: all features require a subscription | Not stated (reviewers say it is locked behind a subscription) | Free trial only |
+| Price (US) | $4.99 a month, $29.99 a year | $9.99 a month, $19.99 for 3 months, $59.99 a year, $4.99 a week; Elite $19.99 a month | $4.99 a month, $24.99 a year | $9.99 a week, $14.99 a month, $24.99–$49.99 a year | $9.99 a week, $8.99 a month, $49.99 a year | **$6.99 a month, $17.99 a year; passes $4.99 for 7 days, $3.99 for 24 hours** |
+| One-time purchase | **$69.99** | $149.99 | $79.99 | No | No | No |
+| Score for each corner | **0–100 in four phases (Pro)** | Score for the ride; corner phases in Elite | No (corner breakdown, time in lean zones) | No | No | No (corner telemetry, braking zones) |
+| Spoken after each corner | **Lean angle free; score and tip with Pro** | Not stated | Not stated | Not stated | Not stated | Not stated (voice navigation) |
+| Tip for the next corner | **Spoken, one of 12, right after the corner** | One thing to work on, after the ride | No | No | No | No |
 | Leaderboards and social | None | Segments with leaderboards | None | Friends, country, world | Leaderboards, live team map | None stated |
-| Account | No | Not stated | No | Not stated | Not stated (reviewers mention sign-up) | Not stated |
-| Languages | 13 | 1 | 1 | 5 | 1 | 5 |
-| US ratings (December 2026) | None yet | 5.0 (1) | 4.9 (8) | 4.7 (208) | 4.8 (372) | None yet |
+| Account | **No** | Not stated | **No** | Not stated | Not stated (reviewers mention sign-up) | Not stated |
+| Languages | **13** | 1 | 1 | 5 | 1 | 5 |
+| US ratings (December 2026) | None yet | 5.0 (1) | 4.9 (8) | 4.7 (208) | **4.8 (372)** | None yet |
 | Version checked | 1.3 | 1.0.57 | 2.4.0 | 2.0.1 | 1.0.4 | 1.0.29 |
 
 ### Where other apps are ahead
@@ -159,56 +161,56 @@ US App Store prices; the article for people: https://motolean.app/compare/lean-a
 
 | App | What is free | Subscription (US) | One-time |
 |---|---|---|---|
-| MotoLean | Lean angle, voice after each corner, full history, export; first 2 rides with Pro | $4.99 a month, $29.99 a year | $69.99 |
+| MotoLean | **Lean angle, voice after each corner, full history, export; first 2 rides with Pro** | $4.99 a month, $29.99 a year | $69.99 |
 | Apex | Ride recording | $4.99 a week, $9.99 a month, $19.99 for 3 months, $59.99 a year; Elite $19.99 a month | $149.99 |
 | TrueLean | Live gauges, the 3 latest rides | $4.99 a month, $24.99 a year | $79.99 |
 | CurveRank | None (all features require a subscription) | $9.99 a week, $14.99 a month, $24.99–$49.99 a year | No |
 | Reva | Not stated | $9.99 a week, $8.99 a month, $49.99 a year | No |
-| MotoSpeed | Free trial | $6.99 a month, $17.99 a year; passes $4.99 for 7 days, $3.99 for 24 hours | No |
+| MotoSpeed | Free trial | **$6.99 a month, $17.99 a year; passes $4.99 for 7 days, $3.99 for 24 hours** | No |
 | Apex GP | Not stated | $4.99 a week, $8.99 a month, $49.99 a year | No |
 | MotoSema | Not stated | $2.99 a month, $24.99 a year | No |
 | PureRide | 5 rides | No | $5.99 |
 | Magnitude | Not stated (motorcycle mode is paid) | No | $7.99 |
-| Curve Tracker for Motorbike | Not stated | No | $2.99 |
+| Curve Tracker for Motorbike | Not stated | No | **$2.99** |
 | Corner Speed | Nothing: the app costs $1.99 | No | $1.99 app + $1.99 Pro (no ads, all records on the map) |
-| Lean Angle | Everything, with ads | No | No |
+| Lean Angle | **Everything, with ads** | No | No |
 
 The same ten apps on twenty-one points (article for people: https://motolean.app/compare/lean-angle-apps-compared/). "Not stated" means the App Store page does not say; "—" means the app has no such plan.
 
 ### Ten apps on twenty-one points: price and access
 
-| | MotoLean | Apex | TrueLean | CurveRank | Reva | MotoSpeed | Apex GP | Lean Angle: Moto Tilt Meter | Corner Speed | DIABLO Super Biker |
+|  | MotoLean | Apex | TrueLean | CurveRank | Reva | MotoSpeed | Apex GP | Lean Angle: Moto Tilt Meter | Corner Speed | DIABLO Super Biker |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Free part | Lean angle, voice after each corner, full history, export | Ride recording | Live gauges, the 3 latest rides | None | Not stated | Free trial | Not stated | Everything, with ads | None (paid app) | Everything |
-| Cheapest plan (US) | $4.99 a month | $4.99 a week | $4.99 a month | $9.99 a week | $9.99 a week | $3.99 for 24 hours | $4.99 a week | — | $1.99 app | — |
-| Yearly plan | $29.99 | $59.99 | $24.99 | $24.99–$49.99 | $49.99 | $17.99 | $49.99 | — | — | — |
-| One-time purchase | $69.99 | $149.99 | $79.99 | No | No | No | No | — | $1.99 Pro (no ads) | — |
-| Ads | No | Not stated | No | Not stated | Not stated | Not stated | Not stated | Yes | Yes, until Pro | Not stated |
-| Account | No | Not stated | No | Not stated | Reviewers mention sign-up | Not stated | Likely (friends, cloud backup) | Not stated | For group rides | Sign-up mentioned |
+| Free part | **Lean angle, voice after each corner, full history, export** | Ride recording | Live gauges, the 3 latest rides | None | Not stated | Free trial | Not stated | Everything, with ads | None (paid app) | **Everything** |
+| Cheapest plan (US) | $4.99 a month | $4.99 a week | $4.99 a month | $9.99 a week | $9.99 a week | $3.99 for 24 hours | $4.99 a week | — | **$1.99 app** | — |
+| Yearly plan | $29.99 | $59.99 | $24.99 | $24.99–$49.99 | $49.99 | **$17.99** | $49.99 | — | — | — |
+| One-time purchase | $69.99 | $149.99 | $79.99 | No | No | No | No | — | **$1.99 Pro (no ads)** | — |
+| Ads | **No** | Not stated | **No** | Not stated | Not stated | Not stated | Not stated | Yes | Yes, until Pro | Not stated |
+| Account | **No** | Not stated | **No** | Not stated | Reviewers mention sign-up | Not stated | Likely (friends, cloud backup) | Not stated | For group rides | Sign-up mentioned |
 
 ### Ten apps on twenty-one points: coaching and analysis
 
-| | MotoLean | Apex | TrueLean | CurveRank | Reva | MotoSpeed | Apex GP | Lean Angle: Moto Tilt Meter | Corner Speed | DIABLO Super Biker |
+|  | MotoLean | Apex | TrueLean | CurveRank | Reva | MotoSpeed | Apex GP | Lean Angle: Moto Tilt Meter | Corner Speed | DIABLO Super Biker |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Live lean angle | Yes, free | Pro | Yes, free | Subscription | Yes | Yes | Yes | Yes | Yes | Yes |
+| Live lean angle | **Yes, free** | Pro | **Yes, free** | Subscription | Yes | Yes | Yes | **Yes** | Yes | **Yes** |
 | Every corner with its lean | Yes | Yes | Pro | Fastest corner, number of corners | Corner maps of lean and speed | Peak lean, braking zones | Lean and g in each corner | Side, time, peak lean, speed | Last corner: lean, average speed | Not stated |
-| Score for each corner | 0–100 in four phases (Pro) | Ride score; phases in Elite ($19.99 a month) | No | No | No | No | No | No | No | No |
-| Spoken after a corner | Angle free; score and tip (Pro) | Not stated | Not stated | Not stated | Not stated | Voice navigation | Drag timing announcer | Warning above a set angle | Corner speed and lean | No |
-| Tip on what to change | One of 12, right after each corner (Pro) | One thing, after the ride | No | No | No | No | No | No | No | No |
-| Repeated corners compared | Pass by pass (Pro) | Next to the last pass (Pro) | Not stated | Not stated | Not stated | Not stated | Not stated | Not stated | Not stated | Not stated |
+| Score for each corner | **0–100 in four phases (Pro)** | Ride score; phases in Elite ($19.99 a month) | No | No | No | No | No | No | No | No |
+| Spoken after a corner | **Angle free; score and tip (Pro)** | Not stated | Not stated | Not stated | Not stated | Voice navigation | Drag timing announcer | Warning above a set angle | **Corner speed and lean** | No |
+| Tip on what to change | **One of 12, right after each corner (Pro)** | One thing, after the ride | No | No | No | No | No | No | No | No |
+| Repeated corners compared | **Pass by pass (Pro)** | **Next to the last pass (Pro)** | Not stated | Not stated | Not stated | Not stated | Not stated | Not stated | Not stated | Not stated |
 | Leaderboards | None | Segments | None | Friends, country, world | Yes | None stated | Daily | None stated | None stated | Not stated |
 
 ### Ten apps on twenty-one points: data and platform
 
-| | MotoLean | Apex | TrueLean | CurveRank | Reva | MotoSpeed | Apex GP | Lean Angle: Moto Tilt Meter | Corner Speed | DIABLO Super Biker |
+|  | MotoLean | Apex | TrueLean | CurveRank | Reva | MotoSpeed | Apex GP | Lean Angle: Moto Tilt Meter | Corner Speed | DIABLO Super Biker |
 |---|---|---|---|---|---|---|---|---|---|---|
-| GPX export | Yes, free | Not stated | Pro | Not stated | Not stated | Not stated | Not stated | Yes | Not stated | Yes |
-| CSV export | Yes, free; video overlay CSV in Pro | Not stated | Pro | Not stated | Not stated | Not stated | Not stated | Yes | Not stated | Yes |
-| Apple Watch, CarPlay | No | No | No | Not stated | Not stated | Both | Apple Watch | Not stated | No (iPhone only) | No |
-| Crash alert | No | Yes | Not stated | Not stated | Not stated | Not stated | Not stated | Not stated | Not stated | Not stated |
+| GPX export | **Yes, free** | Not stated | Pro | Not stated | Not stated | Not stated | Not stated | **Yes** | Not stated | **Yes** |
+| CSV export | **Yes, free; video overlay CSV in Pro** | Not stated | Pro | Not stated | Not stated | Not stated | Not stated | **Yes** | Not stated | **Yes** |
+| Apple Watch, CarPlay | No | No | No | Not stated | Not stated | **Both** | Apple Watch | Not stated | No (iPhone only) | No |
+| Crash alert | No | **Yes** | Not stated | Not stated | Not stated | Not stated | Not stated | Not stated | Not stated | Not stated |
 | Other | Handlebar calibration, rider profile | 3D corner videos, pocket mode | Apple Health, heat map | Wheelies, 0–100 | Route generation, live team map | Speed camera warnings | Drag times, Ride Reel video | Personal records | Group rides | Tyre pressure, track laps |
-| Languages | 13 | 1 | 1 | 5 | 1 | 5 | 12 | 1 (voice alerts in more) | 10 | 8 |
-| US ratings | None yet | 5.0 (1) | 4.9 (8) | 4.7 (208) | 4.8 (372) | None yet | 5.0 (1) | 3.0 (6) | 2.4 (5) | 4.7 (121) |
+| Languages | **13** | 1 | 1 | 5 | 1 | 5 | 12 | 1 (voice alerts in more) | 10 | 8 |
+| US ratings | None yet | 5.0 (1) | 4.9 (8) | 4.7 (208) | **4.8 (372)** | None yet | 5.0 (1) | 3.0 (6) | 2.4 (5) | 4.7 (121) |
 | Version checked | 1.3 | 1.0.57 | 2.4.0 | 2.0.1 | 1.0.4 | 1.0.29 | 1.1.6 | 1.0.30 | 1.55 | 7.5.5 |
 
 ### Kinds of lean angle apps
