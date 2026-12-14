@@ -75,6 +75,12 @@ try { const q = new URLSearchParams(location.search);
   "https://apps.apple.com/app/id6834775947"
  ],
  "image": "https://motolean.app/img/icon.jpg",
+ "screenshot": [
+  "https://motolean.app/img/ride.jpg",
+  "https://motolean.app/img/corner.jpg",
+  "https://motolean.app/img/analytics.jpg",
+  "https://motolean.app/img/share.jpg"
+ ],
  "inLanguage": [
   "en",
   "de",
@@ -180,7 +186,7 @@ try { const q = new URLSearchParams(location.search);
    "name": "How accurate is a phone lean angle app?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "With the phone mounted firmly, MotoLean's accuracy is about ±2–5°. Handlebar calibration keeps left and right symmetric, and each corner is checked with the gyroscope. On road tests the measured lean matched the physics of the turn (ratio 0.96–1.00)."
+    "text": "With the phone mounted firmly, MotoLean's accuracy is about ±2–5°. Handlebar calibration keeps left and right symmetric, and each corner is checked with the gyroscope. On road tests the measured lean matched the physics of the turn (ratio 0.96–1.00). Method and numbers: https://motolean.app/accuracy/"
    }
   },
   {
@@ -253,6 +259,22 @@ try { const q = new URLSearchParams(location.search);
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "An independent developer who rides; the App Store seller is Ihar Pus. Support: https://motolean.app/support/"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why does MotoLean coach during the ride instead of after it?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Because on the road you ride hundreds of different corners, most of them once, and by evening you cannot remember what happened in each. MotoLean speaks one tip about four seconds after the exit, while you still feel the corner, so you can try the fix in the next bend. On a track, where the same corners repeat, reviewing data between sessions works; the full breakdown is in the app after the ride as well."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How should I mount the phone for an accurate lean angle?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "On a rigid holder that does not wobble, on the handlebars or elsewhere on the bike. If it sits on the handlebars, do the handlebar calibration once per bike (bars lock to lock three times), then tap \"Calibrate 0°\" with the bike upright and the bars straight before each ride. A loose mount or a phone in a pocket gives unreliable numbers."
    }
   }
  ]
@@ -428,6 +450,8 @@ section { padding-block: clamp(100px, 13vw, 190px); }
 .flow .t { font: 500 12px/1 var(--mono); letter-spacing: .08em; color: var(--c-right); }
 .flow h3 { font: 500 21px/1.2 var(--serif); margin-top: 12px; }
 .flow p { margin: 8px 0 0; color: var(--stone); font-size: 15px; }
+.flow.tight { margin-top: 22px; }
+.whynow-head { margin-top: clamp(60px, 7vw, 96px); }
 .tips-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: clamp(60px, 7vw, 96px); }
 .tips-head h3 { font: 500 24px/1.2 var(--serif); }
 .tips-head p { margin: 0; color: var(--stone); font-size: 14.5px; max-width: 52ch; }
@@ -651,6 +675,18 @@ section { padding-block: clamp(100px, 13vw, 190px); }
 @media (max-width: 900px) { .dons { grid-template-columns: 1fr; } .don { min-height: 0; } }
 .specs-sec { border-top: 1px solid var(--paper-hair); padding-top: clamp(70px, 8vw, 110px); }
 .paper .proof { padding-bottom: clamp(70px, 8vw, 110px); }
+.paper .proof .lead { margin-top: 22px; max-width: 62ch; }
+.proof .trust-h { font: 500 24px/1.15 var(--serif); margin: clamp(56px, 6vw, 80px) 0 0; }
+.trust { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 22px; border-top: 1px solid var(--paper-ink); }
+.trust > div { padding: 20px 22px 4px 0; }
+.trust > div + div { padding-left: 22px; border-left: 1px solid var(--paper-hair); }
+.trust h4 { margin: 0; font: 500 11px/1.3 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--paper-ink); }
+.trust p { margin: 10px 0 0; font-size: 15px; }
+.paper .mount { margin: 34px 0 0; font-size: 15.5px; max-width: 90ch; }
+.mount b { font-weight: 500; color: var(--paper-ink); }
+.mount a { color: #7b6740; }
+@media (max-width: 900px) { .trust { grid-template-columns: repeat(2, minmax(0, 1fr)); } .trust > div:nth-child(3) { padding-left: 0; border-left: 0; } }
+@media (max-width: 560px) { .trust { grid-template-columns: 1fr; } .trust > div, .trust > div + div { padding: 18px 0 4px; border-left: 0; } .trust > div + div { border-top: 1px solid var(--paper-hair); } }
 .specs-grid { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(40px, 6vw, 96px); }
 .specs { margin: 0; border-top: 1px solid var(--paper-ink); }
 .specs div { display: grid; grid-template-columns: minmax(0, 190px) minmax(0, 1fr); gap: 24px; padding: 19px 0; border-bottom: 1px solid var(--paper-hair); }
@@ -716,10 +752,10 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
     <a class="brand" href="#top" aria-label="MotoLean: Corner Coach"><span>Moto<i>Lean</i></span><span class="brand-sub" data-i18n="brandSub">Corner Coach</span></a>
     <nav class="nav" aria-label="Sections">
       <a href="#voice" data-i18n="navVoice">Voice coach</a>
+      <a href="#proof" data-i18n="navProof">Validation</a>
       <a href="#model" data-i18n="navModel">The model</a>
       <a href="#anatomy" data-i18n="navAnatomy">Anatomy</a>
       <a href="#screens" data-i18n="navScreens">The app</a>
-      <a href="#proof" data-i18n="navProof">Validation</a>
       <a href="#donate" data-i18n="navDonate">Support us</a>
     </nav>
     <div class="lang" id="lang">
@@ -776,7 +812,7 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
         <p class="soon" data-i18n="soon">Free to download · iOS 17 or later · now on the App Store</p>
       </div>
       <div class="stats">
-        <div><b class="fig" data-i18n="s1n">100 Hz</b><span data-i18n="s1">raw motion log behind every ride</span></div>
+        <div><b class="fig" data-i18n="s1n">±2–5°</b><span data-i18n="s1">lean accuracy with the phone mounted firmly</span></div>
         <div><b class="fig">12</b><span data-i18n="s2">criteria per corner, in four phases</span></div>
         <div><b class="fig">≈1°</b><span data-i18n="s3">from turn physics on road test rides</span></div>
         <div><b class="fig" data-i18n="s4n">4 s</b><span data-i18n="s4">from corner exit to the score and tip in your helmet</span></div>
@@ -789,7 +825,7 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
       <div class="voice-top">
         <div class="rv">
           <span class="label" data-i18n="vLabel">Real-time voice coach</span>
-          <h2 style="margin-top:26px" data-i18n-html="vTitle">A coach in your helmet. <em>After every corner.</em></h2>
+          <h2 style="margin-top:26px" data-i18n-html="vTitle">A coach in your helmet. <em>While the corner is still in your head.</em></h2>
           <p class="lead" data-i18n="vLead">No screen, no taps. The moment you exit a corner, MotoLean speaks its peak lean. Four seconds later, once it has seen the throttle come back, it adds the score and the one thing to fix — so you can try it in the very next bend.</p>
           <span class="live-chip"><i></i><span data-i18n="vChip">Corner by corner, while it is still fresh</span></span>
         </div>
@@ -804,6 +840,13 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
         <div class="rv"><span class="t" data-i18n="f1t">EXIT · 0 s</span><h3 data-i18n="f1h">The angle, at once</h3><p data-i18n="f1">“41, left.” The peak lean of the corner you just rode, as soon as the bike stands up.</p></div>
         <div class="rv"><span class="t" data-i18n="f2t">+4 s</span><h3 data-i18n="f2h">The score and one tip</h3><p data-i18n="f2">“72 points. Open the throttle earlier.” The model ranks the four phases and speaks only about the weakest.</p></div>
         <div class="rv"><span class="t" data-i18n="f3t">NEXT CORNER</span><h3 data-i18n="f3h">Try it straight away</h3><p data-i18n="f3">One change at a time, while the corner is still in your head. The next prompt tells you whether it worked.</p></div>
+      </div>
+
+      <div class="tips-head rv whynow-head"><h3 data-i18n="wnH">Why right after the corner, not after the ride</h3><p data-i18n="wnP">Data loggers were made for the track, where you ride the same corners again and again. On the road you rarely get a second try.</p></div>
+      <div class="flow tight whynow">
+        <div class="rv"><span class="t" data-i18n="wn1t">ON A TRACK</span><h3 data-i18n="wn1h">Review between sessions</h3><p data-i18n="wn1">The same dozen corners, lap after lap. Between sessions there is time to open the data and go through each corner with an instructor.</p></div>
+        <div class="rv"><span class="t" data-i18n="wn2t">ON THE ROAD</span><h3 data-i18n="wn2h">Too many corners to remember</h3><p data-i18n="wn2">Hundreds of different corners in one ride, most of them only once. By evening nobody remembers what happened in corner 37, so a review after the ride comes too late to change it.</p></div>
+        <div class="rv"><span class="t" data-i18n="wn3t">WITH MOTOLEAN</span><h3 data-i18n="wn3h">The fix, in the next bend</h3><p data-i18n="wn3">The tip comes four seconds after the exit, while you still feel the corner. You try the fix in the next bend, and the next prompt tells you whether it worked. The full breakdown is still there after the ride.</p></div>
       </div>
 
       <div class="tips-head rv"><h3 data-i18n="tipsH">Twelve tips the coach can give</h3><p data-i18n="tipsP">One for each scoring criterion. You hear the one for your weakest phase; below 70 points it also says “Weak corner”, below 50 “Poor corner”.</p></div>
@@ -822,6 +865,48 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
       </div>
     </div>
   </section>
+
+  <div class="paper">
+    <section class="proof" id="proof">
+      <div class="wrap">
+        <span class="label" data-i18n="proofLabel">Validation</span>
+        <h2 style="margin-top:26px" data-i18n-html="proofTitle">Checked against <em>the physics of the turn.</em></h2>
+        <p class="lead" data-i18n="proofLead">A lean app is only as good as its numbers. MotoLean is built so you can believe them, and so you never lose a ride.</p>
+        <div class="proof-grid">
+          <div class="rv">
+            <span class="k" data-i18n="v1k">Road · four test rides</span>
+            <h3 data-i18n="v1t">Measured lean matches the lean the turn demands</h3>
+            <div class="big fig">0.96–1.00</div>
+            <p data-i18n="v1">Measured lean divided by the lean that speed and turn rate require, in steady corners. No fudge factors: the old empirical corrections were removed once the model matched.</p>
+            <span class="math">φ<small>PHYS</small> = arctan( <i>v</i> · <i>ω</i> / <i>g</i> )</span>
+          </div>
+          <div class="rv">
+            <span class="k" data-i18n="v2k">Gymkhana · figure-eights at 14–15 km/h</span>
+            <h3 data-i18n="v2t">The steering model removes 8–9° of phantom lean</h3>
+            <div class="bars" id="bars" role="img" aria-label="Peak lean in figure-eights: 42.4 and 41.0 degrees before the steering correction, 33.4 and 33.5 degrees after it; turn physics gives 34 to 36 degrees.">
+              <div class="bandlbl"><span></span><div><span data-i18n="bandLbl">physics 34–36°</span></div><span></span></div>
+              <div class="b"><span data-i18n="b1">Raw, left</span><span class="track"><span class="band2"></span><span class="fill" style="--v:42.4;--c:#a9a297"></span></span><span class="val">42.4°</span></div>
+              <div class="b"><span data-i18n="b2">Raw, right</span><span class="track"><span class="band2"></span><span class="fill" style="--v:41.0;--c:#a9a297"></span></span><span class="val">41.0°</span></div>
+              <div class="b"><span data-i18n="b3">Model, left</span><span class="track"><span class="band2"></span><span class="fill" style="--v:33.4;--c:#1a8fc8"></span></span><span class="val">33.4°</span></div>
+              <div class="b"><span data-i18n="b4">Model, right</span><span class="track"><span class="band2"></span><span class="fill" style="--v:33.5;--c:#dd7a1e"></span></span><span class="val">33.5°</span></div>
+              <div class="axis"><span></span><div><span style="left:0">0°</span><span style="left:22.22%">10°</span><span style="left:44.44%">20°</span><span style="left:66.67%">30°</span><span style="left:88.89%">40°</span></div><span></span></div>
+            </div>
+            <div class="legend"><span><i style="background:#a9a297;height:2px;vertical-align:3px"></i><span data-i18n="lg1">Before steering correction</span></span><span><i style="background:linear-gradient(90deg,#1a8fc8 50%,#dd7a1e 50%);height:2px;vertical-align:3px"></i><span data-i18n="lg3">With the steering model (left · right)</span></span></div>
+            <p data-i18n="v2">With the phone on the bars, turning the handlebars tilts the phone and inflates the lean. The steering model takes it out, and the two sides land within a tenth of a degree of each other.</p>
+          </div>
+        </div>
+        <p class="method" data-i18n-html="method"><b>Method.</b> Road: steady-state corners from four rides; physics lean from GPS speed and gyro turn rate. Gymkhana: one session of figure-eights with the phone on the handlebars, peak lean per side, the same ride before and after the correction. Sensor accuracy is ±2–5°; the app measures the bike, not the rider's centre of mass.</p>
+        <h3 class="trust-h" data-i18n="trustH">Numbers you can trust</h3>
+        <div class="trust rv">
+          <div><h4 data-i18n="tr1h">Handlebar calibration</h4><p data-i18n="tr1">Turn the bars lock to lock three times and MotoLean knows your bike's own axis, even with the phone sitting crooked in its mount. It tells you when the mount has moved.</p></div>
+          <div><h4 data-i18n="tr2h">Every corner checked</h4><p data-i18n="tr2">The gyroscope confirms each corner before it counts, so a bumped phone or a wrong zero never turns into a “record lean”.</p></div>
+          <div><h4 data-i18n="tr3h">Zero fixed after the ride</h4><p data-i18n="tr3">Zero a little off? MotoLean suggests the shift from your straights and keeps the raw data untouched.</p></div>
+          <div><h4 data-i18n="tr4h">No lost rides</h4><p data-i18n="tr4">The ride is saved every minute. If iOS closes the app or the phone restarts, it comes back at the next launch.</p></div>
+        </div>
+        <p class="mount" data-i18n-html="mount"><b>Mount it firmly.</b> Accuracy starts with the mount: a rigid holder, handlebar calibration once per bike, and “Calibrate 0°” with the bike upright and the bars straight. A loose mount or a phone in a pocket gives unreliable numbers. <a href="/accuracy/">How we check the accuracy →</a></p>
+      </div>
+    </section>
+  </div>
 
   <section class="manifesto">
     <div class="wrap rv">
@@ -902,9 +987,9 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
         <p class="lead" data-i18n="scrLead">Real screens from MotoLean 1.0. Every corner is kept, scored and set beside every other pass of the same bend.</p>
       </div>
       <div class="screens">
-        <figure class="screen rv"><div class="frame"><img data-shot="ride" src="img/ride.jpg" alt="Ride replay screen" loading="lazy" width="598" height="1300"></div><figcaption><b data-i18n="sc2">Ride replay</b><span data-i18n="sc2s">Kalman-smoothed route, coloured by lean</span></figcaption></figure>
-        <figure class="screen mid rv"><div class="frame"><span class="co l" style="top:18.6%;--x:24.5%"><span data-i18n="co1">Score: 12 criteria, 100 points</span></span><span class="co l" style="top:46%;--x:37%"><span data-i18n="co2">Tip-in, apex, throttle: placed by the model</span></span><span class="co r" style="top:51.6%;--x:72%"><span data-i18n="co3">Speed, Kalman-smoothed at 10 Hz</span></span><span class="co r" style="top:71.5%;--x:80%"><span data-i18n="co4">Lean on the same axis</span></span><img data-shot="corner" src="img/corner.jpg" alt="Corner breakdown screen" loading="lazy" width="598" height="1300"></div><figcaption><b data-i18n="sc1">Corner breakdown</b><span data-i18n="sc1s">Speed and lean through the corner, every phase scored</span></figcaption></figure>
-        <figure class="screen rv"><div class="frame"><img data-shot="analytics" src="img/analytics.jpg" alt="Progress screen" loading="lazy" width="598" height="1300"></div><figcaption><b data-i18n="sc3">Progress</b><span data-i18n="sc3s">Every pass of the same corner, side by side</span></figcaption></figure>
+        <figure class="screen rv"><div class="frame"><img data-shot="ride" src="img/ride.jpg" alt="MotoLean: Corner Coach ride replay: the route coloured by lean angle, with lean and speed charts" loading="lazy" width="598" height="1300"></div><figcaption><b data-i18n="sc2">Ride replay</b><span data-i18n="sc2s">Kalman-smoothed route, coloured by lean</span></figcaption></figure>
+        <figure class="screen mid rv"><div class="frame"><span class="co l" style="top:18.6%;--x:24.5%"><span data-i18n="co1">Score: 12 criteria, 100 points</span></span><span class="co l" style="top:46%;--x:37%"><span data-i18n="co2">Tip-in, apex, throttle: placed by the model</span></span><span class="co r" style="top:51.6%;--x:72%"><span data-i18n="co3">Speed, Kalman-smoothed at 10 Hz</span></span><span class="co r" style="top:71.5%;--x:80%"><span data-i18n="co4">Lean on the same axis</span></span><img data-shot="corner" src="img/corner.jpg" alt="MotoLean: Corner Coach corner breakdown: score out of 100, braking, tip-in, apex and exit" loading="lazy" width="598" height="1300"></div><figcaption><b data-i18n="sc1">Corner breakdown</b><span data-i18n="sc1s">Speed and lean through the corner, every phase scored</span></figcaption></figure>
+        <figure class="screen rv"><div class="frame"><img data-shot="analytics" src="img/analytics.jpg" alt="MotoLean: Corner Coach progress: every pass of the same corner compared" loading="lazy" width="598" height="1300"></div><figcaption><b data-i18n="sc3">Progress</b><span data-i18n="sc3s">Every pass of the same corner, side by side</span></figcaption></figure>
       </div>
       <p class="swipe" data-i18n="swipe">Swipe · 3 screens</p>
       <div class="share rv">
@@ -919,37 +1004,6 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
   </section>
 
   <div class="paper">
-    <section class="proof" id="proof">
-      <div class="wrap">
-        <span class="label" data-i18n="proofLabel">Validation</span>
-        <h2 style="margin-top:26px" data-i18n-html="proofTitle">Checked against <em>the physics of the turn.</em></h2>
-        <div class="proof-grid">
-          <div class="rv">
-            <span class="k" data-i18n="v1k">Road · four test rides</span>
-            <h3 data-i18n="v1t">Measured lean matches the lean the turn demands</h3>
-            <div class="big fig">0.96–1.00</div>
-            <p data-i18n="v1">Measured lean divided by the lean that speed and turn rate require, in steady corners. No fudge factors: the old empirical corrections were removed once the model matched.</p>
-            <span class="math">φ<small>PHYS</small> = arctan( <i>v</i> · <i>ω</i> / <i>g</i> )</span>
-          </div>
-          <div class="rv">
-            <span class="k" data-i18n="v2k">Gymkhana · figure-eights at 14–15 km/h</span>
-            <h3 data-i18n="v2t">The steering model removes 8–9° of phantom lean</h3>
-            <div class="bars" id="bars" role="img" aria-label="Peak lean in figure-eights: 42.4 and 41.0 degrees before the steering correction, 33.4 and 33.5 degrees after it; turn physics gives 34 to 36 degrees.">
-              <div class="bandlbl"><span></span><div><span data-i18n="bandLbl">physics 34–36°</span></div><span></span></div>
-              <div class="b"><span data-i18n="b1">Raw, left</span><span class="track"><span class="band2"></span><span class="fill" style="--v:42.4;--c:#a9a297"></span></span><span class="val">42.4°</span></div>
-              <div class="b"><span data-i18n="b2">Raw, right</span><span class="track"><span class="band2"></span><span class="fill" style="--v:41.0;--c:#a9a297"></span></span><span class="val">41.0°</span></div>
-              <div class="b"><span data-i18n="b3">Model, left</span><span class="track"><span class="band2"></span><span class="fill" style="--v:33.4;--c:#1a8fc8"></span></span><span class="val">33.4°</span></div>
-              <div class="b"><span data-i18n="b4">Model, right</span><span class="track"><span class="band2"></span><span class="fill" style="--v:33.5;--c:#dd7a1e"></span></span><span class="val">33.5°</span></div>
-              <div class="axis"><span></span><div><span style="left:0">0°</span><span style="left:22.22%">10°</span><span style="left:44.44%">20°</span><span style="left:66.67%">30°</span><span style="left:88.89%">40°</span></div><span></span></div>
-            </div>
-            <div class="legend"><span><i style="background:#a9a297;height:2px;vertical-align:3px"></i><span data-i18n="lg1">Before steering correction</span></span><span><i style="background:linear-gradient(90deg,#1a8fc8 50%,#dd7a1e 50%);height:2px;vertical-align:3px"></i><span data-i18n="lg3">With the steering model (left · right)</span></span></div>
-            <p data-i18n="v2">With the phone on the bars, turning the handlebars tilts the phone and inflates the lean. The steering model takes it out, and the two sides land within a tenth of a degree of each other.</p>
-          </div>
-        </div>
-        <p class="method" data-i18n-html="method"><b>Method.</b> Road: steady-state corners from four rides; physics lean from GPS speed and gyro turn rate. Gymkhana: one session of figure-eights with the phone on the handlebars, peak lean per side, the same ride before and after the correction. Sensor accuracy is ±2–5°; the app measures the bike, not the rider's centre of mass.</p>
-      </div>
-    </section>
-
     <section class="specs-sec" id="specs">
       <div class="wrap specs-grid">
         <div class="rv">
@@ -1023,9 +1077,10 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
 <tr><th scope="row" data-i18n="cmpR2">Lean angle spoken after each corner</th><td class="ml" data-i18n="cmpM2">Yes, free</td><td class="ot" data-i18n="cmpO2">Rare</td></tr>
 <tr><th scope="row" data-i18n="cmpR3">Score for each corner</th><td class="ml" data-i18n="cmpM3">0–100, in four phases (Pro)</td><td class="ot" data-i18n="cmpO3">Rare; some score the whole ride</td></tr>
 <tr><th scope="row" data-i18n="cmpR4">Spoken tip for the next corner</th><td class="ml" data-i18n="cmpM4">Yes, one of 12 tips (Pro)</td><td class="ot" data-i18n="cmpO4">Not found</td></tr>
-<tr><th scope="row" data-i18n="cmpR5">Rewards speed or lean</th><td class="ml" data-i18n="cmpM5">Never</td><td class="ot" data-i18n="cmpO5">Some have leaderboards by lean or speed</td></tr>
-<tr><th scope="row" data-i18n="cmpR6">Account required</th><td class="ml" data-i18n="cmpM6">No</td><td class="ot" data-i18n="cmpO6">Varies</td></tr>
-<tr><th scope="row" data-i18n="cmpR7">Platforms</th><td class="ml" data-i18n="cmpM7">iPhone</td><td class="ot" data-i18n="cmpO7">Varies</td></tr>
+<tr><th scope="row" data-i18n="cmpR5">When technique feedback comes</th><td class="ml" data-i18n="cmpM5">About 4 s after each corner, by voice (Pro)</td><td class="ot" data-i18n="cmpO5">After the ride, on the screen</td></tr>
+<tr><th scope="row" data-i18n="cmpR6">Rewards speed or lean</th><td class="ml" data-i18n="cmpM6">Never</td><td class="ot" data-i18n="cmpO6">Some have leaderboards by lean or speed</td></tr>
+<tr><th scope="row" data-i18n="cmpR7">Account required</th><td class="ml" data-i18n="cmpM7">No</td><td class="ot" data-i18n="cmpO7">Varies</td></tr>
+<tr><th scope="row" data-i18n="cmpR8">Platforms</th><td class="ml" data-i18n="cmpM8">iPhone</td><td class="ot" data-i18n="cmpO8">Varies</td></tr>
 </tbody>
 </table>
 <!-- /compare -->
@@ -1047,7 +1102,7 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
 <h3 data-i18n="faqQ2">Is there an app that coaches motorcycle cornering?</h3>
 <p data-i18n-html="faqA2">Yes. MotoLean: Corner Coach scores every corner from 0 to 100 across four phases (braking, tip-in, apex, exit) and, about four seconds after the exit, gives one spoken tip for the weakest phase. The score rewards smoothness and timing, never speed or lean.</p>
 <h3 data-i18n="faqQ3">How accurate is a phone lean angle app?</h3>
-<p data-i18n-html="faqA3">With the phone mounted firmly, MotoLean's accuracy is about ±2–5°. Handlebar calibration keeps left and right symmetric, and each corner is checked with the gyroscope. On road tests the measured lean matched the physics of the turn (ratio 0.96–1.00).</p>
+<p data-i18n-html="faqA3">With the phone mounted firmly, MotoLean's accuracy is about ±2–5°. Handlebar calibration keeps left and right symmetric, and each corner is checked with the gyroscope. On road tests the measured lean matched the physics of the turn (ratio 0.96–1.00). Method and numbers: <a href="https://motolean.app/accuracy/">https://motolean.app/accuracy/</a></p>
 <h3 data-i18n="faqQ4">Can I use a lean angle app with a Cardo or Sena headset?</h3>
 <p data-i18n-html="faqA4">Yes. MotoLean speaks through any Bluetooth headset, including Cardo and Sena, and mixes with music.</p>
 <h3 data-i18n="faqQ5">Does it work with the phone in my pocket?</h3>
@@ -1066,6 +1121,10 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
 <p data-i18n-html="faqA11">Most lean angle apps, such as TrueLean, CurveRank and Reva, measure lean and show it on screen or in charts; Apex scores the whole ride. MotoLean scores every corner from 0 to 100 and speaks one tip for the next corner right after it, keeps the lean angle, the voice and the full ride history free, and never rewards speed or lean. Other apps are ahead in social features, leaderboards and number of ratings. Side by side, with prices: <a href="https://motolean.app/compare/">https://motolean.app/compare/</a></p>
 <h3 data-i18n="faqQ12">Who makes it?</h3>
 <p data-i18n-html="faqA12">An independent developer who rides; the App Store seller is Ihar Pus. Support: <a href="https://motolean.app/support/">https://motolean.app/support/</a></p>
+<h3 data-i18n="faqQ13">Why does MotoLean coach during the ride instead of after it?</h3>
+<p data-i18n-html="faqA13">Because on the road you ride hundreds of different corners, most of them once, and by evening you cannot remember what happened in each. MotoLean speaks one tip about four seconds after the exit, while you still feel the corner, so you can try the fix in the next bend. On a track, where the same corners repeat, reviewing data between sessions works; the full breakdown is in the app after the ride as well.</p>
+<h3 data-i18n="faqQ14">How should I mount the phone for an accurate lean angle?</h3>
+<p data-i18n-html="faqA14">On a rigid holder that does not wobble, on the handlebars or elsewhere on the bike. If it sits on the handlebars, do the handlebar calibration once per bike (bars lock to lock three times), then tap "Calibrate 0°" with the bike upright and the bars straight before each ride. A loose mount or a phone in a pocket gives unreliable numbers.</p>
 <!-- /faq -->
       </div>
     </div>
@@ -1124,6 +1183,7 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
     <div class="safety" data-i18n="safety">Mount the phone securely and keep your eyes on the road. MotoLean is not a safety device. Ride within your abilities and the law; push the limits only on a closed track.</div>
     <div class="links">
       <a href="privacy/" data-i18n="privacy">Privacy Policy</a>
+      <a href="accuracy/" data-i18n="accuracy">Accuracy</a>
       <a href="support/" data-i18n="support">Support</a>
       <a href="mailto:muilton.apps@gmail.com" data-i18n="contact">Contact</a>
       <a href="compare/" data-i18n="compare">Comparisons</a>
