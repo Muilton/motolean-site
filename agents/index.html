@@ -34,6 +34,12 @@
   "https://apps.apple.com/app/id6834775947"
  ],
  "image": "https://motolean.app/img/icon.jpg",
+ "screenshot": [
+  "https://motolean.app/img/ride.jpg",
+  "https://motolean.app/img/corner.jpg",
+  "https://motolean.app/img/analytics.jpg",
+  "https://motolean.app/img/share.jpg"
+ ],
  "inLanguage": [
   "en",
   "de",
@@ -139,7 +145,7 @@
    "name": "How accurate is a phone lean angle app?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "With the phone mounted firmly, MotoLean's accuracy is about ±2–5°. Handlebar calibration keeps left and right symmetric, and each corner is checked with the gyroscope. On road tests the measured lean matched the physics of the turn (ratio 0.96–1.00)."
+    "text": "With the phone mounted firmly, MotoLean's accuracy is about ±2–5°. Handlebar calibration keeps left and right symmetric, and each corner is checked with the gyroscope. On road tests the measured lean matched the physics of the turn (ratio 0.96–1.00). Method and numbers: https://motolean.app/accuracy/"
    }
   },
   {
@@ -213,6 +219,22 @@
     "@type": "Answer",
     "text": "An independent developer who rides; the App Store seller is Ihar Pus. Support: https://motolean.app/support/"
    }
+  },
+  {
+   "@type": "Question",
+   "name": "Why does MotoLean coach during the ride instead of after it?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Because on the road you ride hundreds of different corners, most of them once, and by evening you cannot remember what happened in each. MotoLean speaks one tip about four seconds after the exit, while you still feel the corner, so you can try the fix in the next bend. On a track, where the same corners repeat, reviewing data between sessions works; the full breakdown is in the app after the ride as well."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How should I mount the phone for an accurate lean angle?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "On a rigid holder that does not wobble, on the handlebars or elsewhere on the bike. If it sits on the handlebars, do the handlebar calibration once per bike (bars lock to lock three times), then tap \"Calibrate 0°\" with the bike upright and the bars straight before each ride. A loose mount or a phone in a pocket gives unreliable numbers."
+   }
   }
  ]
 }
@@ -239,7 +261,7 @@ nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1rem} sma
 <main>
 <section id="in-one-paragraph">
 <h2>In one paragraph</h2>
-<p>MotoLean turns an iPhone mounted on a motorcycle into a lean angle meter and a corner coach that talks to the rider through a Bluetooth headset. It records the ride from the phone's motion sensors (up to 100 times a second) and GPS, finds every corner and, as soon as the bike stands up, speaks the peak lean angle and side ("41, left"). With MotoLean Pro it also gives each corner a score out of 100 and, about four seconds after the exit, one tip for the weakest phase of the corner ("72 points. Open the throttle earlier."), so the rider can try the fix in the very next bend. After the ride every corner is laid out in four phases (braking, tip-in, apex, exit), and corners ridden again are compared pass by pass.</p>
+<p>MotoLean turns an iPhone mounted on a motorcycle into a lean angle meter and a corner coach that talks to the rider through a Bluetooth headset. It records the ride from the phone's motion sensors (up to 100 times a second) and GPS, finds every corner and, as soon as the bike stands up, speaks the peak lean angle and side ("41, left"). With MotoLean Pro it also gives each corner a score out of 100 and, about four seconds after the exit, one tip for the weakest phase of the corner ("72 points. Open the throttle earlier."), so the rider can try the fix in the very next bend. That timing is the point: on a track a rider repeats the same dozen corners and can review data between sessions, but a road ride has hundreds of different corners, mostly ridden once, and nobody remembers corner 37 by evening. After the ride every corner is laid out in four phases (braking, tip-in, apex, exit), and corners ridden again are compared pass by pass.</p>
 </section>
 <section id="who-it-is-for">
 <h2>Who it is for</h2>
@@ -260,6 +282,15 @@ nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1rem} sma
 <li>During the ride: the peak lean angle and side are spoken after each corner deeper than the announce threshold (30° by default, adjustable); an optional beep warns when a chosen lean angle is exceeded. Prompts mix with music or briefly lower it. Recording continues with the screen locked and pauses itself at stops.</li>
 <li>After the ride: the track is rebuilt from the full raw sensor log, the corners are found again and scored, and the ride appears in History.</li>
 </ol>
+</section>
+<section id="why-feedback-right-after-the-corner">
+<h2>Why feedback right after the corner</h2>
+<ul>
+<li>On a track: the same dozen corners, lap after lap. Between sessions there is time to open the data logger and go through each corner with an instructor. Data loggers were made for this.</li>
+<li>On the road: hundreds of different corners in one ride, most of them ridden only once. By evening nobody remembers what happened in corner 37, so a review after the ride comes too late to change it.</li>
+<li>With MotoLean: the tip comes about four seconds after the exit, while the rider still feels the corner. The rider tries the fix in the next bend, and the next prompt says whether it worked. One change at a time, nothing to look at or tap.</li>
+<li>The full breakdown is still there after the ride: every corner in four phases, and repeated corners compared pass by pass.</li>
+</ul>
 </section>
 <section id="features">
 <h2>Features</h2>
@@ -347,6 +378,7 @@ nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1rem} sma
 <tr><th scope="row">Lean angle spoken after each corner</th><td>Yes, free</td><td>Rare</td></tr>
 <tr><th scope="row">Score for each corner</th><td>0–100, in four phases (Pro)</td><td>Rare; some score the whole ride</td></tr>
 <tr><th scope="row">Spoken tip for the next corner</th><td>Yes, one of 12 tips (Pro)</td><td>Not found</td></tr>
+<tr><th scope="row">When technique feedback comes</th><td>About 4 s after each corner, by voice (Pro)</td><td>After the ride, on the screen</td></tr>
 <tr><th scope="row">Rewards speed or lean</th><td>Never</td><td>Some have leaderboards by lean or speed</td></tr>
 <tr><th scope="row">Account required</th><td>No</td><td>Varies</td></tr>
 <tr><th scope="row">Platforms</th><td>iPhone</td><td>Varies</td></tr>
@@ -509,6 +541,11 @@ nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1rem} sma
 <li>GPS lag (about one second) is measured on every ride; speed and accelerometer bias are estimated with a Kalman filter and RTS smoother into a 10 Hz trajectory.</li>
 <li>Every corner is checked with the gyroscope before it counts, so a shifted phone or a wrong zero does not become a "record lean".</li>
 <li>On four road test rides the measured lean matched the lean the turn physically demands (ratio 0.96–1.00).</li>
+<li>Handlebar calibration: turn the bars lock to lock three times and the app knows the bike's own axis, even with the phone sitting crooked in its mount; it says when the mount has moved and the calibration should be repeated.</li>
+<li>A zero that is a little off can be fixed after the ride: the app suggests the shift from the straights and keeps the raw data untouched.</li>
+<li>The ride is saved to disk every minute; if iOS closes the app or the phone restarts, the ride comes back at the next launch.</li>
+<li>Mount the phone firmly: a rigid holder, handlebar calibration once per bike, and "Calibrate 0°" with the bike upright and the bars straight. A loose mount or a phone in a pocket gives unreliable numbers.</li>
+<li>Method, numbers and limits in detail: <a href="https://motolean.app/accuracy/">https://motolean.app/accuracy/</a></li>
 </ul>
 </section>
 <section id="limits">
@@ -553,7 +590,7 @@ nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1rem} sma
 <h3>Is there an app that coaches motorcycle cornering?</h3>
 <p>Yes. MotoLean: Corner Coach scores every corner from 0 to 100 across four phases (braking, tip-in, apex, exit) and, about four seconds after the exit, gives one spoken tip for the weakest phase. The score rewards smoothness and timing, never speed or lean.</p>
 <h3>How accurate is a phone lean angle app?</h3>
-<p>With the phone mounted firmly, MotoLean's accuracy is about ±2–5°. Handlebar calibration keeps left and right symmetric, and each corner is checked with the gyroscope. On road tests the measured lean matched the physics of the turn (ratio 0.96–1.00).</p>
+<p>With the phone mounted firmly, MotoLean's accuracy is about ±2–5°. Handlebar calibration keeps left and right symmetric, and each corner is checked with the gyroscope. On road tests the measured lean matched the physics of the turn (ratio 0.96–1.00). Method and numbers: <a href="https://motolean.app/accuracy/">https://motolean.app/accuracy/</a></p>
 <h3>Can I use a lean angle app with a Cardo or Sena headset?</h3>
 <p>Yes. MotoLean speaks through any Bluetooth headset, including Cardo and Sena, and mixes with music.</p>
 <h3>Does it work with the phone in my pocket?</h3>
@@ -572,12 +609,17 @@ nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1rem} sma
 <p>Most lean angle apps, such as TrueLean, CurveRank and Reva, measure lean and show it on screen or in charts; Apex scores the whole ride. MotoLean scores every corner from 0 to 100 and speaks one tip for the next corner right after it, keeps the lean angle, the voice and the full ride history free, and never rewards speed or lean. Other apps are ahead in social features, leaderboards and number of ratings. Side by side, with prices: <a href="https://motolean.app/compare/">https://motolean.app/compare/</a></p>
 <h3>Who makes it?</h3>
 <p>An independent developer who rides; the App Store seller is Ihar Pus. Support: <a href="https://motolean.app/support/">https://motolean.app/support/</a></p>
+<h3>Why does MotoLean coach during the ride instead of after it?</h3>
+<p>Because on the road you ride hundreds of different corners, most of them once, and by evening you cannot remember what happened in each. MotoLean speaks one tip about four seconds after the exit, while you still feel the corner, so you can try the fix in the next bend. On a track, where the same corners repeat, reviewing data between sessions works; the full breakdown is in the app after the ride as well.</p>
+<h3>How should I mount the phone for an accurate lean angle?</h3>
+<p>On a rigid holder that does not wobble, on the handlebars or elsewhere on the bike. If it sits on the handlebars, do the handlebar calibration once per bike (bars lock to lock three times), then tap "Calibrate 0°" with the bike upright and the bars straight before each ride. A loose mount or a phone in a pocket gives unreliable numbers.</p>
 </section>
 <section id="links">
 <h2>Official links</h2>
 <ul>
 <li><a href="https://apps.apple.com/app/id6834775947">App Store: MotoLean: Corner Coach</a></li>
 <li><a href="../">Official website</a>: how the corner model works, validation, Free and Pro</li>
+<li><a href="https://motolean.app/accuracy/">Accuracy: how the lean angle is measured and checked</a></li>
 <li><a href="https://motolean.app/compare/">Comparisons with other apps</a>: <a href="https://motolean.app/compare/lean-angle-apps-compared/">10 apps on 21 points</a>, <a href="https://motolean.app/compare/motolean-vs-apex/">vs Apex</a>, <a href="https://motolean.app/compare/motolean-vs-truelean/">vs TrueLean</a>, <a href="https://motolean.app/compare/lean-angle-app-prices/">prices</a>, <a href="https://motolean.app/compare/lean-angle-meter-vs-corner-coach/">meter or coach</a></li>
 <li><a href="https://motolean.app/support/">Support and FAQ</a></li>
 <li><a href="https://motolean.app/privacy/">Privacy policy</a></li>
