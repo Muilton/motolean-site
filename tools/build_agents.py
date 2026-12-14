@@ -43,6 +43,7 @@ faqld = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type
 def md_inline(s):
     s = html.escape(s, quote=False)
     s = re.sub(r'(https://[^\s<)]+)', r'<a href="\1">\1</a>', s)
+    s = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', s)  # bold = the better value in a comparison row
     return s
 # Body: convert llms-full sections (after the intro) to HTML
 body = full.split('## In one paragraph',1)[1].split('## FAQ',1)[0]
