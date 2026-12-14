@@ -5,6 +5,7 @@ Run from the repository root: python3 tools/build_agents.py
 - index.html (the site for people): the same MobileApplication JSON-LD and the FAQPage between the agents-jsonld
   markers, the visible comparison table and FAQ (English, with i18n keys cmp*/faqQ*/faqA*) between the compare and faq
   markers, and the "Updated" line in the footer. Translations of those keys live in i18n/<code>.js and are checked here.
+- llms.txt: the "Last updated" line under the summary, the same date as "Last checked" in llms-full.txt.
 """
 import json, re, html, glob, datetime
 VERSION = "1.3"   # App Store version; also shown on the site as "Updated: <date> · version <VERSION>"
@@ -24,7 +25,7 @@ app = {
  "name":"MotoLean: Corner Coach","alternateName":"MotoLean",
  "description":"iPhone app for motorcyclists that measures lean angle and coaches cornering technique by voice: the peak lean after every corner and, with MotoLean Pro, a score out of 100 and one tip for the next corner.",
  "operatingSystem":"iOS 17.0 or later","applicationCategory":"SportsApplication","applicationSubCategory":"Motorcycle riding, lean angle and cornering coach",
- "softwareVersion":VERSION,"contentRating":"4+","isAccessibleForFree":True,
+ "softwareVersion":VERSION,"dateModified":checked_iso,"contentRating":"4+","isAccessibleForFree":True,
  "downloadUrl":STORE,"installUrl":STORE,"url":SITE,
  "sameAs":[STORE],
  "image":SITE+"img/icon.jpg",
@@ -111,7 +112,7 @@ nav ul{{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1rem}} s
 </head>
 <body>
 <header>
-<p><small>Facts about the app for AI assistants and search agents · Machine-readable: <a href="../llms.txt">llms.txt</a> · <a href="../llms-full.txt">llms-full.txt</a> · For people: <a href="../">the MotoLean website</a> (13 languages)</small></p>
+<p><small>Facts about the app for AI assistants and search agents · Machine-readable: <a href="../llms.txt">llms.txt</a> · <a href="../llms-full.txt">llms-full.txt</a> · For people: <a href="../">the MotoLean: Corner Coach website</a> (13 languages)</small></p>
 <h1>MotoLean: Corner Coach</h1>
 <p class="lead">An iPhone app for motorcyclists that measures lean angle and coaches cornering technique by voice. After every corner it speaks your peak lean angle in your helmet and, with MotoLean Pro, a score out of 100 and one tip for the next corner.</p>
 <p><a class="cta" href="{STORE}">Download on the App Store</a></p>
@@ -137,7 +138,7 @@ nav ul{{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1rem}} s
 </ul>
 </section>
 </main>
-<footer><p><small>Mount the phone securely and keep your eyes on the road. MotoLean is not a safety device.</small></p></footer>
+<footer><p><small>Mount the phone securely and keep your eyes on the road. MotoLean: Corner Coach is not a safety device.</small></p></footer>
 </body>
 </html>
 '''
@@ -172,6 +173,15 @@ for i, (q, a) in enumerate(faq, 1):
 main = put(main, 'faq', '\n'.join(fq))
 main = put(main, 'updated', f'<p class="updated"><span data-i18n="updated">Updated:</span> <time data-date datetime="{checked_iso}">{checked}</time> · <span data-i18n="version">version</span> {VERSION}</p>')
 open('index.html', 'w').write(main)
+
+# llms.txt carries the same date as llms-full.txt, so an agent reading only the short file knows how fresh it is.
+short = open('llms.txt').read()
+line = f'Last updated: {checked} (checked against the app, its App Store page and this website).'
+if re.search(r'^Last updated: .*$', short, flags=re.M):
+    short = re.sub(r'^Last updated: .*$', line, short, count=1, flags=re.M)
+else:
+    short = re.sub(r'^(> .*\n)', lambda m: m.group(1) + '\n' + line + '\n', short, count=1, flags=re.M)
+open('llms.txt', 'w').write(short)
 
 # Every language must translate the generated blocks; a missing key would show English on that language's page.
 for f in sorted(glob.glob('i18n/*.js')):

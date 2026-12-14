@@ -23,11 +23,16 @@
 
 - Статьи сравнения `compare/` (обзор, «10 приложений по 21 параметру», vs Apex, vs TrueLean, цены, «креномер или тренер»; общий стиль `compare/compare.css`) и раздел «Compared by name» в `llms-full.txt` — одни и те же факты и таблицы. Меняется цена, версия или функция конкурента (или наша) → правятся обе части, дата проверки («checked on …») в обоих местах. Данные о конкурентах — только со страниц App Store (`Muilton/motolean-competitors`, витрина США); чего на странице нет — «Not stated», не догадки. В каждой статье честный блок «где другие сильнее». JSON-LD статей (Article + BreadcrumbList) в самих страницах.
 
+## Имя приложения и даты обновления
+
+- Приложение везде называть полным именем из App Store: «MotoLean: Corner Coach» — в title, заголовках, og-тегах, schema.org (`name`; короткое «MotoLean» только в `alternateName`), в llms-файлах и в текстах, где речь о приложении. В переводах — локализованное имя из App Store (`fastlane/metadata/<язык>/name.txt` в `Muilton/MotoLean`: «MotoLean: тренер поворотов», «MotoLean : coach de virages» и т. д.). Исключения: подписка «MotoLean Pro», чужое приложение «MotoLean X», папка «MotoLean» в приложении «Файлы», адреса.
+- У каждой страницы и каждого llms-файла есть дата последнего обновления информации, видимая и в разметке: видимая строка («Updated …», «Last updated …», «last checked …», в `<time datetime>`) и `dateModified` в JSON-LD (WebPage, Article или MobileApplication). Поменялся текст страницы → в том же PR обновить обе даты и `lastmod` в `sitemap.xml`. Для главной, `/agents/` и `llms.txt` дату пишет `tools/build_agents.py` из «Last checked» в `llms-full.txt`.
+
 Перед PR проверить, что обе части говорят одно и то же: прочитать изменённые места в `index.html` и в `llms-full.txt` рядом.
 
 ## Git
 
-Ветка → pull request → слияние в `main` (`gh pr merge --merge --delete-branch`) → удалить ветку локально. В `main` напрямую не коммитить и не пушить. Git и GitHub — через `git` и `gh` в терминале.
+Ветка → pull request → слияние в `main` (`gh pr merge --merge --delete-branch`) → ветку сразу удалить и на GitHub, и локально, без отдельного вопроса владельцу: согласие на слияние уже означает согласие на удаление ветки. В `main` напрямую не коммитить и не пушить. Git и GitHub — через `git` и `gh` в терминале.
 
 ## Прочее
 
