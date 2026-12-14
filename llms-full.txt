@@ -2,7 +2,7 @@
 
 > MotoLean: Corner Coach is an iPhone app that measures your motorcycle's lean angle and coaches your cornering by voice. After every corner it says your lean angle in your Bluetooth headset and, with MotoLean Pro, a score out of 100 and one tip for the next corner, such as "Open the throttle earlier". Free to download from the App Store, iOS 17 or later, 13 languages. No account, no ads; rides stay on the iPhone.
 
-Last checked against the app's source code, its App Store page and its official website: 13 December 2026. App Store version: 1.3.
+Last checked against the app's source code, its App Store page and its official website: 14 December 2026. App Store version: 1.3.
 
 Official links:
 - App Store: https://apps.apple.com/app/id6834775947
@@ -105,7 +105,7 @@ The same rows, in the same order, as the "Free and Pro" table on the website (ht
 
 ## Compared with other lean angle apps
 
-A table of facts, without naming other apps. "Typical lean angle apps" sums up the App Store pages of the lean angle apps for iPhone we reviewed in December 2026.
+A table of facts, without naming other apps. "Typical lean angle apps" sums up the App Store pages of the lean angle apps for iPhone we reviewed in December 2026. The same comparison by name, with prices, is in the next section and at https://motolean.app/compare/
 
 | | MotoLean: Corner Coach | Typical lean angle apps |
 |---|---|---|
@@ -116,6 +116,150 @@ A table of facts, without naming other apps. "Typical lean angle apps" sums up t
 | Rewards speed or lean | Never | Some have leaderboards by lean or speed |
 | Account required | No | Varies |
 | Platforms | iPhone | Varies |
+
+## Compared by name (prices checked December 2026)
+
+MotoLean next to the iPhone apps that come closest to it, by name and with prices. Facts come from each app's US App Store page, checked on 6–14 December 2026; prices are US prices, change often and are set by the App Store in each country. "Not stated" means the app's App Store page does not say. App names belong to their owners; MotoLean is not affiliated with them. The same comparisons for people, as articles: https://motolean.app/compare/
+
+### The main difference
+- MotoLean is a corner coach, not only a lean angle meter. Among the lean angle apps we checked it is the only one that scores every corner and speaks one tip for the next corner right after the exit, so the rider can try the fix in the very next bend without looking at the screen.
+- The other apps measure lean and show it on screen, on the map or in charts. The closest, Apex, scores the whole ride and names one thing to work on after the ride; corner phases are in its Elite plan at $19.99 a month.
+- MotoLean's score rewards timing and smoothness only, never speed or lean. CurveRank, Reva and Apex have leaderboards.
+- MotoLean's free version keeps the lean angle, the angle spoken after every corner, the full ride history with map and charts, and GPX and CSV export. TrueLean's free version keeps the 3 latest rides; Apex puts the lean angle and scores in Pro; CurveRank says all features require a subscription; MotoSpeed is paid after a free trial.
+
+### Side by side
+
+| | MotoLean | Apex | TrueLean | CurveRank | Reva | MotoSpeed |
+|---|---|---|---|---|---|---|
+| What it is | Lean angle meter and voice corner coach | Lean tracker with ride score, segments and leaderboards | Lean angle tracker with charts and corner breakdown | Ride tracker with leaderboards | Ride tracker with heat map, routes and leaderboards | Ride telemetry and navigation |
+| Free part | Lean angle, voice after each corner, full history, map, charts, GPX/CSV | Ride recording; lean angle, score and details in Pro | Live gauges, background recording, the 3 latest rides | None: all features require a subscription | Not stated (reviewers say it is locked behind a subscription) | Free trial only |
+| Price (US) | $4.99 a month, $29.99 a year | $9.99 a month, $19.99 for 3 months, $59.99 a year, $4.99 a week; Elite $19.99 a month | $4.99 a month, $24.99 a year | $9.99 a week, $14.99 a month, $24.99–$49.99 a year | $9.99 a week, $8.99 a month, $49.99 a year | $6.99 a month, $17.99 a year; passes $4.99 for 7 days, $3.99 for 24 hours |
+| One-time purchase | $69.99 | $149.99 | $79.99 | No | No | No |
+| Score for each corner | 0–100 in four phases (Pro) | Score for the ride; corner phases in Elite | No (corner breakdown, time in lean zones) | No | No | No (corner telemetry, braking zones) |
+| Spoken after each corner | Lean angle free; score and tip with Pro | Not stated | Not stated | Not stated | Not stated | Not stated (voice navigation) |
+| Tip for the next corner | Spoken, one of 12, right after the corner | One thing to work on, after the ride | No | No | No | No |
+| Leaderboards and social | None | Segments with leaderboards | None | Friends, country, world | Leaderboards, live team map | None stated |
+| Account | No | Not stated | No | Not stated | Not stated (reviewers mention sign-up) | Not stated |
+| Languages | 13 | 1 | 1 | 5 | 1 | 5 |
+| US ratings (December 2026) | None yet | 5.0 (1) | 4.9 (8) | 4.7 (208) | 4.8 (372) | None yet |
+| Version checked | 1.3 | 1.0.57 | 2.4.0 | 2.0.1 | 1.0.4 | 1.0.29 |
+
+### Where other apps are ahead
+- Ratings and history: CurveRank (208 ratings) and Reva (372) have far more US ratings; MotoLean has none yet.
+- Social: segments, leaderboards and riding with friends (Apex, CurveRank, Reva). MotoLean has none of these, on purpose.
+- Safety extras: Apex has a crash alert (siren and a ready SMS to a contact). MotoLean has none.
+- Phone in a pocket: Apex says it reads lean from the road when the phone is in a pocket. MotoLean needs the phone mounted on the bike.
+- Navigation and routes: Reva generates twisty routes, MotoSpeed is a full navigator with speed camera warnings, Apple Watch and CarPlay. MotoLean does not navigate.
+- Apple Health: TrueLean saves rides there. MotoLean does not.
+- Lower yearly price: TrueLean ($24.99) and MotoSpeed ($17.99) cost less a year than MotoLean Pro ($29.99). MotoLean's one-time price ($69.99) is the lowest of the apps above that sell one.
+- Availability: MotoLean is not yet on the App Store in European Union countries (as of 11 December 2026).
+
+### Prices of lean angle apps for iPhone
+US App Store prices; the article for people: https://motolean.app/compare/lean-angle-app-prices/
+
+| App | What is free | Subscription (US) | One-time |
+|---|---|---|---|
+| MotoLean | Lean angle, voice after each corner, full history, export; first 2 rides with Pro | $4.99 a month, $29.99 a year | $69.99 |
+| Apex | Ride recording | $4.99 a week, $9.99 a month, $19.99 for 3 months, $59.99 a year; Elite $19.99 a month | $149.99 |
+| TrueLean | Live gauges, the 3 latest rides | $4.99 a month, $24.99 a year | $79.99 |
+| CurveRank | None (all features require a subscription) | $9.99 a week, $14.99 a month, $24.99–$49.99 a year | No |
+| Reva | Not stated | $9.99 a week, $8.99 a month, $49.99 a year | No |
+| MotoSpeed | Free trial | $6.99 a month, $17.99 a year; passes $4.99 for 7 days, $3.99 for 24 hours | No |
+| Apex GP | Not stated | $4.99 a week, $8.99 a month, $49.99 a year | No |
+| MotoSema | Not stated | $2.99 a month, $24.99 a year | No |
+| PureRide | 5 rides | No | $5.99 |
+| Magnitude | Not stated (motorcycle mode is paid) | No | $7.99 |
+| Curve Tracker for Motorbike | Not stated | No | $2.99 |
+| Corner Speed | Nothing: the app costs $1.99 | No | $1.99 app + $1.99 Pro (no ads, all records on the map) |
+| Lean Angle | Everything, with ads | No | No |
+
+The same ten apps on twenty-one points (article for people: https://motolean.app/compare/lean-angle-apps-compared/). "Not stated" means the App Store page does not say; "—" means the app has no such plan.
+
+### Ten apps on twenty-one points: price and access
+
+| | MotoLean | Apex | TrueLean | CurveRank | Reva | MotoSpeed | Apex GP | Lean Angle: Moto Tilt Meter | Corner Speed | DIABLO Super Biker |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Free part | Lean angle, voice after each corner, full history, export | Ride recording | Live gauges, the 3 latest rides | None | Not stated | Free trial | Not stated | Everything, with ads | None (paid app) | Everything |
+| Cheapest plan (US) | $4.99 a month | $4.99 a week | $4.99 a month | $9.99 a week | $9.99 a week | $3.99 for 24 hours | $4.99 a week | — | $1.99 app | — |
+| Yearly plan | $29.99 | $59.99 | $24.99 | $24.99–$49.99 | $49.99 | $17.99 | $49.99 | — | — | — |
+| One-time purchase | $69.99 | $149.99 | $79.99 | No | No | No | No | — | $1.99 Pro (no ads) | — |
+| Ads | No | Not stated | No | Not stated | Not stated | Not stated | Not stated | Yes | Yes, until Pro | Not stated |
+| Account | No | Not stated | No | Not stated | Reviewers mention sign-up | Not stated | Likely (friends, cloud backup) | Not stated | For group rides | Sign-up mentioned |
+
+### Ten apps on twenty-one points: coaching and analysis
+
+| | MotoLean | Apex | TrueLean | CurveRank | Reva | MotoSpeed | Apex GP | Lean Angle: Moto Tilt Meter | Corner Speed | DIABLO Super Biker |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Live lean angle | Yes, free | Pro | Yes, free | Subscription | Yes | Yes | Yes | Yes | Yes | Yes |
+| Every corner with its lean | Yes | Yes | Pro | Fastest corner, number of corners | Corner maps of lean and speed | Peak lean, braking zones | Lean and g in each corner | Side, time, peak lean, speed | Last corner: lean, average speed | Not stated |
+| Score for each corner | 0–100 in four phases (Pro) | Ride score; phases in Elite ($19.99 a month) | No | No | No | No | No | No | No | No |
+| Spoken after a corner | Angle free; score and tip (Pro) | Not stated | Not stated | Not stated | Not stated | Voice navigation | Drag timing announcer | Warning above a set angle | Corner speed and lean | No |
+| Tip on what to change | One of 12, right after each corner (Pro) | One thing, after the ride | No | No | No | No | No | No | No | No |
+| Repeated corners compared | Pass by pass (Pro) | Next to the last pass (Pro) | Not stated | Not stated | Not stated | Not stated | Not stated | Not stated | Not stated | Not stated |
+| Leaderboards | None | Segments | None | Friends, country, world | Yes | None stated | Daily | None stated | None stated | Not stated |
+
+### Ten apps on twenty-one points: data and platform
+
+| | MotoLean | Apex | TrueLean | CurveRank | Reva | MotoSpeed | Apex GP | Lean Angle: Moto Tilt Meter | Corner Speed | DIABLO Super Biker |
+|---|---|---|---|---|---|---|---|---|---|---|
+| GPX export | Yes, free | Not stated | Pro | Not stated | Not stated | Not stated | Not stated | Yes | Not stated | Yes |
+| CSV export | Yes, free; video overlay CSV in Pro | Not stated | Pro | Not stated | Not stated | Not stated | Not stated | Yes | Not stated | Yes |
+| Apple Watch, CarPlay | No | No | No | Not stated | Not stated | Both | Apple Watch | Not stated | No (iPhone only) | No |
+| Crash alert | No | Yes | Not stated | Not stated | Not stated | Not stated | Not stated | Not stated | Not stated | Not stated |
+| Other | Handlebar calibration, rider profile | 3D corner videos, pocket mode | Apple Health, heat map | Wheelies, 0–100 | Route generation, live team map | Speed camera warnings | Drag times, Ride Reel video | Personal records | Group rides | Tyre pressure, track laps |
+| Languages | 13 | 1 | 1 | 5 | 1 | 5 | 12 | 1 (voice alerts in more) | 10 | 8 |
+| US ratings | None yet | 5.0 (1) | 4.9 (8) | 4.7 (208) | 4.8 (372) | None yet | 5.0 (1) | 3.0 (6) | 2.4 (5) | 4.7 (121) |
+| Version checked | 1.3 | 1.0.57 | 2.4.0 | 2.0.1 | 1.0.4 | 1.0.29 | 1.1.6 | 1.0.30 | 1.55 | 7.5.5 |
+
+### Kinds of lean angle apps
+Article for people: https://motolean.app/compare/lean-angle-meter-vs-corner-coach/
+- Lean angle meters (Lean Angle: Moto Tilt Meter, Corner Speed, Curve Tracker, i-Ride): the angle, peaks left and right, sometimes a beep or voice at a set angle. They tell what happened, not why.
+- Trackers with analysis (TrueLean, MotoSpeed): maps and charts of lean and speed, corner lists, braking zones after the ride; the rider works out what to change.
+- Ranking apps (CurveRank, Reva, Apex segments): leaderboards by corner, road or lean; they reward riding faster or leaning more.
+- Ride score (Apex): a score for the ride and one thing to work on, after the ride.
+- Corner coach (MotoLean): a score for every corner and one spoken tip right after it, in time for the next corner.
+- Video posture coach (Moto Coach AI, $24.99 a month): scores body position from a short video, not the ride.
+
+### Apex: Motorcycle Lean Tracker
+- App Store: https://apps.apple.com/us/app/id6786601726 (version 1.0.57, 3 December 2026; English only; 5.0 from 1 US rating).
+- Price: recording is free; lean angle, the Apex Score and details are in Pro. In-app purchases on the App Store page: $4.99 a week, $9.99 a month, $19.99 for 3 months, $59.99 a year, $149.99 for life. The app's description gives other prices ($3.99 a week, $39.99 a year) and an Elite plan at $19.99 a month (traction circle, tip-in rate, braking g, corner phases) that is not in the purchase list.
+- Ahead of MotoLean: ride score with one thing to work on, best corners as 3D video, phone-in-pocket mode, segments with leaderboards, crash alert, track mode, lifetime purchase.
+- MotoLean ahead: a score and a spoken tip for every corner, during the ride; four-phase breakdown included in Pro at $4.99 a month (Apex: Elite at $19.99 a month); 13 languages; no leaderboards that reward speed; lean angle free.
+
+### TrueLean: Lean Angle Tracker
+- App Store: https://apps.apple.com/us/app/id6781489594 (version 2.4.0, 28 November 2026; English only; 4.9 from 8 US ratings).
+- Price: free keeps the live gauges, background recording and the 3 latest rides; Pro (full history, lean-coloured maps, charts, corner breakdown, time in lean zones, garage, GPX/CSV export) is $4.99 a month, $24.99 a year or $79.99 for life.
+- Same privacy stance as MotoLean: no account, no ads, no third-party tracking.
+- Ahead of MotoLean: road heat map, year in review, Apple Health, cheaper yearly plan.
+- MotoLean ahead: a score and a spoken tip for every corner; lean angle spoken after each corner; repeated corners compared pass by pass (Pro); full history, maps, charts and GPX/CSV export free; 13 languages; one-time price $69.99 instead of $79.99.
+
+### CurveRank: Motorcycle Tracker
+- App Store: https://apps.apple.com/us/app/id6762086773 (version 2.0.1, 23 September 2026; 5 languages; 4.7 from 208 US ratings).
+- Price: "All features require an active subscription": $9.99 a week, $14.99 a month, yearly plans from $24.99 to $49.99.
+- Tracks max lean, fastest corner, number of corners, 0–100, wheelies; leaderboards for friends, country and world.
+- MotoLean ahead: coaching of technique instead of rankings by lean or speed; a useful free version.
+
+### Reva — Ride Tracker
+- App Store: https://apps.apple.com/us/app/id6760342790 (version 1.0.4, 5 November 2026; English only; 4.8 from 372 US ratings).
+- Price: $9.99 a week, $8.99 a month, $49.99 a year. The page does not say what is free; reviewers say the app is locked behind a subscription after sign-up.
+- HUD with speed, lean and wheelie time, heat map, lean and speed maps of corners, twisty route generation, navigation, live team map, leaderboards.
+- MotoLean ahead: a corner score and spoken tip; a free version that works without a subscription; no account.
+
+### MotoSpeed: Ride Telemetry
+- App Store: https://apps.apple.com/us/app/id6761857524 (version 1.0.29, 24 November 2026; 5 languages; no US ratings yet). iPhone, CarPlay, Apple Watch.
+- Price: paid after a free trial: $6.99 a month, $17.99 a year, or passes without renewal: $4.99 for 7 days, $3.99 for 24 hours.
+- Corner telemetry (peak lean, braking zones, braking distance), coloured map, full navigation with voice and speed camera warnings.
+- MotoLean ahead: a corner score and spoken tip; a free version.
+
+### Lean Angle: Moto Tilt Meter
+- App Store: https://apps.apple.com/us/app/id6761253773 (version 1.0.30, 2 December 2026; 3.0 from 6 US ratings).
+- Price: free with ads.
+- Lean gauge with colour zones, list of corners, personal records, a spoken warning when a set angle is exceeded, CSV and GPX export. No score and no coaching.
+
+### Coaching apps outside the App Store or based on video
+- RideCommit (https://ridecommit.app/, beta on TestFlight and Android): scores each corner by phases for smoothness, not speed; no voice; the site says some checks are still being validated.
+- Kurvenfokus (https://kurvenfokus.de/en/, beta): imports GPS tracks and scores each corner 0–100 after the ride; no voice.
+- Moto Coach AI (https://apps.apple.com/us/app/id6777779336): scores rider posture from a 3–10 second video, $24.99 a month or $249.99 a year; it does not record rides from sensors.
 
 ## How it measures (why the numbers can be trusted)
 
@@ -188,6 +332,9 @@ Lean is measured correctly at low speed with the handlebar calibration (validate
 
 **Can I export my data?**
 Yes: GPX and CSV for every ride, and with Pro a CSV for video telemetry overlays.
+
+**How does MotoLean compare with Apex, TrueLean and other lean angle apps?**
+Most lean angle apps, such as TrueLean, CurveRank and Reva, measure lean and show it on screen or in charts; Apex scores the whole ride. MotoLean scores every corner from 0 to 100 and speaks one tip for the next corner right after it, keeps the lean angle, the voice and the full ride history free, and never rewards speed or lean. Other apps are ahead in social features, leaderboards and number of ratings. Side by side, with prices: https://motolean.app/compare/
 
 **Who makes it?**
 An independent developer who rides; the App Store seller is Ihar Pus. Support: https://motolean.app/support/

@@ -6,7 +6,7 @@
 
 | Часть | Для кого | Файлы |
 |---|---|---|
-| Сайт для людей | райдеры, 13 языков | `index.html`, `i18n/<код>.js`, `img/`, `fonts/`; поддержка `support/` и политика конфиденциальности `privacy/` (только английский) |
+| Сайт для людей | райдеры, 13 языков | `index.html`, `i18n/<код>.js`, `img/`, `fonts/`; поддержка `support/`, политика конфиденциальности `privacy/` и статьи сравнения с конкурентами `compare/` (только английский) |
 | Подсайт для агентов | ИИ-ассистенты (Claude, ChatGPT, Gemini, Perplexity) и поисковые агенты | `llms.txt`, `llms-full.txt`, `agents/index.html`, `robots.txt`, `sitemap.xml`, `tools/build_agents.py` |
 
 ## Главное правило: обе части всегда одинаковые
@@ -16,10 +16,12 @@
 - Поменялся сайт для людей (`index.html` и все 12 словарей в `i18n/`) → поправить `llms-full.txt`, при смене ключевых фактов `llms.txt`, затем `python3 tools/build_agents.py`.
 - Поменялся `llms-full.txt` или `llms.txt` → поправить `index.html` и все 12 словарей в `i18n/`.
 - `agents/index.html` и в `index.html` блоки между маркерами `agents-jsonld` (MobileApplication и FAQPage), `compare` (таблица сравнения), `faq` (видимый FAQ) и `updated` (строка «Updated» в подвале) руками не править: их пишет `tools/build_agents.py` из `llms-full.txt` (разделы «FAQ», «Compared with other lean angle apps», строка «Last checked»). Версия (`VERSION`), список функций и тарифы с ценами в JSON-LD — в самом скрипте. Переводы этих блоков — ключи `faqQ*`/`faqA*`/`cmp*` в `i18n/`; скрипт печатает, каких ключей не хватает в словарях. Меняется порядок или число вопросов в FAQ — переписать ключи во всех 12 словарях.
-- В `sitemap.xml` только канонические адреса: главная без `?lang=`, `support/`, `privacy/`, `agents/`, llms-файлы. `<link rel="canonical">` главной указывает на корень; переводы подставляет скрипт, поэтому `?lang=` в sitemap и `hreflang` не возвращать, пока нет статических страниц `/ru/` и т. д.
+- В `sitemap.xml` только канонические адреса: главная без `?lang=`, `support/`, `privacy/`, `compare/` и её статьи, `agents/`, llms-файлы. `<link rel="canonical">` главной указывает на корень; переводы подставляет скрипт, поэтому `?lang=` в sitemap и `hreflang` не возвращать, пока нет статических страниц `/ru/` и т. д.
 - После изменений обновить «Last checked» в `llms-full.txt` (из неё скрипт берёт дату для `/agents/` и строки «Updated» на сайте) и `lastmod` в `sitemap.xml`, адреса в IndexNow после слияния отправит workflow `IndexNow`.
 - Таблица Free и Pro (`#free-pro`, ключи `fp*`) повторяет `ProComparison.rows` из приложения (`MotoLean/ProComparisonView.swift`); список в `llms-full.txt` («Features») — те же строки. Меняется Pro → меняются все три.
 - Писать только проверенное по коду приложения (`Muilton/MotoLean`, `docs/app-guide.md`), странице App Store и этому сайту. Планы не выдавать за готовые функции.
+
+- Статьи сравнения `compare/` (обзор, «10 приложений по 21 параметру», vs Apex, vs TrueLean, цены, «креномер или тренер»; общий стиль `compare/compare.css`) и раздел «Compared by name» в `llms-full.txt` — одни и те же факты и таблицы. Меняется цена, версия или функция конкурента (или наша) → правятся обе части, дата проверки («checked on …») в обоих местах. Данные о конкурентах — только со страниц App Store (`Muilton/motolean-competitors`, витрина США); чего на странице нет — «Not stated», не догадки. В каждой статье честный блок «где другие сильнее». JSON-LD статей (Article + BreadcrumbList) в самих страницах.
 
 Перед PR проверить, что обе части говорят одно и то же: прочитать изменённые места в `index.html` и в `llms-full.txt` рядом.
 

@@ -16,6 +16,8 @@ The same facts about the app, for AI assistants and search agents: `llms.txt` (s
 
 Support: https://motolean.app/support/ (`support/`), privacy policy: https://motolean.app/privacy/ (`privacy/`).
 
+Comparisons with other lean angle apps, in English: https://motolean.app/compare/ (`compare/`, shared style `compare/compare.css`). The same facts and tables are in the "Compared by name" section of `llms-full.txt`.
+
 ## Third-party assets
 
 - Photos in `img/photo/` are from Unsplash under the [Unsplash License](https://unsplash.com/license): [Harlie Raethel](https://unsplash.com/photos/fjVnFfC1-BY), [Nick van der Wiel](https://unsplash.com/photos/4ldc6lB9oBw), [track photo](https://unsplash.com/photos/A-15Xn_QSwc).

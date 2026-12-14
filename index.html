@@ -241,6 +241,14 @@ try { const q = new URLSearchParams(location.search);
   },
   {
    "@type": "Question",
+   "name": "How does MotoLean compare with Apex, TrueLean and other lean angle apps?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Most lean angle apps, such as TrueLean, CurveRank and Reva, measure lean and show it on screen or in charts; Apex scores the whole ride. MotoLean scores every corner from 0 to 100 and speaks one tip for the next corner right after it, keeps the lean angle, the voice and the full ride history free, and never rewards speed or lean. Other apps are ahead in social features, leaderboards and number of ratings. Side by side, with prices: https://motolean.app/compare/"
+   }
+  },
+  {
+   "@type": "Question",
    "name": "Who makes it?",
    "acceptedAnswer": {
     "@type": "Answer",
@@ -687,6 +695,7 @@ footer .credit a { color: var(--stone-2); }
 .cmp tbody th { color: var(--bone); width: 38%; }
 .cmp td.ml { color: var(--bone); font-weight: 500; }
 .cmp td.ot { color: var(--stone); }
+.cmp-more { margin: 22px 0 0; font-size: 15.5px; } .cmp-more a { color: var(--gold-2); text-decoration: none; border-bottom: 1px solid rgba(221, 202, 166, .35); }
 .faq { border-top: 1px solid var(--hair); }
 .faq-grid { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: clamp(40px, 6vw, 90px); align-items: start; }
 .faq-list h3 { font: 500 19px/1.35 var(--sans); color: var(--bone); margin: 0; padding-top: 22px; border-top: 1px solid var(--hair); }
@@ -1018,6 +1027,7 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
 </table>
 <!-- /compare -->
       </div>
+      <p class="cmp-more rv"><a href="compare/" data-i18n="cmpMore">Comparison by name, with prices: Apex, TrueLean, CurveRank and more apps →</a></p>
     </div>
   </section>
 
@@ -1049,8 +1059,10 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
 <p data-i18n-html="faqA9">Lean is measured correctly at low speed with the handlebar calibration (validated on figure-eights at 14–15 km/h), but corners slower than about 11 km/h are not scored, and a dedicated gymkhana mode is not available yet.</p>
 <h3 data-i18n="faqQ10">Can I export my data?</h3>
 <p data-i18n-html="faqA10">Yes: GPX and CSV for every ride, and with Pro a CSV for video telemetry overlays.</p>
-<h3 data-i18n="faqQ11">Who makes it?</h3>
-<p data-i18n-html="faqA11">An independent developer who rides; the App Store seller is Ihar Pus. Support: <a href="https://motolean.app/support/">https://motolean.app/support/</a></p>
+<h3 data-i18n="faqQ11">How does MotoLean compare with Apex, TrueLean and other lean angle apps?</h3>
+<p data-i18n-html="faqA11">Most lean angle apps, such as TrueLean, CurveRank and Reva, measure lean and show it on screen or in charts; Apex scores the whole ride. MotoLean scores every corner from 0 to 100 and speaks one tip for the next corner right after it, keeps the lean angle, the voice and the full ride history free, and never rewards speed or lean. Other apps are ahead in social features, leaderboards and number of ratings. Side by side, with prices: <a href="https://motolean.app/compare/">https://motolean.app/compare/</a></p>
+<h3 data-i18n="faqQ12">Who makes it?</h3>
+<p data-i18n-html="faqA12">An independent developer who rides; the App Store seller is Ihar Pus. Support: <a href="https://motolean.app/support/">https://motolean.app/support/</a></p>
 <!-- /faq -->
       </div>
     </div>
@@ -1111,10 +1123,11 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
       <a href="privacy/" data-i18n="privacy">Privacy Policy</a>
       <a href="support/" data-i18n="support">Support</a>
       <a href="mailto:muilton.apps@gmail.com" data-i18n="contact">Contact</a>
+      <a href="compare/" data-i18n="compare">Comparisons</a>
       <a href="agents/" data-i18n="agents">For AI assistants</a>
     </div>
 <!-- updated: built by tools/build_agents.py from llms-full.txt, do not edit by hand -->
-<p class="updated"><span data-i18n="updated">Updated:</span> <time data-date datetime="2026-12-13">13 December 2026</time> · <span data-i18n="version">version</span> 1.3</p>
+<p class="updated"><span data-i18n="updated">Updated:</span> <time data-date datetime="2026-12-14">14 December 2026</time> · <span data-i18n="version">version</span> 1.3</p>
 <!-- /updated -->
     <div class="credit"><span data-i18n="credit">Photography via Unsplash:</span> <a href="https://unsplash.com/photos/fjVnFfC1-BY">Harlie Raethel</a> · <a href="https://unsplash.com/photos/4ldc6lB9oBw">Nick van der Wiel</a> · <a href="https://unsplash.com/photos/A-15Xn_QSwc" data-i18n="credit3">track photo</a></div>
   </div>
