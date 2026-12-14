@@ -115,7 +115,7 @@ nav ul{{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1rem}} s
 <p><a class="cta" href="{STORE}">Download on the App Store</a></p>
 <p><small>Free to download · iPhone, iOS 17 or later · 13 languages · no account, no ads · version {VERSION} · last checked {checked}</small></p>
 <nav aria-label="Contents"><ul>
-<li><a href="#who-it-is-for">Who it is for</a></li><li><a href="#features">Features</a></li><li><a href="#free-vs-pro">Free vs Pro</a></li><li><a href="#price">Price</a></li><li><a href="#compared-with-other-lean-angle-apps">Compared</a></li><li><a href="#limits">Limits</a></li><li><a href="#privacy">Privacy</a></li><li><a href="#faq">FAQ</a></li><li><a href="#links">Official links</a></li></ul></nav>
+<li><a href="#who-it-is-for">Who it is for</a></li><li><a href="#features">Features</a></li><li><a href="#free-vs-pro">Free vs Pro</a></li><li><a href="#price">Price</a></li><li><a href="#compared-with-other-lean-angle-apps">Compared</a></li><li><a href="#compared-by-name">Compared by name</a></li><li><a href="#limits">Limits</a></li><li><a href="#privacy">Privacy</a></li><li><a href="#faq">FAQ</a></li><li><a href="#links">Official links</a></li></ul></nav>
 </header>
 <main>
 {chr(10).join(out)}
@@ -128,6 +128,7 @@ nav ul{{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1rem}} s
 <ul>
 <li><a href="{STORE}">App Store: MotoLean: Corner Coach</a></li>
 <li><a href="../">Official website</a>: how the corner model works, validation, Free and Pro</li>
+<li><a href="https://motolean.app/compare/">Comparisons with other apps</a>: <a href="https://motolean.app/compare/lean-angle-apps-compared/">10 apps on 21 points</a>, <a href="https://motolean.app/compare/motolean-vs-apex/">vs Apex</a>, <a href="https://motolean.app/compare/motolean-vs-truelean/">vs TrueLean</a>, <a href="https://motolean.app/compare/lean-angle-app-prices/">prices</a>, <a href="https://motolean.app/compare/lean-angle-meter-vs-corner-coach/">meter or coach</a></li>
 <li><a href="https://motolean.app/support/">Support and FAQ</a></li>
 <li><a href="https://motolean.app/privacy/">Privacy policy</a></li>
 </ul>
