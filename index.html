@@ -569,7 +569,7 @@ section { padding-block: clamp(100px, 13vw, 190px); }
 .chart-legend i.br, .chart-legend i.th { height: 9px; border-top: 0; border-radius: 2px; background: rgba(255, 92, 92, .7); }
 .chart-legend i.th { background: rgba(79, 216, 140, .65); }
 .examples { margin-top: clamp(90px, 10vw, 140px); }
-.ex-track { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; margin-top: 48px; scrollbar-width: none; outline: none; }
+.ex-track { display: flex; gap: 20px; overflow: hidden; margin-top: 48px; scrollbar-width: none; outline: none; }
 .ex-track::-webkit-scrollbar { display: none; }
 .ex-track::after { content: ""; flex: 0 0 calc(100% - min(88%, 860px) - 20px); }
 .ex { flex: 0 0 min(88%, 860px); scroll-snap-align: start; background: rgba(236, 231, 222, .035); border: 1px solid var(--hair); border-radius: 14px; padding: 22px 26px 22px; }
@@ -599,7 +599,7 @@ section { padding-block: clamp(100px, 13vw, 190px); }
 .ex-dots button[aria-current="true"] { background: var(--gold-2); }
 .chart-legend i.dash { border-top: 2px dashed var(--stone); }
 .examples .chart-legend { margin-top: 22px; }
-@media (max-width: 700px) { .chart.exc { min-width: 0; } .ex { flex-basis: 92%; padding: 16px 14px 18px; } .ex-head h3 { font-size: 17px; } .chart.exc text { font-size: 26px; } }
+@media (max-width: 700px) { .ex-track::after { display: none; } .chart.exc { min-width: 0; } .ex { flex-basis: 100%; padding: 16px 14px 18px; } .ex-head h3 { font-size: 17px; } .chart.exc text { font-size: 26px; } }
 .chart-notes { display: none; gap: 8px; list-style: none; margin: 16px 0 0; padding: 0; font: 400 14px/1.4 var(--sans); color: var(--bone); }
 .chart-notes li { display: flex; gap: 10px; align-items: baseline; }
 .chart-notes li::before { content: ""; flex: none; width: 9px; height: 9px; border-radius: 2px; background: rgba(255, 92, 92, .7); transform: translateY(-1px); }
@@ -671,12 +671,9 @@ section { padding-block: clamp(100px, 13vw, 190px); }
 .share-text .lead { margin-top: 20px; }
 @media (max-width: 900px) { .share { grid-template-columns: minmax(0, 1fr); } .share-card { max-width: 280px; margin-inline: auto; } }
 @media (max-width: 900px) {
-  .screens { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 18px; padding: 10px var(--pad); margin: 64px calc(-1 * var(--pad)) 0; justify-content: flex-start; scrollbar-width: none; }
-  .screens::-webkit-scrollbar { display: none; }
-  .screen { flex: 0 0 min(70vw, 290px); scroll-snap-align: center; }
+  .screens { display: grid; grid-template-columns: minmax(0, 290px); justify-content: center; gap: 44px; margin-top: 64px; }
   .screen.mid { transform: none; }
   .screen:not(.mid) .frame { transform: none; opacity: 1; }
-  .swipe { display: block; text-align: center; margin-top: 18px; font: 400 12px/1 var(--mono); color: var(--stone-2); letter-spacing: .1em; }
 }
 
 /* paper: validation and specifications */
@@ -811,6 +808,18 @@ footer .credit a { color: var(--stone-2); }
 .cmp tbody th { color: var(--bone); width: 38%; }
 .cmp td.ml { color: var(--bone); font-weight: 500; }
 .cmp td.ot { color: var(--stone); }
+/* phones: no sideways scrolling; each row is its question over the two answers side by side */
+@media (max-width: 640px) {
+  .cmp-box { overflow: visible; padding: 4px 18px; }
+  .cmp { min-width: 0; }
+  .cmp, .cmp thead, .cmp tbody { display: block; }
+  .cmp tr { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 16px; border-top: 1px solid var(--hair); padding: 14px 0; }
+  .cmp thead tr { border-top: 0; padding: 12px 0 10px; }
+  .cmp thead td { display: none; }
+  .cmp th, .cmp td { border-top: 0; padding: 0; }
+  .cmp tbody th { grid-column: 1 / -1; width: auto; margin-bottom: 6px; font-weight: 500; }
+  .cmp tbody td { font-size: 14.5px; }
+}
 .cmp-more { margin: 22px 0 0; font-size: 15.5px; } .cmp-more a { color: var(--gold-2); text-decoration: none; border-bottom: 1px solid rgba(221, 202, 166, .35); }
 .faq { border-top: 1px solid var(--hair); }
 .faq-grid { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: clamp(40px, 6vw, 90px); align-items: start; }
@@ -1523,6 +1532,10 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
     prev.onclick = () => go(cur() - 1); next.onclick = () => go(cur() + 1);
     exTrack.addEventListener("keydown", e => { if (e.key === "ArrowRight") { e.preventDefault(); go(cur() + 1); } else if (e.key === "ArrowLeft") { e.preventDefault(); go(cur() - 1); } });
     exTrack.addEventListener("scroll", sync, { passive: true }); addEventListener("resize", sync); sync();
+    // The track does not scroll by itself (no sideways scrolling on the page): a horizontal swipe turns the card.
+    let sx = 0, sy = 0;
+    exTrack.addEventListener("touchstart", e => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
+    exTrack.addEventListener("touchend", e => { const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy; if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.2) go(cur() + (dx < 0 ? 1 : -1)); }, { passive: true });
   }
 
 
