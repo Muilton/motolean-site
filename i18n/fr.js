@@ -30,7 +30,7 @@
   vf4h: "Écran éteint, mains sur le guidon", vf4: "Enregistre et parle en arrière-plan, dans la langue de l’app.",
   manLabel: "Pas un jouet", manTitle: "Un instrument vous donne un chiffre. <em>Un modèle vous dit pourquoi.</em>",
   manLead: "La plupart des apps d’angle lisent un angle sur le téléphone et s’arrêtent là. MotoLean : coach de virages reconstruit tout le virage : où vous avez freiné, comment vous vous êtes mis sur l’angle, où était vraiment le point de corde et quand les gaz sont revenus. Puis il se vérifie lui-même avec la physique du virage avant de vous noter.",
-  bandCap: "L’angle qu’exige un virage stabilisé",
+  bandCap: "L’angle qu’exige le virage",
   modelLabel: "Le modèle", modelTitle: "Cinq étapes, tout sur votre iPhone.",
   modelLead: "Pas de cloud, pas d’à-peu-près. Chaque sortie suit le même chemin : en direct pendant que vous roulez, puis à nouveau, plus précisément, dès que vous vous arrêtez.",
   m1t: "Signal brut", m1: "Attitude, rotation, gravité et accélération à 100 Hz, plus chaque champ de chaque position GPS. Après la sortie, chaque pas de 0,1 s est reconstruit à partir de toutes les mesures de sa fenêtre, pour que les vibrations du guidon ne faussent pas l’angle.",

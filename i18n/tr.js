@@ -29,7 +29,7 @@
   vf4h: "Ekran kapalı, eller gidonda", vf4: "Arka planda kaydeder ve uygulamanın dilinde konuşur.",
   manLabel: "Oyuncak değil", manTitle: "Bir gösterge size bir sayı verir. <em>Bir model nedenini söyler.</em>",
   manLead: "Çoğu yatış uygulaması telefondan tek bir açı okur ve orada durur. MotoLean: Viraj Koçu virajın tamamını yeniden kurar: nerede frenlediğinizi, nasıl yatırdığınızı, apeksin gerçekte nerede olduğunu ve gazın ne zaman geri geldiğini. Sonra sizi puanlamadan önce kendini dönüş fiziğiyle sınar.",
-  bandCap: "Sabit bir dönüşün gerektirdiği yatış",
+  bandCap: "Virajın gerektirdiği yatış",
   modelLabel: "Model", modelTitle: "Beş aşama, hepsi iPhone’unuzda.",
   modelLead: "Bulut yok, tahmin yok. Her sürüş aynı yoldan geçer: sürerken canlı olarak, durduğunuz anda da bir kez daha, daha hassas biçimde.",
   m1t: "Ham sinyal", m1: "Duruş, dönüş, yer çekimi ve ivme saniyede 100 kez, ayrıca her GPS konumunun her alanı. Sürüşten sonra her 0,1 sn’lik adım kendi penceresindeki tüm ölçümlerden yeniden kurulur; böylece gidon titreşimi yatış açısına karışmaz.",

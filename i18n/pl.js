@@ -29,7 +29,7 @@
   vf4h: "Ekran zgaszony, ręce na kierownicy", vf4: "Nagrywa i mówi w tle, w języku aplikacji.",
   manLabel: "To nie zabawka", manTitle: "Przyrząd daje Ci liczbę. <em>Model mówi Ci dlaczego.</em>",
   manLead: "Większość aplikacji do przechyłu odczytuje z telefonu jeden kąt i na tym kończy. MotoLean: trener zakrętów odtwarza cały zakręt: gdzie hamowałeś, jak się złożyłeś, gdzie naprawdę był apex i kiedy wrócił gaz. A zanim Cię oceni, sprawdza się z fizyką skrętu.",
-  bandCap: "Przechył, którego wymaga ustalony skręt",
+  bandCap: "Przechył wymagany w zakręcie",
   modelLabel: "Model", modelTitle: "Pięć etapów, wszystko na Twoim iPhonie.",
   modelLead: "Bez chmury i bez zgadywania. Każdy przejazd przechodzi tę samą drogę: na żywo w trakcie jazdy i jeszcze raz, dokładniej, gdy tylko się zatrzymasz.",
   m1t: "Surowy sygnał", m1: "Orientacja, obrót, grawitacja i przyspieszenie 100 razy na sekundę oraz każde pole każdego odczytu GPS. Po przejeździe każdy krok 0,1 s jest odbudowywany ze wszystkich odczytów swojego okna, więc drgania kierownicy nie trafiają do przechyłu.",

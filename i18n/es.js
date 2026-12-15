@@ -29,7 +29,7 @@
   vf4h: "Pantalla apagada, manos en el manillar", vf4: "Graba y habla en segundo plano, en el idioma de la app.",
   manLabel: "No es un juguete", manTitle: "Un medidor te da un número. <em>Un modelo te dice por qué.</em>",
   manLead: "La mayoría de las apps de inclinación leen un ángulo del teléfono y ahí se quedan. MotoLean: Entrenador de curvas reconstruye la curva entera: dónde frenaste, cómo inclinaste, dónde estuvo de verdad el ápice y cuándo volvió el gas. Y antes de puntuarte, se comprueba a sí misma con la física del giro.",
-  bandCap: "La inclinación que exige un giro estable",
+  bandCap: "Inclinación que pide la curva",
   modelLabel: "El modelo", modelTitle: "Cinco etapas, todo en tu iPhone.",
   modelLead: "Sin nube y sin conjeturas. Cada ruta pasa por el mismo proceso: en directo mientras conduces y otra vez, con más precisión, en cuanto te detienes.",
   m1t: "Señal en bruto", m1: "Orientación, rotación, gravedad y aceleración a 100 Hz, además de cada campo de cada posición GPS. Tras la ruta, cada paso de 0,1 s se reconstruye con todas las lecturas de su ventana, para que la vibración del manillar no se cuele en la inclinación.",

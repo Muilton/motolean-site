@@ -29,7 +29,7 @@
   vf4h: "Bildschirm aus, Hände am Lenker", vf4: "Zeichnet im Hintergrund auf und spricht in der Sprache der App.",
   manLabel: "Kein Spielzeug", manTitle: "Ein Messgerät gibt dir eine Zahl. <em>Ein Modell sagt dir, warum.</em>",
   manLead: "Die meisten Schräglagen-Apps lesen einen Winkel vom Smartphone ab und hören dort auf. MotoLean: Kurventrainer rekonstruiert die ganze Kurve: wo du gebremst hast, wie du eingelenkt hast, wo der Scheitelpunkt wirklich lag und wann das Gas zurückkam. Und bevor es dich bewertet, prüft es sich selbst an der Physik der Kurve.",
-  bandCap: "Die Schräglage, die eine stationäre Kurve verlangt",
+  bandCap: "Nötige Kurvenschräglage",
   modelLabel: "Das Modell", modelTitle: "Fünf Stufen, alles auf deinem iPhone.",
   modelLead: "Keine Cloud und kein Raten. Jede Fahrt durchläuft dieselbe Pipeline: live während der Fahrt und dann noch einmal, genauer, sobald du anhältst.",
   m1t: "Rohsignal", m1: "Lage, Drehrate, Schwerkraft und Beschleunigung mit 100 Hz, dazu jedes Feld jeder GPS-Position. Nach der Fahrt wird jeder 0,1-s-Schritt aus allen Messwerten seines Fensters neu aufgebaut, sodass Lenkervibrationen nicht in die Schräglage einfließen.",
