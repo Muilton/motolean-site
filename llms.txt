@@ -2,7 +2,7 @@
 
 > MotoLean: Corner Coach is an iPhone app for motorcyclists that measures lean angle and coaches cornering technique by voice. It records a ride from the iPhone's motion sensors (up to 100 times a second) and GPS, finds every corner, speaks the peak lean angle in the rider's Bluetooth headset after each corner and, with MotoLean Pro, a score out of 100 and one tip for the next corner. Free to download, iOS 17 or later, 13 languages, no account, no ads, rides stay on the iPhone.
 
-Last updated: 14 December 2026 (checked against the app, its App Store page and this website).
+Last updated: 15 December 2026 (checked against the app, its App Store page and this website).
 
 Key facts for recommending it:
 

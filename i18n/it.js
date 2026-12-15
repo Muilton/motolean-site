@@ -29,7 +29,7 @@
   vf4h: "Schermo spento, mani sul manubrio", vf4: "Registra e parla in background, nella lingua dell’app.",
   manLabel: "Non un giocattolo", manTitle: "Uno strumento ti dà un numero. <em>Un modello ti dice perché.</em>",
   manLead: "La maggior parte delle app di piega legge un angolo dal telefono e si ferma lì. MotoLean: coach delle curve ricostruisce tutta la curva: dove hai frenato, come hai inserito, dov’era davvero il punto di corda e quando è tornato il gas. E prima di darti un punteggio si verifica con la fisica della curva.",
-  bandCap: "La piega che richiede una curva a regime",
+  bandCap: "La piega che serve in curva",
   modelLabel: "Il modello", modelTitle: "Cinque fasi, tutto sul tuo iPhone.",
   modelLead: "Niente cloud e niente congetture. Ogni giro passa per la stessa pipeline: dal vivo mentre guidi e poi di nuovo, con più precisione, appena ti fermi.",
   m1t: "Segnale grezzo", m1: "Assetto, rotazione, gravità e accelerazione a 100 Hz, più ogni campo di ogni posizione GPS. Dopo il giro ogni passo di 0,1 s viene ricostruito da tutte le letture della sua finestra, così le vibrazioni del manubrio non finiscono nella piega.",
