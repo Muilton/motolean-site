@@ -59,3 +59,16 @@ footer p { flex-basis: 100%; margin: 6px 0 0; font-size: 12.5px; }
 .langs a { color: var(--stone-2); text-decoration: none; white-space: nowrap; }
 .langs a:hover { color: var(--bone); }
 .langs a[aria-current] { color: var(--bone); text-decoration: underline; text-decoration-color: var(--gold-2); text-underline-offset: 4px; }
+/* Phones: no sideways scrolling. Each row becomes a card: the row name on top, then every column as "column: value"
+   (the column names come from compare.js). Without the script the table keeps its old scrolling layout. */
+@media (max-width: 700px) {
+  .tbl:has(table.cards-ready) { overflow: visible; border: 0; border-radius: 0; background: none; }
+  table.cards-ready, table.cards-ready tbody, table.cards-ready tr, table.cards-ready th, table.cards-ready td { display: block; min-width: 0; width: auto; }
+  table.cards-ready thead { display: none; }
+  table.cards-ready tr { border: 1px solid var(--hair); border-radius: 16px; background: rgba(236, 231, 222, .025); padding: 12px 16px 10px; margin: 0 0 12px; }
+  table.cards-ready tbody th { border: 0; padding: 0 0 8px; font-size: 16px; min-width: 0; }
+  table.cards-ready td { display: grid; grid-template-columns: minmax(0, 42%) minmax(0, 1fr); gap: 12px; border-top: 1px solid var(--hair); padding: 8px 0; background: none; }
+  table.cards-ready td::before { content: attr(data-label); color: var(--stone-2); font-size: 13px; line-height: 1.45; }
+  table.cards-ready td.ml::before { color: var(--gold-2); }
+  table.cards-ready td:not([data-label]) { display: block; }
+}
