@@ -66,8 +66,10 @@ for line in body.split('\n'):
         if inlist != 'table':
             if inlist: out.append(f'</{inlist}>')
             out.append('<table>'); inlist = 'table'
+            heads = [html.escape(re.sub(r'<[^>]+>', '', c), quote=True) for c in cells]
             out.append('<tr>' + ''.join(f'<th scope="col">{c}</th>' for c in cells) + '</tr>'); continue
-        out.append(f'<tr><th scope="row">{cells[0]}</th>' + ''.join(f'<td>{c}</td>' for c in cells[1:]) + '</tr>')
+        # data-label: on a phone each row becomes a card of "column: value" lines, without sideways scrolling
+        out.append(f'<tr><th scope="row">{cells[0]}</th>' + ''.join(f'<td data-label="{heads[i + 1] if i + 1 < len(heads) else ""}">{c}</td>' for i, c in enumerate(cells[1:])) + '</tr>')
     elif re.match(r'^(- |\d+\. )', line):
         kind = 'ol' if line[0].isdigit() else 'ul'
         if inlist!=kind:
@@ -104,10 +106,11 @@ page = f'''<!DOCTYPE html>
 <style>
 body{{font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;max-width:46rem;margin:0 auto;padding:1.5rem 1.2rem 4rem;color:#16181d;background:#fff}}
 h1{{font-size:1.9rem;line-height:1.2;margin:.5rem 0}} h2{{margin-top:2.4rem;border-top:1px solid #e3e5ea;padding-top:1.2rem}} h3{{margin-top:1.4rem}}
-a{{color:#0a58ca}} .lead{{font-size:1.15rem}} .cta{{display:inline-block;background:#16181d;color:#fff;padding:.6rem 1.1rem;border-radius:.6rem;text-decoration:none;font-weight:600}}
+a{{color:#0a58ca;overflow-wrap:anywhere}} .lead{{font-size:1.15rem}} .cta{{display:inline-block;background:#16181d;color:#fff;padding:.6rem 1.1rem;border-radius:.6rem;text-decoration:none;font-weight:600}}
 table{{border-collapse:collapse;width:100%}} th,td{{text-align:left;vertical-align:top;padding:.45rem .6rem .45rem 0;border-top:1px solid #e3e5ea}}
 nav ul{{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1rem}} small{{color:#5b6170}}
-@media (prefers-color-scheme:dark){{body{{background:#111317;color:#e8eaee}} a{{color:#7fb0ff}} .cta{{background:#e8eaee;color:#111317}} h2{{border-color:#2a2e36}} small{{color:#9aa1ad}}}}
+@media (max-width:700px){{table,tbody,tr,th,td{{display:block}} tr:first-child{{display:none}} tr{{border-top:1px solid #e3e5ea;padding:.6rem 0}} th,td{{border:0;padding:.15rem 0}} td{{display:grid;grid-template-columns:40% 1fr;gap:.6rem}} td::before{{content:attr(data-label);color:#5b6170}}}}
+@media (prefers-color-scheme:dark){{body{{background:#111317;color:#e8eaee}} a{{color:#7fb0ff}} .cta{{background:#e8eaee;color:#111317}} h2{{border-color:#2a2e36}} small{{color:#9aa1ad}} tr,th,td{{border-color:#2a2e36}} td::before{{color:#9aa1ad}}}}
 </style>
 </head>
 <body>
