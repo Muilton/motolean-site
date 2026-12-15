@@ -829,6 +829,17 @@ footer .credit a { color: var(--stone-2); }
 .faq-list a { color: var(--gold-2); }
 @media (max-width: 900px) { .faq-grid { grid-template-columns: 1fr; } }
 footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
+/* phones: small caps captions stay on one line; tighter tracking, shorter rules beside them */
+@media (max-width: 640px) {
+  .label { letter-spacing: .14em; gap: 10px; }
+  .label::before, .label::after { width: 18px !important; flex: none; }
+  .proof .k { letter-spacing: .12em; }
+  .live-chip { letter-spacing: .08em; }
+  .don .go { letter-spacing: .08em; }
+  .ex-nav { justify-content: center; }
+  .finale .label { letter-spacing: .08em; }
+  .cmp thead th { font: 500 13px/1.3 var(--sans); letter-spacing: 0; text-transform: none; }
+}
 </style>
 </head>
 <body>
@@ -888,7 +899,7 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
     <div class="m-read" aria-hidden="true"><span>φ <span id="mphi">47.2°</span> · <span id="mv">98 km/h</span></span><b id="mph">APEX</b></div>
     <div class="wrap">
       <div class="hero-copy">
-        <span class="label" data-i18n="heroLabel">Your personal coach in the helmet · every corner</span>
+        <span class="label" data-i18n="heroLabel">Your coach in the helmet</span>
         <h1><span data-i18n="h1a">Every corner,</span><span><em data-i18n="h1b">measured.</em></span></h1>
         <p class="lead" data-i18n="heroLead">MotoLean: Corner Coach is an iPhone app that measures your motorcycle's lean angle and coaches your cornering by voice. After every corner it says your lean angle in your Bluetooth headset and, with MotoLean Pro, a score out of 100 and one tip for the next corner, such as “Open the throttle earlier”. Free to download.</p>
         <div class="actions">
@@ -913,7 +924,7 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
           <span class="label" data-i18n="vLabel">Real-time voice coach</span>
           <h2 style="margin-top:26px" data-i18n-html="vTitle">A coach in your helmet. <em>While the corner is still in your head.</em></h2>
           <p class="lead" data-i18n="vLead">No screen, no taps. The moment you exit a corner, MotoLean: Corner Coach speaks its peak lean. Four seconds later, once it has seen the throttle come back, it adds the score and the one thing to fix — so you can try it in the very next bend.</p>
-          <span class="live-chip"><i></i><span data-i18n="vChip">Corner by corner, while it is still fresh</span></span>
+          <span class="live-chip"><i></i><span data-i18n="vChip">Corner by corner</span></span>
         </div>
         <div class="feed rv" aria-label="Example of voice prompts during a ride">
           <div class="feed-top"><span class="on" data-i18n="vFeed">In your helmet</span><span class="num" id="vclock">00:12:04</span></div>
@@ -1282,7 +1293,7 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
           <h3 data-i18n="donAppT">Tip Jar in the app</h3>
           <p data-i18n="donAppD">Settings → Tip Jar. A one-time tip through your App Store account — nothing to sign up for.</p>
           <div class="tiers"><span data-i18n="donT1">Coffee $0.99</span><span data-i18n="donT2">Full tank $4.99</span><span data-i18n="donT3">Track day $19.99</span><span data-i18n="donT4">Full service $50</span></div>
-          <span class="go on" data-i18n="donAppGo">Get MotoLean: Corner Coach →</span>
+          <span class="go on" data-i18n="donAppGo">Open in the App Store →</span>
         </a>
         <a class="don" data-don="patreon">
           <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 0 1 13.7-5.6M20 12a8 8 0 0 1-13.7 5.6"/><path d="M17.5 2.8v3.8h-3.8M6.5 21.2v-3.8h3.8"/></svg></span>
@@ -1306,7 +1317,7 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
   <section class="finale" id="get">
     <div class="bg"><img src="img/photo/track-2400.jpg" srcset="img/photo/track-1200.jpg 1200w, img/photo/track-2400.jpg 2400w" sizes="100vw" alt="" loading="lazy"></div>
     <div class="wrap rv">
-      <span class="label" data-i18n="finLabel">MotoLean: Corner Coach 1.3 · iPhone</span>
+      <span class="label" data-i18n="finLabel">MotoLean: Corner Coach 1.3</span>
       <h2 data-i18n-html="finTitle">Ride <em>the numbers.</em></h2>
       <p class="lead" data-i18n="finLead">A complete corner model for iPhone. Your first two rides with the whole coach are free.</p>
       <div class="actions">
