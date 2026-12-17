@@ -73,7 +73,7 @@ try { const q = new URLSearchParams(location.search);
  "applicationCategory": "SportsApplication",
  "applicationSubCategory": "Motorcycle riding, lean angle and cornering coach",
  "softwareVersion": "1.3",
- "dateModified": "2026-12-15",
+ "dateModified": "2026-12-17",
  "contentRating": "4+",
  "isAccessibleForFree": true,
  "downloadUrl": "https://apps.apple.com/app/id6834775947",
@@ -84,10 +84,13 @@ try { const q = new URLSearchParams(location.search);
  ],
  "image": "https://motolean.app/img/icon.jpg",
  "screenshot": [
-  "https://motolean.app/img/ride.jpg",
-  "https://motolean.app/img/corner.jpg",
-  "https://motolean.app/img/analytics.jpg",
-  "https://motolean.app/img/share.jpg"
+  "https://motolean.app/img/app/en/corner.jpg",
+  "https://motolean.app/img/app/en/ride.jpg",
+  "https://motolean.app/img/app/en/analytics.jpg",
+  "https://motolean.app/img/app/en/dash.jpg",
+  "https://motolean.app/img/app/en/cornermap.jpg",
+  "https://motolean.app/img/app/en/profile.jpg",
+  "https://motolean.app/img/app/en/share.jpg"
  ],
  "inLanguage": [
   "en",
@@ -636,7 +639,7 @@ section { padding-block: clamp(100px, 13vw, 190px); }
 .screens-head .label::after { content: ""; width: 28px; height: 1px; background: var(--gold); }
 .screens-head h2 { margin-top: 26px; }
 .screens-head .lead { margin-inline: auto; }
-.screens { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 340px)); justify-content: center; gap: clamp(24px, 4vw, 64px); margin-top: 110px; }
+.screens { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 340px)); justify-content: center; gap: clamp(24px, 4vw, 64px); row-gap: clamp(56px, 6vw, 88px); margin-top: 110px; }
 .screen { margin: 0; }
 .screen .frame { padding: 8px; border-radius: 46px; background: linear-gradient(160deg, #34332f, #0e0e0d 50%, #2a2925); box-shadow: 0 0 0 1px rgba(255, 255, 255, .07), 0 50px 100px rgba(0, 0, 0, .6); }
 .screen img { width: 100%; height: auto; aspect-ratio: 1320 / 2868; object-fit: cover; border-radius: 38px; background: #000; }
@@ -644,11 +647,12 @@ section { padding-block: clamp(100px, 13vw, 190px); }
 .screen .frame { position: relative; }
 .co { display: none; }
 @media (min-width: 1180px) {
-  .screens { grid-template-columns: minmax(0, 250px) minmax(0, 330px) minmax(0, 250px); gap: 170px; }
+  .screens { grid-template-columns: minmax(0, 250px) minmax(0, 330px) minmax(0, 250px); column-gap: 170px; }
   .screen:not(.mid) { position: relative; z-index: 0; }
   .screen.mid { z-index: 2; }
-  .screen:not(.mid) .frame { transform: none; opacity: 1; filter: brightness(.62) saturate(.8); }
-  .co { display: block; position: absolute; height: 1px; background: rgba(236, 231, 222, .4); pointer-events: none; }
+  .screen:not(.mid):not(.more) .frame { transform: none; opacity: 1; filter: brightness(.62) saturate(.8); }
+  .screens .screen.more { width: 100%; max-width: 250px; justify-self: center; }
+  .co { display: block; position: absolute; z-index: 2; height: 1px; background: rgba(236, 231, 222, .4); pointer-events: none; }
   .co::after { content: ""; position: absolute; top: -3px; width: 7px; height: 7px; border-radius: 50%; background: var(--bone); box-shadow: 0 0 0 3px rgba(7, 7, 7, .8); }
   .co span { position: absolute; bottom: 7px; width: 128px; font: 400 12.5px/1.35 var(--sans); color: var(--bone); }
   .co.l { right: calc(100% - var(--x)); width: calc(var(--x) + 140px); }
@@ -658,22 +662,28 @@ section { padding-block: clamp(100px, 13vw, 190px); }
   .co.r::after { left: -3px; }
   .co.r span { right: 0; text-align: right; }
 }
-.screen:not(.mid) .frame { transform: scale(.88); opacity: .82; }
+.screen:not(.mid):not(.more) .frame { transform: scale(.88); opacity: .82; }
 .screen img { filter: saturate(.85); }
 .screen figcaption { margin-top: 28px; text-align: center; }
 .screen figcaption b { display: block; font: 500 19px/1.15 var(--serif); }
 .screen figcaption span { display: block; margin-top: 6px; color: var(--stone); font-size: 14.5px; }
 .swipe { display: none; }
 .share { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 520px); justify-content: center; align-items: center; gap: clamp(36px, 6vw, 96px); margin-top: clamp(80px, 9vw, 130px); }
-.share-card img { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 26px; box-shadow: 0 0 0 1px rgba(255, 255, 255, .08), 0 50px 100px rgba(0, 0, 0, .6); }
+.share-card img { display: block; }
 .share-text h3 { font: 400 clamp(28px, 3vw, 40px)/1.12 var(--serif); margin: 22px 0 0; }
 .share-text h3 em { font-style: normal; color: rgba(236, 231, 222, .55); }
 .share-text .lead { margin-top: 20px; }
-@media (max-width: 900px) { .share { grid-template-columns: minmax(0, 1fr); } .share-card { max-width: 280px; margin-inline: auto; } }
+@media (max-width: 900px) { .share { grid-template-columns: minmax(0, 1fr); } .share-card { max-width: 260px; margin-inline: auto; } }
 @media (max-width: 900px) {
-  .screens { display: grid; grid-template-columns: minmax(0, 290px); justify-content: center; gap: 44px; margin-top: 64px; }
+  /* Two phones a row, nothing to scroll sideways: 6 screens in 3 rows. */
+  .screens { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 620px; margin-inline: auto; justify-content: stretch; gap: 36px clamp(14px, 4vw, 32px); margin-top: 56px; }
   .screen.mid { transform: none; }
-  .screen:not(.mid) .frame { transform: none; opacity: 1; }
+  .screen:not(.mid):not(.more) .frame { transform: none; opacity: 1; }
+  .screen .frame { padding: 5px; border-radius: 30px; box-shadow: 0 0 0 1px rgba(255, 255, 255, .07), 0 30px 60px rgba(0, 0, 0, .55); }
+  .screen img { border-radius: 25px; }
+  .screen figcaption { margin-top: 16px; }
+  .screen figcaption b { font-size: 16px; line-height: 1.2; }
+  .screen figcaption span { font-size: 13px; line-height: 1.4; }
 }
 
 /* paper: validation and specifications */
@@ -1134,16 +1144,18 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
       <div class="screens-head rv">
         <span class="label" data-i18n="scrLabel">The app</span>
         <h2 data-i18n-html="scrTitle">After the ride, the analysis.</h2>
-        <p class="lead" data-i18n="scrLead">Real screens from MotoLean: Corner Coach 1.0. Every corner is kept, scored and set beside every other pass of the same bend.</p>
+        <p class="lead" data-i18n="scrLead">Real screens from MotoLean: Corner Coach. Every corner is kept, scored and set beside every other pass of the same bend.</p>
       </div>
       <div class="screens">
-        <figure class="screen rv"><div class="frame"><img data-shot="ride" src="img/ride.jpg" alt="MotoLean: Corner Coach ride replay: the route coloured by lean angle, with lean and speed charts" loading="lazy" width="598" height="1300"></div><figcaption><b data-i18n="sc2">Ride replay</b><span data-i18n="sc2s">Kalman-smoothed route, coloured by lean</span></figcaption></figure>
-        <figure class="screen mid rv"><div class="frame"><span class="co l" style="top:18.6%;--x:24.5%"><span data-i18n="co1">Score: 12 criteria, 100 points</span></span><span class="co l" style="top:46%;--x:37%"><span data-i18n="co2">Tip-in, apex, throttle: placed by the model</span></span><span class="co r" style="top:51.6%;--x:72%"><span data-i18n="co3">Speed, Kalman-smoothed at 10 Hz</span></span><span class="co r" style="top:71.5%;--x:80%"><span data-i18n="co4">Lean on the same axis</span></span><img data-shot="corner" src="img/corner.jpg" alt="MotoLean: Corner Coach corner breakdown: score out of 100, braking, tip-in, apex and exit" loading="lazy" width="598" height="1300"></div><figcaption><b data-i18n="sc1">Corner breakdown</b><span data-i18n="sc1s">Speed and lean through the corner, every phase scored</span></figcaption></figure>
-        <figure class="screen rv"><div class="frame"><img data-shot="analytics" src="img/analytics.jpg" alt="MotoLean: Corner Coach progress: every pass of the same corner compared" loading="lazy" width="598" height="1300"></div><figcaption><b data-i18n="sc3">Progress</b><span data-i18n="sc3s">Every pass of the same corner, side by side</span></figcaption></figure>
+        <figure class="screen rv"><div class="frame"><img data-shot="ride" src="img/app/en/ride.jpg" alt="MotoLean: Corner Coach ride replay: the route coloured by lean angle, with the peak lean on each side, distance and corners" loading="lazy" width="600" height="1303"></div><figcaption><b data-i18n="sc2">Ride replay</b><span data-i18n="sc2s">Kalman-smoothed route, coloured by lean</span></figcaption></figure>
+        <figure class="screen mid rv"><div class="frame"><span class="co l" style="top:18.6%;--x:26%"><span data-i18n="co1">Score: 12 criteria, 100 points</span></span><span class="co l" style="top:45.5%;--x:49%"><span data-i18n="co2">Tip-in, apex, throttle: placed by the model</span></span><span class="co r" style="top:50.6%;--x:76%"><span data-i18n="co3">Speed, Kalman-smoothed at 10 Hz</span></span><span class="co r" style="top:70.6%;--x:73%"><span data-i18n="co4">Lean on the same axis</span></span><img data-shot="corner" src="img/app/en/corner.jpg" alt="MotoLean: Corner Coach corner breakdown: score out of 100, speed and lean through the corner with braking, tip-in, apex and throttle marked" loading="lazy" width="600" height="1303"></div><figcaption><b data-i18n="sc1">Corner breakdown</b><span data-i18n="sc1s">Speed and lean through the corner, every phase scored</span></figcaption></figure>
+        <figure class="screen rv"><div class="frame"><img data-shot="analytics" src="img/app/en/analytics.jpg" alt="MotoLean: Corner Coach Analytics: repeated corners on the map with their scores, and left corners compared with right ones" loading="lazy" width="600" height="1303"></div><figcaption><b data-i18n="sc3">Progress</b><span data-i18n="sc3s">Every pass of the same corner, side by side</span></figcaption></figure>
+        <figure class="screen more rv"><div class="frame"><img data-shot="dash" src="img/app/en/dash.jpg" alt="MotoLean: Corner Coach Ride tab during a ride: live lean angle, the peak lean on each side, speed, time, distance and corners" loading="lazy" width="600" height="1303"></div><figcaption><b data-i18n="sc4">During the ride</b><span data-i18n="sc4s">Live lean, both peaks and the corner count</span></figcaption></figure>
+        <figure class="screen more rv"><div class="frame"><img data-shot="cornermap" src="img/app/en/cornermap.jpg" alt="MotoLean: Corner Coach Analytics map: repeated corners on the map, coloured by their score" loading="lazy" width="600" height="1303"></div><figcaption><b data-i18n="sc5">Corner map</b><span data-i18n="sc5s">Repeated corners on the map, coloured by their score</span></figcaption></figure>
+        <figure class="screen more rv"><div class="frame"><img data-shot="profile" src="img/app/en/profile.jpg" alt="MotoLean: Corner Coach rider profile: average corner score, lean balance left and right, and the stronger side" loading="lazy" width="600" height="1303"></div><figcaption><b data-i18n="sc6">Rider profile</b><span data-i18n="sc6s">Average score, lean balance and your stronger side</span></figcaption></figure>
       </div>
-      <p class="swipe" data-i18n="swipe">Swipe · 3 screens</p>
-      <div class="share rv">
-        <div class="share-card"><img data-shot="share" src="img/share.jpg" alt="Ride image for Stories with the average corner score, the best phase and a tip" loading="lazy" width="540" height="960"></div>
+            <div class="share rv">
+        <div class="share-card screen more"><div class="frame"><img data-shot="share" src="img/app/en/share.jpg" alt="MotoLean: Corner Coach Share Ride screen: the ride image for Stories with the route, the peak lean on each side, the average corner score and a tip" loading="lazy" width="600" height="1303"></div></div>
         <div class="share-text">
           <span class="label" data-i18n="shLabel">Share</span>
           <h3 data-i18n-html="shTitle">Post the ride, <em>and what it taught you.</em></h3>
@@ -1340,7 +1352,7 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
       <a href="agents/" data-i18n="agents">For AI assistants</a>
     </div>
 <!-- updated: built by tools/build_agents.py from llms-full.txt, do not edit by hand -->
-<p class="updated"><span data-i18n="updated">Updated:</span> <time data-date datetime="2026-12-15">15 December 2026</time> · <span data-i18n="version">version</span> 1.3</p>
+<p class="updated"><span data-i18n="updated">Updated:</span> <time data-date datetime="2026-12-17">17 December 2026</time> · <span data-i18n="version">version</span> 1.3</p>
 <!-- /updated -->
     <div class="credit"><span data-i18n="credit">Photography via Unsplash:</span> <a href="https://unsplash.com/photos/fjVnFfC1-BY">Harlie Raethel</a> · <a href="https://unsplash.com/photos/4ldc6lB9oBw">Nick van der Wiel</a> · <a href="https://unsplash.com/photos/A-15Xn_QSwc" data-i18n="credit3">track photo</a></div>
   </div>
@@ -1426,11 +1438,11 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
       b.setAttribute("aria-pressed", String(on));
       if (on) { document.getElementById("lang-cur").textContent = b.querySelector("small").textContent; langBtn.setAttribute("aria-label", "Language: " + b.firstChild.textContent); }
     });
-    // Screenshots exist in English and Russian; every other language shows the English ones.
     document.querySelectorAll("time[data-date]").forEach(el => {
       try { el.textContent = new Intl.DateTimeFormat(lang, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(el.getAttribute("datetime"))); } catch (e) {}
     });
-    document.querySelectorAll("img[data-shot]").forEach(img => img.src = `img/${lang === "ru" ? "ru_" : ""}${img.dataset.shot}.jpg`);
+    // Screenshots exist in every language of the site: img/app/<code>/, such as img/app/pt-br/.
+    document.querySelectorAll("img[data-shot]").forEach(img => img.src = `img/app/${lang.toLowerCase()}/${img.dataset.shot}.jpg`);
     // The comparison articles exist in every language: ru/compare/, pt-br/compare/ and so on (tools/build_compare.py).
     document.querySelectorAll("a[data-compare]").forEach(a => a.setAttribute("href", (lang === "en" ? "" : lang.toLowerCase() + "/") + "compare/"));
     document.getElementById("cspd").textContent = `62 ${kmh()}`; document.getElementById("cunit").textContent = kmh(); document.querySelectorAll(".ex-unit").forEach(el => el.textContent = kmh());
