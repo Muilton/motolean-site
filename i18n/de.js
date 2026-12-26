@@ -11,6 +11,7 @@
   h1a: "Jede Kurve,", h1b: "vermessen.",
   heroLead: "MotoLean: Kurventrainer ist eine iPhone-App, die die Schräglage deines Motorrads misst und dich per Stimme durch die Kurven coacht. Nach jeder Kurve sagt sie dir die Schräglage im Bluetooth-Headset an und mit MotoLean Pro eine Note von 100 und einen Tipp für die nächste Kurve, etwa „Früher ans Gas“. Kostenloser Download.",
   soon: "Kostenlos laden · ab iOS 17 · jetzt im App Store",
+  heroPrice: "Gratis für immer: Schräglage, Ansage nach jeder Kurve, Fahrtenverlauf. MotoLean Pro, der Coach: $4.99 im Monat, $29.99 im Jahr oder einmalig $69.99 (USA). Die ersten zwei Fahrten mit Pro gratis.",
   s1n: "±2–5°", s1: "Genauigkeit der Schräglage bei fester Halterung", s2: "Kriterien pro Kurve, in vier Phasen", s3: "Abweichung von der Kurvenphysik bei Testfahrten auf der Straße", s4n: "4 s", s4: "vom Kurvenausgang bis zu Note und Tipp im Helm",
   vLabel: "Sprachcoach in Echtzeit", vTitle: "Ein Coach in deinem Helm. <em>Solange die Kurve noch im Kopf ist.</em>",
   vLead: "Kein Bildschirm, kein Tippen. Sobald du aus der Kurve kommst, sagt MotoLean: Kurventrainer die maximale Schräglage an. Vier Sekunden später, wenn es gesehen hat, dass das Gas wieder kommt, folgen die Note und die eine Sache, die du verbessern solltest – damit du es gleich in der nächsten Kurve ausprobieren kannst.",

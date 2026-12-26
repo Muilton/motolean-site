@@ -12,6 +12,7 @@
   h1a: "Chaque virage,", h1b: "mesuré.",
   heroLead: "MotoLean : coach de virages est une app iPhone qui mesure l’angle d’inclinaison de votre moto et vous coache dans les virages à la voix. Après chaque virage, elle annonce l’angle dans votre intercom Bluetooth et, avec MotoLean Pro, une note sur 100 et un conseil pour le virage suivant, par exemple « Remets les gaz plus tôt ». Téléchargement gratuit.",
   soon: "Téléchargement gratuit · iOS 17 ou version ultérieure · disponible sur l’App Store",
+  heroPrice: "Gratuit pour toujours : angle, voix après chaque virage, historique des sorties. MotoLean Pro, le coach : $4.99 par mois, $29.99 par an ou $69.99 une seule fois (États-Unis). Les deux premières sorties avec Pro offert.",
   s1n: "±2–5°", s1: "de précision d’angle avec un téléphone bien fixé", s2: "critères par virage, en quatre phases", s3: "d’écart avec la physique du virage sur des sorties d’essai sur route", s4n: "4 s", s4: "entre la sortie du virage et la note et le conseil dans votre casque",
   vLabel: "Coach vocal en temps réel", vTitle: "Un coach dans votre casque. <em>Tant que le virage est encore en tête.</em>",
   vLead: "Pas d’écran, pas de toucher. Dès que vous sortez d’un virage, MotoLean : coach de virages annonce votre angle maximal. Quatre secondes plus tard, une fois qu’il a vu les gaz revenir, il ajoute la note et la seule chose à corriger, pour que vous l’essayiez dès le virage suivant.",

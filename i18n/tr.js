@@ -11,6 +11,7 @@
   h1a: "Her viraj,", h1b: "ölçülmüş.",
   heroLead: "MotoLean: Viraj Koçu, motosikletinizin yatış açısını ölçen ve viraj tekniğinizi sesle çalıştıran bir iPhone uygulamasıdır. Her virajdan sonra yatış açısını Bluetooth kulaklığınızda söyler; MotoLean Pro ile 100 üzerinden bir puan ve sonraki viraj için “Gazı daha erken aç” gibi bir ipucu da verir. Ücretsiz indirin.",
   soon: "Ücretsiz indirin · iOS 17 veya üzeri · şimdi App Store’da",
+  heroPrice: "Her zaman ücretsiz: yatış açısı, her virajdan sonra sesli bildirim, sürüş geçmişi. Koç MotoLean Pro: aylık $4.99, yıllık $29.99 veya tek seferlik $69.99 (ABD). İlk iki sürüş Pro ile ücretsiz.",
   s1n: "±2–5°", s1: "telefon sağlam takılıyken yatış açısı doğruluğu", s2: "viraj başına kriter, dört evrede", s3: "yol test sürüşlerinde dönüş fiziğinden sapma", s4n: "4 sn", s4: "viraj çıkışından kasktaki puan ve ipucuna kadar",
   vLabel: "Gerçek zamanlı sesli koç", vTitle: "Kaskınızda bir koç. <em>Viraj henüz aklınızdayken.</em>",
   vLead: "Ekran yok, dokunma yok. Virajdan çıktığınız anda MotoLean: Viraj Koçu en yüksek yatış açınızı söyler. Dört saniye sonra, gazın geri geldiğini gördüğünde puanı ve düzeltmeniz gereken tek şeyi ekler; böylece hemen sonraki virajda deneyebilirsiniz.",

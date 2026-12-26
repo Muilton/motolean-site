@@ -11,6 +11,7 @@
   h1a: "Cada curva,", h1b: "medida.",
   heroLead: "MotoLean: Entrenador de curvas es una app para iPhone que mide el ángulo de inclinación de tu moto y te entrena en las curvas con la voz. Tras cada curva te dice el ángulo en tu intercomunicador Bluetooth y, con MotoLean Pro, una puntuación sobre 100 y un consejo para la siguiente curva, como «Abre gas antes». Descarga gratuita.",
   soon: "Descarga gratuita · iOS 17 o posterior · ya en el App Store",
+  heroPrice: "Gratis para siempre: inclinación, voz tras cada curva, historial de salidas. MotoLean Pro, el coach: $4.99 al mes, $29.99 al año o $69.99 una sola vez (EE. UU.). Las dos primeras salidas, con Pro gratis.",
   s1n: "±2–5°", s1: "de precisión de inclinación con el móvil bien sujeto", s2: "criterios por curva, en cuatro fases", s3: "respecto a la física del giro en rutas de prueba por carretera", s4n: "4 s", s4: "desde la salida de la curva hasta la puntuación y el consejo en tu casco",
   vLabel: "Entrenador por voz en tiempo real", vTitle: "Un entrenador en tu casco. <em>Mientras la curva sigue en tu cabeza.</em>",
   vLead: "Sin pantalla ni toques. En cuanto sales de una curva, MotoLean: Entrenador de curvas dice tu inclinación máxima. Cuatro segundos después, cuando ha visto volver el gas, añade la puntuación y lo único que debes corregir, para que lo pruebes en la siguiente curva.",

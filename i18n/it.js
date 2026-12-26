@@ -11,6 +11,7 @@
   h1a: "Ogni curva,", h1b: "misurata.",
   heroLead: "MotoLean: coach delle curve è un’app per iPhone che misura l’angolo di piega della tua moto e ti allena in curva con la voce. Dopo ogni curva ti dice l’angolo nell’interfono Bluetooth e, con MotoLean Pro, un punteggio su 100 e un consiglio per la curva successiva, ad esempio «Apri il gas prima». Download gratuito.",
   soon: "Download gratuito · iOS 17 o successivo · ora sull’App Store",
+  heroPrice: "Gratis per sempre: piega, voce dopo ogni curva, storico dei giri. MotoLean Pro, il coach: $4.99 al mese, $29.99 all’anno o $69.99 una tantum (USA). I primi due giri con Pro gratis.",
   s1n: "±2–5°", s1: "di precisione della piega con il telefono fissato saldamente", s2: "criteri per curva, in quattro fasi", s3: "dalla fisica della curva nei giri di prova su strada", s4n: "4 s", s4: "dall’uscita di curva al punteggio e al consiglio nel casco",
   vLabel: "Coach vocale in tempo reale", vTitle: "Un coach nel tuo casco. <em>Finché la curva è ancora in testa.</em>",
   vLead: "Niente schermo, niente tocchi. Appena esci da una curva, MotoLean: coach delle curve ti dice la piega massima. Quattro secondi dopo, quando ha visto tornare il gas, aggiunge il punteggio e l’unica cosa da correggere, così puoi provarla già alla curva successiva.",
