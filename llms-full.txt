@@ -377,3 +377,6 @@ Because on the road you ride hundreds of different corners, most of them once, a
 
 **How should I mount the phone for an accurate lean angle?**
 On a rigid holder that does not wobble, on the handlebars or elsewhere on the bike. If it sits on the handlebars, do the handlebar calibration once per bike (bars lock to lock three times), then tap "Calibrate 0°" with the bike upright and the bars straight before each ride. A loose mount or a phone in a pocket gives unreliable numbers.
+
+**Is MotoLean: Corner Coach the same app as MotoLean X?**
+No. They are two separate apps from different developers. MotoLean: Corner Coach is an iPhone app by Ihar Pus: it speaks your lean angle after every corner and, with MotoLean Pro, a score out of 100 and one tip for the next corner. MotoLean X is an Android app by Bytebandits OÜ. The official website of MotoLean: Corner Coach is https://motolean.app/

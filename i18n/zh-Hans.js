@@ -183,6 +183,8 @@
   faqA13: "因为在公路上你会经过几百个不同的弯，大多只过一次，到了晚上已经记不起每个弯发生了什么。MotoLean: 过弯教练 在出弯约四秒后、你还能感觉到这个弯时说出一条建议，你可以在下一个弯马上尝试。在弯道重复的赛道上，节与节之间分析数据很有效；骑行后应用里也有完整分析。",
   faqQ14: "怎样安装手机才能让倾角准确？",
   faqA14: "装在不晃动的牢固支架上，车把或车上其他位置都可以。如果装在车把上，每辆车做一次车把校准（从一端打到另一端，来回三次），每次骑行前在车身直立、车把摆正时点“校准 0°”。支架松动或手机放在口袋里，数字都不可靠。",
+  faqQ15: "MotoLean: 过弯教练 和 MotoLean X 是同一个应用吗？",
+  faqA15: "不是。它们是不同开发者的两个独立应用。MotoLean: 过弯教练 是 Ihar Pus 开发的 iPhone 应用：每个弯道后语音播报倾角，使用 MotoLean Pro 还会播报满分 100 的评分和下一个弯道的一条建议。MotoLean X 是 Bytebandits OÜ 的 Android 应用。MotoLean: 过弯教练 的官方网站：<a href=\"https://motolean.app/\">https://motolean.app/</a>",
   faqQ11: "MotoLean: 过弯教练 与 Apex、TrueLean 等其他压弯角度应用相比如何？",
   faqA11: "TrueLean、CurveRank、Reva 等大多数压弯角度应用测量倾角，并在屏幕或图表中显示；Apex 为整次骑行评分。MotoLean: 过弯教练 为每个弯道打 0–100 分，并在出弯后立即用语音给出一条针对下一个弯道的建议；倾角、语音和全部骑行记录免费，且从不因速度或倾角加分。在社交功能、排行榜和评分数量上，其他应用领先。含价格的对比（英文）：<a href=\"https://motolean.app/compare/\">https://motolean.app/compare/</a>",
   faqQ12: "谁开发的？",
