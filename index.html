@@ -73,7 +73,7 @@ try { const q = new URLSearchParams(location.search);
  "applicationCategory": "SportsApplication",
  "applicationSubCategory": "Motorcycle riding, lean angle and cornering coach",
  "softwareVersion": "1.3",
- "dateModified": "2026-12-17",
+ "dateModified": "2026-12-26",
  "contentRating": "4+",
  "isAccessibleForFree": true,
  "downloadUrl": "https://apps.apple.com/app/id6834775947",
@@ -287,6 +287,14 @@ try { const q = new URLSearchParams(location.search);
     "@type": "Answer",
     "text": "On a rigid holder that does not wobble, on the handlebars or elsewhere on the bike. If it sits on the handlebars, do the handlebar calibration once per bike (bars lock to lock three times), then tap \"Calibrate 0°\" with the bike upright and the bars straight before each ride. A loose mount or a phone in a pocket gives unreliable numbers."
    }
+  },
+  {
+   "@type": "Question",
+   "name": "Is MotoLean: Corner Coach the same app as MotoLean X?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. They are two separate apps from different developers. MotoLean: Corner Coach is an iPhone app by Ihar Pus: it speaks your lean angle after every corner and, with MotoLean Pro, a score out of 100 and one tip for the next corner. MotoLean X is an Android app by Bytebandits OÜ. The official website of MotoLean: Corner Coach is https://motolean.app/"
+   }
   }
  ]
 }
@@ -424,6 +432,7 @@ section { padding-block: clamp(100px, 13vw, 190px); }
 .hero h1 span { display: block; }
 .hero .actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 40px; }
 .soon { font: 400 13.5px/1.5 var(--sans); color: var(--stone-2); margin-top: 18px; }
+.soon.hero-price { margin-top: 6px; }
 
 .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: clamp(64px, 8vw, 110px); border-top: 1px solid var(--hair); }
 .stats div { padding: 28px 24px 34px 0; }
@@ -917,6 +926,7 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
           <a class="btn line" href="#model" data-i18n="ctaTour">How the model works</a>
         </div>
         <p class="soon" data-i18n="soon">Free to download · iOS 17 or later · now on the App Store</p>
+        <p class="soon hero-price" data-i18n="heroPrice">Free for good: lean angle, voice after each corner, ride history. MotoLean Pro, the coach: $4.99 a month, $29.99 a year or $69.99 once (US). First two rides with Pro free.</p>
       </div>
       <div class="stats">
         <div><b class="fig" data-i18n="s1n">±2–5°</b><span data-i18n="s1">lean accuracy with the phone mounted firmly</span></div>
@@ -1287,6 +1297,8 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
 <p data-i18n-html="faqA13">Because on the road you ride hundreds of different corners, most of them once, and by evening you cannot remember what happened in each. MotoLean: Corner Coach speaks one tip about four seconds after the exit, while you still feel the corner, so you can try the fix in the next bend. On a track, where the same corners repeat, reviewing data between sessions works; the full breakdown is in the app after the ride as well.</p>
 <h3 data-i18n="faqQ14">How should I mount the phone for an accurate lean angle?</h3>
 <p data-i18n-html="faqA14">On a rigid holder that does not wobble, on the handlebars or elsewhere on the bike. If it sits on the handlebars, do the handlebar calibration once per bike (bars lock to lock three times), then tap "Calibrate 0°" with the bike upright and the bars straight before each ride. A loose mount or a phone in a pocket gives unreliable numbers.</p>
+<h3 data-i18n="faqQ15">Is MotoLean: Corner Coach the same app as MotoLean X?</h3>
+<p data-i18n-html="faqA15">No. They are two separate apps from different developers. MotoLean: Corner Coach is an iPhone app by Ihar Pus: it speaks your lean angle after every corner and, with MotoLean Pro, a score out of 100 and one tip for the next corner. MotoLean X is an Android app by Bytebandits OÜ. The official website of MotoLean: Corner Coach is <a href="https://motolean.app/">https://motolean.app/</a></p>
 <!-- /faq -->
       </div>
     </div>
@@ -1352,7 +1364,7 @@ footer .updated { grid-column: 1 / -1; margin: 0; font-size: 12.5px; }
       <a href="agents/" data-i18n="agents">For AI assistants</a>
     </div>
 <!-- updated: built by tools/build_agents.py from llms-full.txt, do not edit by hand -->
-<p class="updated"><span data-i18n="updated">Updated:</span> <time data-date datetime="2026-12-17">17 December 2026</time> · <span data-i18n="version">version</span> 1.3</p>
+<p class="updated"><span data-i18n="updated">Updated:</span> <time data-date datetime="2026-12-26">26 December 2026</time> · <span data-i18n="version">version</span> 1.3</p>
 <!-- /updated -->
     <div class="credit"><span data-i18n="credit">Photography via Unsplash:</span> <a href="https://unsplash.com/photos/fjVnFfC1-BY">Harlie Raethel</a> · <a href="https://unsplash.com/photos/4ldc6lB9oBw">Nick van der Wiel</a> · <a href="https://unsplash.com/photos/A-15Xn_QSwc" data-i18n="credit3">track photo</a></div>
   </div>
