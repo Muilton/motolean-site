@@ -112,6 +112,7 @@
   faqLabel: "질문",
   faqTitle: "라이더들이 <em>묻는 것.</em>",
   updated: "업데이트:",
+  formerly: "이전 영어 이름:",
   version: "버전",
   cmpR1: "실시간 뱅크각, 좌우 최대값",
   cmpM1: "예, 무료",

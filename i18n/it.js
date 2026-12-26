@@ -112,6 +112,7 @@
   faqLabel: "Domande",
   faqTitle: "Cosa chiedono <em>i motociclisti.</em>",
   updated: "Aggiornato:",
+  formerly: "Prima, in inglese:",
   version: "versione",
   cmpR1: "Piega in tempo reale, massimo a sinistra e a destra",
   cmpM1: "Sì, gratis",

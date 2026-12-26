@@ -112,6 +112,7 @@
   faqLabel: "Perguntas",
   faqTitle: "O que os pilotos <em>perguntam.</em>",
   updated: "Atualizado:",
+  formerly: "Antes, em inglês:",
   version: "versão",
   cmpR1: "Inclinação ao vivo, máximo à esquerda e à direita",
   cmpM1: "Sim, grátis",

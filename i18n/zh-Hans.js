@@ -112,6 +112,7 @@
   faqLabel: "常见问题",
   faqTitle: "骑手们<em>常问的。</em>",
   updated: "更新于：",
+  formerly: "旧英文名：",
   version: "版本",
   cmpR1: "实时倾角，左右最大值",
   cmpM1: "有，免费",

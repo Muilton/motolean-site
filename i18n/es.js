@@ -112,6 +112,7 @@
   faqLabel: "Preguntas",
   faqTitle: "Lo que preguntan <em>los motoristas.</em>",
   updated: "Actualizado:",
+  formerly: "Antes en inglés:",
   version: "versión",
   cmpR1: "Inclinación en vivo, máximo a izquierda y derecha",
   cmpM1: "Sí, gratis",

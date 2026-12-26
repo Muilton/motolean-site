@@ -113,6 +113,7 @@
   faqLabel: "Questions",
   faqTitle: "Ce que demandent <em>les motards.</em>",
   updated: "Mis à jour :",
+  formerly: "Ancien nom anglais :",
   version: "version",
   cmpR1: "Angle en direct, maximum à gauche et à droite",
   cmpM1: "Oui, gratuit",
