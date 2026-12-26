@@ -29,7 +29,7 @@ app = {
  "downloadUrl":STORE,"installUrl":STORE,"url":SITE,
  "sameAs":[STORE],
  "image":SITE+"img/icon.jpg",
- "screenshot":[SITE+"img/ride.jpg",SITE+"img/corner.jpg",SITE+"img/analytics.jpg",SITE+"img/share.jpg"],
+ "screenshot":[SITE+"img/app/en/"+n+".jpg" for n in ("corner","ride","analytics","dash","cornermap","profile","share")],
  "inLanguage":["en","de","es","fr","it","ja","ko","pl","pt-BR","ru","tr","uk","zh-Hans"],
  "featureList":features,
  "offers":[{"@type":"Offer","name":"Free download","price":"0","priceCurrency":"USD","url":STORE},
