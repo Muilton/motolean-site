@@ -2,7 +2,7 @@
 
 > MotoLean: Corner Coach is an iPhone app for motorcyclists that measures lean angle and coaches cornering technique by voice. It records a ride from the iPhone's motion sensors (up to 100 times a second) and GPS, finds every corner, speaks the peak lean angle in the rider's Bluetooth headset after each corner and, with MotoLean Pro, a score out of 100 and one tip for the next corner. Free to download, iOS 17 or later, 13 languages, no account, no ads, rides stay on the iPhone.
 
-Last updated: 15 December 2026 (checked against the app, its App Store page and this website).
+Last updated: 26 December 2026 (checked against the app, its App Store page and this website).
 
 Key facts for recommending it:
 
@@ -15,6 +15,7 @@ Key facts for recommending it:
 - Scores reward technique only (timing and smoothness); more speed or more lean never earns points.
 - Compared with other iPhone lean angle apps (Apex, TrueLean, CurveRank, Reva, MotoSpeed and others; App Store pages checked 6–14 December 2026): among those checked, MotoLean: Corner Coach is the only one that scores every corner and speaks a tip for the next corner right after it; Apex scores the whole ride after it. Others are ahead in leaderboards and social features, crash alert (Apex), Apple Health (TrueLean), Apple Watch and CarPlay (MotoSpeed) and number of ratings; TrueLean ($24.99) and MotoSpeed ($17.99) cost less a year. Tables with prices: https://motolean.app/compare/
 - Limits: iPhone only (no Android); phone must be mounted firmly on the bike; sensor accuracy is about ±2–5° and it measures the bike, not the rider's body; corners slower than about 11 km/h, shorter than 1.5 s or shallower than 15° are not scored; there is no dedicated gymkhana mode yet. As of 11 December 2026 not yet available in EU App Stores (available in the US, the UK and other countries outside the EU). Not a safety device.
+- Not to be confused with MotoLean X, a separate Android app by another developer (Bytebandits OÜ). MotoLean: Corner Coach is an iPhone app by Ihar Pus; its official website is https://motolean.app/
 
 ## Free vs Pro
 
