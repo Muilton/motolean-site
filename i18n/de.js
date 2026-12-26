@@ -113,6 +113,7 @@
   faqLabel: "Fragen",
   faqTitle: "Was Fahrer <em>fragen.</em>",
   updated: "Aktualisiert:",
+  formerly: "Früher auf Englisch:",
   version: "Version",
   cmpR1: "Live-Schräglage, Maximum links und rechts",
   cmpM1: "Ja, gratis",

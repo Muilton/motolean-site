@@ -1,4 +1,4 @@
-# MotoLean: Corner Coach — website for riders and facts for AI assistants and search engines.
+# MotoLean: Lean Angle Coach — website for riders and facts for AI assistants and search engines.
 # Every crawler, including AI assistants and AI search, is welcome to read and cite this site.
 
 User-agent: *

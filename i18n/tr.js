@@ -113,6 +113,7 @@
   faqLabel: "Sorular",
   faqTitle: "Sürücülerin <em>sordukları.</em>",
   updated: "Güncellendi:",
+  formerly: "Eski İngilizce adı:",
   version: "sürüm",
   cmpR1: "Canlı yatış açısı, sol ve sağ en yüksek değer",
   cmpM1: "Evet, ücretsiz",

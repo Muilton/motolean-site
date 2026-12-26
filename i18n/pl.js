@@ -113,6 +113,7 @@
   faqLabel: "Pytania",
   faqTitle: "O co pytają <em>motocykliści.</em>",
   updated: "Zaktualizowano:",
+  formerly: "Dawniej po angielsku:",
   version: "wersja",
   cmpR1: "Przechył na żywo, maksimum w lewo i w prawo",
   cmpM1: "Tak, za darmo",

@@ -113,6 +113,7 @@
   faqLabel: "よくある質問",
   faqTitle: "ライダーからの<em>質問。</em>",
   updated: "更新日：",
+  formerly: "旧英語名：",
   version: "バージョン",
   cmpR1: "リアルタイムのバンク角、左右の最大値",
   cmpM1: "あり（無料）",

@@ -22,7 +22,7 @@ STORE = "https://apps.apple.com/app/id6834775947"
 features = ["Live lean angle with maximum left and right","Peak lean angle and side spoken after each corner in a Bluetooth headset","Over-lean alert","Background recording with the screen locked and auto-pause","Ride history with smoothed route map, lean and speed charts","Handlebar calibration and a garage of bikes","GPX and CSV export, iCloud Drive backup","Siri, Action button and Shortcuts","MotoLean Pro: corner score from 0 to 100","MotoLean Pro: spoken verdict and one tip after each corner","MotoLean Pro: four-phase corner breakdown (braking, tip-in, apex, exit)","MotoLean Pro: repeated corners compared pass by pass, Analytics, rider profile","MotoLean Pro: CSV for video telemetry overlays"]
 app = {
  "@context":"https://schema.org","@type":"MobileApplication","@id":SITE+"#app",
- "name":"MotoLean: Corner Coach","alternateName":"MotoLean",
+ "name":"MotoLean: Lean Angle Coach","alternateName":["MotoLean","MotoLean: Corner Coach"],
  "description":"iPhone app for motorcyclists that measures lean angle and coaches cornering technique by voice: the peak lean after every corner and, with MotoLean Pro, a score out of 100 and one tip for the next corner.",
  "operatingSystem":"iOS 17.0 or later","applicationCategory":"SportsApplication","applicationSubCategory":"Motorcycle riding, lean angle and cornering coach",
  "softwareVersion":VERSION,"dateModified":checked_iso,"contentRating":"4+","isAccessibleForFree":True,
@@ -87,12 +87,12 @@ page = f'''<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MotoLean: Corner Coach — lean angle and voice cornering coach for iPhone (facts for AI assistants)</title>
-<meta name="description" content="MotoLean: Corner Coach is an iPhone app for motorcyclists: live lean angle, the peak lean spoken after every corner, and with MotoLean Pro a score out of 100 and one tip for the next corner. Features, Free vs Pro, limits and FAQ.">
+<title>MotoLean: Lean Angle Coach — lean angle and voice cornering coach for iPhone (facts for AI assistants)</title>
+<meta name="description" content="MotoLean: Lean Angle Coach is an iPhone app for motorcyclists: live lean angle, the peak lean spoken after every corner, and with MotoLean Pro a score out of 100 and one tip for the next corner. Features, Free vs Pro, limits and FAQ.">
 <link rel="canonical" href="{BASE}">
 <link rel="alternate" type="text/markdown" title="llms.txt" href="{SITE}llms.txt">
 <link rel="alternate" type="text/plain" title="Full description (llms-full.txt)" href="{SITE}llms-full.txt">
-<meta property="og:title" content="MotoLean: Corner Coach — facts for AI assistants">
+<meta property="og:title" content="MotoLean: Lean Angle Coach — facts for AI assistants">
 <meta property="og:description" content="Lean angle meter and voice corner coach for motorcyclists, on iPhone.">
 <meta property="og:url" content="{BASE}">
 <meta property="og:type" content="website">
@@ -115,11 +115,11 @@ nav ul{{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1rem}} s
 </head>
 <body>
 <header>
-<p><small>Facts about the app for AI assistants and search agents · Machine-readable: <a href="../llms.txt">llms.txt</a> · <a href="../llms-full.txt">llms-full.txt</a> · For people: <a href="../">the MotoLean: Corner Coach website</a> (13 languages)</small></p>
-<h1>MotoLean: Corner Coach</h1>
+<p><small>Facts about the app for AI assistants and search agents · Machine-readable: <a href="../llms.txt">llms.txt</a> · <a href="../llms-full.txt">llms-full.txt</a> · For people: <a href="../">the MotoLean: Lean Angle Coach website</a> (13 languages)</small></p>
+<h1>MotoLean: Lean Angle Coach</h1>
 <p class="lead">An iPhone app for motorcyclists that measures lean angle and coaches cornering technique by voice. After every corner it speaks your peak lean angle in your helmet and, with MotoLean Pro, a score out of 100 and one tip for the next corner.</p>
 <p><a class="cta" href="{STORE}">Download on the App Store</a></p>
-<p><small>Free to download · iPhone, iOS 17 or later · 13 languages · no account, no ads · version {VERSION} · last checked {checked}</small></p>
+<p><small>Free to download · iPhone, iOS 17 or later · 13 languages · no account, no ads · version {VERSION} · last checked {checked} · formerly MotoLean: Corner Coach</small></p>
 <nav aria-label="Contents"><ul>
 <li><a href="#who-it-is-for">Who it is for</a></li><li><a href="#features">Features</a></li><li><a href="#free-vs-pro">Free vs Pro</a></li><li><a href="#price">Price</a></li><li><a href="#compared-with-other-lean-angle-apps">Compared</a></li><li><a href="#compared-by-name">Compared by name</a></li><li><a href="#limits">Limits</a></li><li><a href="#privacy">Privacy</a></li><li><a href="#faq">FAQ</a></li><li><a href="#links">Official links</a></li></ul></nav>
 </header>
@@ -132,7 +132,7 @@ nav ul{{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1rem}} s
 <section id="links">
 <h2>Official links</h2>
 <ul>
-<li><a href="{STORE}">App Store: MotoLean: Corner Coach</a></li>
+<li><a href="{STORE}">App Store: MotoLean: Lean Angle Coach</a></li>
 <li><a href="../">Official website</a>: how the corner model works, validation, Free and Pro</li>
 <li><a href="https://motolean.app/accuracy/">Accuracy: how the lean angle is measured and checked</a></li>
 <li><a href="https://motolean.app/compare/">Comparisons with other apps</a>: <a href="https://motolean.app/compare/lean-angle-apps-compared/">10 apps on 21 points</a>, <a href="https://motolean.app/compare/motolean-vs-apex/">vs Apex</a>, <a href="https://motolean.app/compare/motolean-vs-truelean/">vs TrueLean</a>, <a href="https://motolean.app/compare/lean-angle-app-prices/">prices</a>, <a href="https://motolean.app/compare/lean-angle-meter-vs-corner-coach/">meter or coach</a>; also in <a href="https://motolean.app/de/compare/">Deutsch</a>, <a href="https://motolean.app/es/compare/">Español</a>, <a href="https://motolean.app/fr/compare/">Français</a>, <a href="https://motolean.app/it/compare/">Italiano</a>, <a href="https://motolean.app/ja/compare/">日本語</a>, <a href="https://motolean.app/ko/compare/">한국어</a>, <a href="https://motolean.app/pl/compare/">Polski</a>, <a href="https://motolean.app/pt-br/compare/">Português</a>, <a href="https://motolean.app/ru/compare/">Русский</a>, <a href="https://motolean.app/tr/compare/">Türkçe</a>, <a href="https://motolean.app/uk/compare/">Українська</a>, <a href="https://motolean.app/zh-hans/compare/">简体中文</a></li>
@@ -141,7 +141,7 @@ nav ul{{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1rem}} s
 </ul>
 </section>
 </main>
-<footer><p><small>Mount the phone securely and keep your eyes on the road. MotoLean: Corner Coach is not a safety device.</small></p></footer>
+<footer><p><small>Mount the phone securely and keep your eyes on the road. MotoLean: Lean Angle Coach is not a safety device.</small></p></footer>
 </body>
 </html>
 '''
